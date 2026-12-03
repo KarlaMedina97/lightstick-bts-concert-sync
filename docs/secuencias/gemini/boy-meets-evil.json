@@ -1,0 +1,129 @@
+{
+  "song": "boy-meets-evil",
+  "yt": "iJJSh-eEdRk",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-13",
+  "duracion": 173,
+  "aura": "Danza contemporánea visceral y rap introspectivo con tensión dramática y sombras demoníacas",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Logo de Big Hit sobre fondo blanco minimalista.",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#b0b0b0"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 32,
+      "escena": "Fondo negro con narración en off en inglés y título de la canción.",
+      "ambiente": "tension",
+      "colores": [
+        "#000000",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 32,
+      "fin": 58,
+      "escena": "J-Hope arrodillado en un pasillo oscuro de ladrillo bajo focos tenues.",
+      "ambiente": "drama",
+      "colores": [
+        "#2d1136",
+        "#14071a",
+        "#e2d6ea"
+      ]
+    },
+    {
+      "inicio": 58,
+      "fin": 76,
+      "escena": "Inicio del rap y coreografía potente en un almacén con humo violeta.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#6d2b86",
+        "#1a0826",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 76,
+      "fin": 91,
+      "escena": "Coreografía expresiva y dinámica envuelta en neblina púrpura.",
+      "ambiente": "emocion",
+      "colores": [
+        "#85369c",
+        "#240a33",
+        "#f2ecf8"
+      ]
+    },
+    {
+      "inicio": 91,
+      "fin": 103,
+      "escena": "Pausa melódica donde el bailarín cae al suelo mostrando angustia.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#4a1c5e",
+        "#180721",
+        "#cfc2dd"
+      ]
+    },
+    {
+      "inicio": 103,
+      "fin": 119,
+      "escena": "El suelo de hormigón se resquebraja al ritmo de saltos y giros acrobáticos.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#602377",
+        "#a345b5",
+        "#1c0d24"
+      ]
+    },
+    {
+      "inicio": 119,
+      "fin": 138,
+      "escena": "Estribillo con luces estroboscópicas y fondos de grafiti neón multicolor.",
+      "ambiente": "climax",
+      "colores": [
+        "#ff0055",
+        "#00ffcc",
+        "#12002b"
+      ]
+    },
+    {
+      "inicio": 138,
+      "fin": 149,
+      "escena": "Silueta de espaldas proyectando una enorme sombra de alas demoníacas.",
+      "ambiente": "drama",
+      "colores": [
+        "#3b144a",
+        "#8c2a52",
+        "#0d0312"
+      ]
+    },
+    {
+      "inicio": 149,
+      "fin": 162,
+      "escena": "Cierre musical con J-Hope exhausto de rodillas en el centro de la escena.",
+      "ambiente": "tension",
+      "colores": [
+        "#2a0e36",
+        "#0f0514",
+        "#ded1e6"
+      ]
+    },
+    {
+      "inicio": 162,
+      "fin": 173,
+      "escena": "Fundido a negro y presentación de los círculos del álbum WINGS.",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#b8b8b8",
+        "#ffffff"
+      ]
+    }
+  ]
+}

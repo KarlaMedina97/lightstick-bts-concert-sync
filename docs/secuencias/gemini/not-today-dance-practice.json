@@ -1,0 +1,186 @@
+{
+  "song": "not-today-dance-practice",
+  "yt": "_PwYjNh1bww",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "duracion": 234,
+  "aura": "Poder arrollador, disciplina militar y sincronización coreográfica explosiva",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 17.5,
+      "escena": "Gimnasio iluminado, bailarines arrodillados de negro y miembros de BTS formándose al centro",
+      "ambiente": "tension",
+      "colores": [
+        "#000000",
+        "#d6b588",
+        "#f0f2f5"
+      ]
+    },
+    {
+      "inicio": 17.5,
+      "fin": 34.7,
+      "escena": "Inicio del rap enérgico, formación en círculo cerrado que se abre con movimientos marciales",
+      "ambiente": "fuerza",
+      "colores": [
+        "#000000",
+        "#d6b588",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 34.7,
+      "fin": 52.8,
+      "escena": "Verso de rap con transiciones dinámicas y desplazamientos sincronizados por la cancha",
+      "ambiente": "fuerza",
+      "colores": [
+        "#000000",
+        "#c83232",
+        "#d6b588"
+      ]
+    },
+    {
+      "inicio": 52.8,
+      "fin": 67.5,
+      "escena": "Pre-coro melódico, vocalistas al frente ejecutando pasos fluidos mientras el grupo abre espacio",
+      "ambiente": "tension",
+      "colores": [
+        "#ffffff",
+        "#d6b588",
+        "#1a1a1a"
+      ]
+    },
+    {
+      "inicio": 67.5,
+      "fin": 86.8,
+      "escena": "Primer estribillo explosivo con lanzamiento masivo de chaquetas al aire y coreografía de impacto",
+      "ambiente": "climax",
+      "colores": [
+        "#000000",
+        "#d6b588",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 86.8,
+      "fin": 104,
+      "escena": "Post-estribillo con saltos sincronizados en bloque y pasos de alta velocidad",
+      "ambiente": "fiesta",
+      "colores": [
+        "#000000",
+        "#d6b588",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 104,
+      "fin": 114.5,
+      "escena": "Línea militar de espaldas a la cámara con paso marcial y marcha rítmica coordinada",
+      "ambiente": "tension",
+      "colores": [
+        "#1a1a1a",
+        "#d6b588",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 114.5,
+      "fin": 132,
+      "escena": "Verso 2 con formación de estructura humana piramidal por parte de los bailarines de apoyo",
+      "ambiente": "fuerza",
+      "colores": [
+        "#000000",
+        "#d6b588",
+        "#d92027"
+      ]
+    },
+    {
+      "inicio": 132,
+      "fin": 139.5,
+      "escena": "Transición rápida hacia el estribillo con pasos acelerados y tensión creciente",
+      "ambiente": "tension",
+      "colores": [
+        "#ffffff",
+        "#000000",
+        "#d6b588"
+      ]
+    },
+    {
+      "inicio": 139.5,
+      "fin": 157,
+      "escena": "Segundo estribillo con gestos de disparo, caídas y giros colectivos milimétricos",
+      "ambiente": "climax",
+      "colores": [
+        "#000000",
+        "#d6b588",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 157,
+      "fin": 175,
+      "escena": "Baile rítmico grupal en formación abierta con máxima energía y soltura",
+      "ambiente": "fiesta",
+      "colores": [
+        "#000000",
+        "#d6b588",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 175,
+      "fin": 188,
+      "escena": "Sección dramática donde los bailarines yacen en el suelo y los integrantes avanzan entre ellos",
+      "ambiente": "drama",
+      "colores": [
+        "#1a1a1a",
+        "#d6b588",
+        "#d92027"
+      ]
+    },
+    {
+      "inicio": 188,
+      "fin": 199,
+      "escena": "Reincorporación masiva desde el suelo y marcha acelerada hacia el frente de la pista",
+      "ambiente": "tension",
+      "colores": [
+        "#000000",
+        "#ffffff",
+        "#d6b588"
+      ]
+    },
+    {
+      "inicio": 199,
+      "fin": 217,
+      "escena": "Clímax final con los 30 bailarines y miembros ejecutando el coro con potencia demoledora",
+      "ambiente": "climax",
+      "colores": [
+        "#000000",
+        "#d6b588",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 217,
+      "fin": 227,
+      "escena": "Remate coreográfico con brazos alzados y avance imparable hacia adelante",
+      "ambiente": "fuerza",
+      "colores": [
+        "#000000",
+        "#d6b588",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 227,
+      "fin": 234,
+      "escena": "Pose final compacta e inmóvil de todo el elenco en el centro del gimnasio",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#d6b588",
+        "#ffffff"
+      ]
+    }
+  ]
+}

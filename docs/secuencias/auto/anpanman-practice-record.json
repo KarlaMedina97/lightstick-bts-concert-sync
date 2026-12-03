@@ -7,7 +7,7 @@
   "primerTiempo": 0.26,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: energía superheroica divertida, hip-hop vibrante y coreografía lúdica",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,39 +15,69 @@
   },
   "paleta": [
     {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#8d5b3a",
+      "hex": "#8d5b3a",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#7d5133",
+      "hex": "#7d5133",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#a26b43",
+      "hex": "#a26b43",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#8a2be2",
-      "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#8f5e3b",
+      "hex": "#8f5e3b",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffd000",
-      "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#6e472d",
+      "hex": "#6e472d",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffd000",
+      "hex": "#ffd000",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#7f5335",
+      "hex": "#7f5335",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#92623f",
+      "hex": "#92623f",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#6f4930",
+      "hex": "#6f4930",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#805234",
+      "hex": "#805234",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffc840",
+      "hex": "#ffc840",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -55,9 +85,9 @@
       "inicio": 0,
       "fin": 7.6,
       "seccion": "verso",
-      "evidencia": "graves ×2.3, agudos ×2.3, energía ×3.3 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.3, agudos ×2.3, energía ×3.3 y 1.6 golpes por segundo (pesado) · escena: Sala de ensayo iluminada con tubos fluorescentes, los integrantes agachados y Jin salta al fondo en pose de superhéroe",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
+      "color": "#8d5b3a",
       "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
@@ -80,10 +110,10 @@
       "inicio": 7.6,
       "fin": 33.2,
       "seccion": "verso",
-      "evidencia": "graves ×3.2, agudos ×2, energía ×1.8 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.2, agudos ×2, energía ×1.8 y 1.6 golpes por segundo (pesado) · escena: J-Hope toma el centro con enérgico juego de pies y saltos rítmicos sobre el suelo de madera",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#ffffff",
+      "color2": "#7d5133",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -123,10 +153,10 @@
       "inicio": 33.2,
       "fin": 47.8,
       "seccion": "verso",
-      "evidencia": "graves ×2.4, agudos ×1.9, energía ×1.8 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.4, agudos ×1.9, energía ×1.8 y 1.6 golpes por segundo (pesado) · escena: Pre-coro con Jimin y V liderando formaciones dinámicas con ropa deportiva oscura y dorsales",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#a26b43",
+      "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -156,10 +186,10 @@
       "inicio": 47.8,
       "fin": 62.4,
       "seccion": "verso",
-      "evidencia": "graves ×2.6, agudos ×2.1, energía ×1.9 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.6, agudos ×2.1, energía ×1.9 y 1.6 golpes por segundo (pesado) · escena: Primer estribillo con pasos icónicos de Anpanman volando y puños en alto al unísono",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#ffffff",
+      "color2": "#8f5e3b",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -186,10 +216,10 @@
       "inicio": 62.4,
       "fin": 77,
       "seccion": "verso",
-      "evidencia": "graves ×1.5, agudos ×1.3, energía ×1.2 y 1.4 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.5, agudos ×1.3, energía ×1.2 y 1.4 golpes por segundo (pesado) · escena: Línea frontal en sincronía realizando rebotes rítmicos y juego cómico de brazos",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#6e472d",
+      "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -236,10 +266,10 @@
       "inicio": 113.6,
       "fin": 135.5,
       "seccion": "verso",
-      "evidencia": "graves ×2.8, agudos ×2.3, energía ×2 y 1.4 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.8, agudos ×2.3, energía ×2 y 1.4 golpes por segundo (pesado) · escena: Actuación teatral cómica donde los miembros caen exhaustos al suelo mientras RM rapea en el centro con sudadera verde",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#ffffff",
+      "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -276,9 +306,9 @@
       "inicio": 135.5,
       "fin": 150.2,
       "seccion": "verso",
-      "evidencia": "graves ×1.8, agudos ×1.1, energía ×1.1 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.8, agudos ×1.1, energía ×1.1 y 1.6 golpes por segundo (pesado) · escena: Segundo estribillo con los miembros revividos ejecutando saltos y poses heroicas coordinadas",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
+      "color": "#7f5335",
       "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
@@ -308,10 +338,10 @@
       "inicio": 150.2,
       "fin": 168.4,
       "seccion": "verso",
-      "evidencia": "graves ×1.2, agudos ×0.9, energía ×0.8 y 1.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.2, agudos ×0.9, energía ×0.8 y 1.2 golpes por segundo (pesado) · escena: Juego coreográfico veloz en formación de cuña frente a los espejos de la sala",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#ffffff",
+      "color2": "#92623f",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -338,10 +368,10 @@
       "inicio": 168.4,
       "fin": 190.4,
       "seccion": "verso",
-      "evidencia": "graves ×2, agudos ×1.2, energía ×1.2 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2, agudos ×1.2, energía ×1.2 y 2 golpes por segundo (pesado) · escena: Puente vocal con Jimin al frente ejecutando movimientos suaves y expresivos",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#6f4930",
+      "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -375,10 +405,10 @@
       "inicio": 190.4,
       "fin": 223.3,
       "seccion": "verso",
-      "evidencia": "graves ×1.2, agudos ×0.8, energía ×0.8 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.2, agudos ×0.8, energía ×0.8 y 1.6 golpes por segundo (pesado) · escena: Outro rítmico con pasos continuos de rebote celebrando el final de la rutina",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#ffffff",
+      "color2": "#805234",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -409,9 +439,9 @@
       "inicio": 223.3,
       "fin": 235.4,
       "seccion": "final",
-      "evidencia": "graves ×0.2, agudos ×0.1, energía ×0.2 y 0.2 golpes por segundo (final)",
+      "evidencia": "graves ×0.2, agudos ×0.1, energía ×0.2 y 0.2 golpes por segundo (final) · escena: Pose final fija de superhéroe mirando al techo y cierre con placa negra del logo FESTA",
       "sigue": "el pulso del compás",
-      "color": "#8a2be2",
+      "color": "#ffc840",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

@@ -1,0 +1,120 @@
+{
+  "song": "agust-d",
+  "yt": "3Y_Eiyg4bfk",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "duracion": 186,
+  "aura": "Rap visceral, crudo y rebelde con beats contundentes y estética urbana decadente",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 11.5,
+      "escena": "Interior oscuro de un remolque desordenado con luz azul titilante y restos de un choque",
+      "ambiente": "tension",
+      "colores": [
+        "#091326",
+        "#2a4d6c",
+        "#d1e4f2"
+      ]
+    },
+    {
+      "inicio": 11.5,
+      "fin": 24.5,
+      "escena": "Suga sentado en el remolque bajo un foco frío azul mientras arranca el ritmo",
+      "ambiente": "tension",
+      "colores": [
+        "#0b162a",
+        "#3b608c",
+        "#8fa9c4"
+      ]
+    },
+    {
+      "inicio": 24.5,
+      "fin": 54,
+      "escena": "Primer verso de rap con iluminación cálida de lámparas sobre paneles de madera",
+      "ambiente": "fuerza",
+      "colores": [
+        "#2d1d13",
+        "#c69255",
+        "#4a6375"
+      ]
+    },
+    {
+      "inicio": 54,
+      "fin": 60,
+      "escena": "Suga saltando sobre la mesa en una atmósfera llena de humo previo al drop",
+      "ambiente": "fuerza",
+      "colores": [
+        "#c59c6b",
+        "#3b2b1e",
+        "#7b8d9c"
+      ]
+    },
+    {
+      "inicio": 60,
+      "fin": 83,
+      "escena": "Estribillo explosivo con ráfagas de luz azul, cortes con fuego y Suga soltándose de las ataduras",
+      "ambiente": "climax",
+      "colores": [
+        "#162d59",
+        "#d0471b",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 83,
+      "fin": 120,
+      "escena": "Segundo verso de rap frenético, destrozando el remolque, salpicaduras de agua y asomándose a la ventana",
+      "ambiente": "fuerza",
+      "colores": [
+        "#322218",
+        "#7898a8",
+        "#dcb274"
+      ]
+    },
+    {
+      "inicio": 120,
+      "fin": 144,
+      "escena": "Estribillo en el exterior de un camión en marcha cruzando un túnel en tonos azules",
+      "ambiente": "climax",
+      "colores": [
+        "#1e3b56",
+        "#4f6e7c",
+        "#0c1520"
+      ]
+    },
+    {
+      "inicio": 144,
+      "fin": 168,
+      "escena": "Puente sarcástico, Suga jugando con un encendedor en actitud desafiante y burlona",
+      "ambiente": "drama",
+      "colores": [
+        "#7d6b56",
+        "#203a53",
+        "#d9ad74"
+      ]
+    },
+    {
+      "inicio": 168,
+      "fin": 179,
+      "escena": "Estribillo final sobre el techo del contenedor en una autopista abierta bajo el cielo anaranjado",
+      "ambiente": "climax",
+      "colores": [
+        "#cf7835",
+        "#e8a463",
+        "#232629"
+      ]
+    },
+    {
+      "inicio": 179,
+      "fin": 186,
+      "escena": "Suga camina de espaldas hacia la penumbra del remolque seguido de pantalla negra con el logo",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#182c40",
+        "#ffffff"
+      ]
+    }
+  ]
+}

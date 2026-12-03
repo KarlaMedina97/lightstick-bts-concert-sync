@@ -1,0 +1,152 @@
+{
+  "song": "anpanman-practice-record",
+  "yt": "gEzOk284TDg",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-21",
+  "duracion": 235,
+  "aura": "energía superheroica divertida, hip-hop vibrante y coreografía lúdica",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 10,
+      "escena": "Sala de ensayo iluminada con tubos fluorescentes, los integrantes agachados y Jin salta al fondo en pose de superhéroe",
+      "ambiente": "alegria",
+      "colores": [
+        "#F5F5F5",
+        "#8D5B3A",
+        "#2C2C2C"
+      ]
+    },
+    {
+      "inicio": 10,
+      "fin": 30,
+      "escena": "J-Hope toma el centro con enérgico juego de pies y saltos rítmicos sobre el suelo de madera",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#222222",
+        "#7D5133"
+      ]
+    },
+    {
+      "inicio": 30,
+      "fin": 50,
+      "escena": "Pre-coro con Jimin y V liderando formaciones dinámicas con ropa deportiva oscura y dorsales",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#3B3B3B",
+        "#A26B43"
+      ]
+    },
+    {
+      "inicio": 50,
+      "fin": 66,
+      "escena": "Primer estribillo con pasos icónicos de Anpanman volando y puños en alto al unísono",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#1F1F1F",
+        "#8F5E3B"
+      ]
+    },
+    {
+      "inicio": 66,
+      "fin": 87,
+      "escena": "Línea frontal en sincronía realizando rebotes rítmicos y juego cómico de brazos",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#2B2B2B",
+        "#6E472D"
+      ]
+    },
+    {
+      "inicio": 87,
+      "fin": 107,
+      "escena": "Desplazamientos rápidos y giros grupales marcando el ritmo de la base instrumental",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#333333",
+        "#8C5938"
+      ]
+    },
+    {
+      "inicio": 107,
+      "fin": 127,
+      "escena": "Actuación teatral cómica donde los miembros caen exhaustos al suelo mientras RM rapea en el centro con sudadera verde",
+      "ambiente": "drama",
+      "colores": [
+        "#4A5B47",
+        "#FFFFFF",
+        "#1A1A1A"
+      ]
+    },
+    {
+      "inicio": 127,
+      "fin": 144,
+      "escena": "Segundo estribillo con los miembros revividos ejecutando saltos y poses heroicas coordinadas",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#222222",
+        "#7F5335"
+      ]
+    },
+    {
+      "inicio": 144,
+      "fin": 166,
+      "escena": "Juego coreográfico veloz en formación de cuña frente a los espejos de la sala",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#2E2E2E",
+        "#92623F"
+      ]
+    },
+    {
+      "inicio": 166,
+      "fin": 184,
+      "escena": "Puente vocal con Jimin al frente ejecutando movimientos suaves y expresivos",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#404040",
+        "#6F4930"
+      ]
+    },
+    {
+      "inicio": 184,
+      "fin": 204,
+      "escena": "Estribillo culminante con explosión de energía, saltos altos y coreografía completa a máxima velocidad",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#1C1C1C",
+        "#966542"
+      ]
+    },
+    {
+      "inicio": 204,
+      "fin": 225,
+      "escena": "Outro rítmico con pasos continuos de rebote celebrando el final de la rutina",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#262626",
+        "#805234"
+      ]
+    },
+    {
+      "inicio": 225,
+      "fin": 235,
+      "escena": "Pose final fija de superhéroe mirando al techo y cierre con placa negra del logo FESTA",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

@@ -7,7 +7,7 @@
   "primerTiempo": 0.59,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: Rap visceral, crudo y rebelde con beats contundentes y estética urbana decadente",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -17,47 +17,62 @@
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffd000",
       "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff5226",
-      "hex": "#ff5226",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ffffff",
-      "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#8a2be2",
       "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffffff",
+      "hex": "#ffffff",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff7920",
-      "hex": "#ff7920",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#c69255",
+      "hex": "#c69255",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d0471b",
+      "hex": "#d0471b",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#162d59",
+      "hex": "#162d59",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#dcb274",
+      "hex": "#dcb274",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#7898a8",
+      "hex": "#7898a8",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d9ad74",
+      "hex": "#d9ad74",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#7d6b56",
+      "hex": "#7d6b56",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#cf7835",
+      "hex": "#cf7835",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -101,9 +116,9 @@
       "inicio": 4.4,
       "fin": 12.6,
       "seccion": "rap",
-      "evidencia": "graves ×3.9, agudos ×2.2, energía ×1.7 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.9, agudos ×2.2, energía ×1.7 y 2.1 golpes por segundo (pesado) · escena: Interior oscuro de un remolque desordenado con luz azul titilante y restos de un choque",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5226",
+      "color": "#8a2be2",
       "color2": "#ffffff",
       "brillo": 0.9,
       "brilloFin": 0.95,
@@ -128,10 +143,10 @@
       "inicio": 12.6,
       "fin": 39.6,
       "seccion": "rap",
-      "evidencia": "graves ×3.2, agudos ×1.3, energía ×1 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.2, agudos ×1.3, energía ×1 y 1.7 golpes por segundo (pesado) · escena: Primer verso de rap con iluminación cálida de lámparas sobre paneles de madera",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#c69255",
+      "color2": "#8a2be2",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -174,10 +189,10 @@
       "inicio": 39.6,
       "fin": 45.6,
       "seccion": "rap",
-      "evidencia": "graves ×3.9, agudos ×1.7, energía ×1.4 y 1.3 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.9, agudos ×1.7, energía ×1.4 y 1.3 golpes por segundo (pesado) · escena: Primer verso de rap con iluminación cálida de lámparas sobre paneles de madera",
       "sigue": "golpes de bombo y retumbones de bajo",
       "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color2": "#c69255",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -198,10 +213,10 @@
       "inicio": 45.6,
       "fin": 84.6,
       "seccion": "rap",
-      "evidencia": "graves ×3.1, agudos ×1.4, energía ×1.1 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.1, agudos ×1.4, energía ×1.1 y 1.7 golpes por segundo (pesado) · escena: Estribillo explosivo con ráfagas de luz azul, cortes con fuego y Suga soltándose de las ataduras",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#d0471b",
+      "color2": "#162d59",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -255,10 +270,10 @@
       "inicio": 84.6,
       "fin": 120.5,
       "seccion": "rap",
-      "evidencia": "graves ×2.5, agudos ×1.3, energía ×1 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.5, agudos ×1.3, energía ×1 y 1.6 golpes por segundo (pesado) · escena: Segundo verso de rap frenético, destrozando el remolque, salpicaduras de agua y asomándose a la ventana",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#dcb274",
+      "color2": "#7898a8",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -298,10 +313,10 @@
       "inicio": 120.5,
       "fin": 144.5,
       "seccion": "rap",
-      "evidencia": "graves ×2.7, agudos ×1.3, energía ×1 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.7, agudos ×1.3, energía ×1 y 1.6 golpes por segundo (pesado) · escena: Estribillo en el exterior de un camión en marcha cruzando un túnel en tonos azules",
       "sigue": "golpes de bombo y retumbones de bajo",
       "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color2": "#ffffff",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -337,10 +352,10 @@
       "inicio": 144.5,
       "fin": 159.5,
       "seccion": "rap",
-      "evidencia": "graves ×3.4, agudos ×1.2, energía ×1 y 1.5 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.4, agudos ×1.2, energía ×1 y 1.5 golpes por segundo (pesado) · escena: Puente sarcástico, Suga jugando con un encendedor en actitud desafiante y burlona",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#d9ad74",
+      "color2": "#7d6b56",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -371,10 +386,10 @@
       "inicio": 159.5,
       "fin": 174.5,
       "seccion": "rap",
-      "evidencia": "graves ×4.1, agudos ×1.3, energía ×1 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×4.1, agudos ×1.3, energía ×1 y 1.9 golpes por segundo (pesado) · escena: Puente sarcástico, Suga jugando con un encendedor en actitud desafiante y burlona",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#7d6b56",
+      "color2": "#d9ad74",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -407,10 +422,10 @@
       "inicio": 174.5,
       "fin": 181.6,
       "seccion": "rap",
-      "evidencia": "graves ×1.5, agudos ×1.2, energía ×0.9 y 1.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.5, agudos ×1.2, energía ×0.9 y 1.1 golpes por segundo (pesado) · escena: Estribillo final sobre el techo del contenedor en una autopista abierta bajo el cielo anaranjado",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#cf7835",
+      "color2": "#ffffff",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -450,9 +465,9 @@
       "inicio": 182.2,
       "fin": 186.2,
       "seccion": "final",
-      "evidencia": "graves ×0, agudos ×0, energía ×0 y 0 golpes por segundo (final)",
+      "evidencia": "graves ×0, agudos ×0, energía ×0 y 0 golpes por segundo (final) · escena: Suga camina de espaldas hacia la penumbra del remolque seguido de pantalla negra con el logo",
       "sigue": "el pulso del compás",
-      "color": "#ff7920",
+      "color": "#ffffff",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

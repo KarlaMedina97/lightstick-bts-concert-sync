@@ -7,7 +7,7 @@
   "primerTiempo": 0.65,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: Melancolía íntima, introspección y vulnerabilidad vocal en una emotiva balada acústica",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -17,42 +17,42 @@
     {
       "nombre": "#4b1a8a",
       "hex": "#4b1a8a",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffd000",
       "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#8a2be2",
       "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff1f51",
       "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#c8102e",
       "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffc840",
       "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [

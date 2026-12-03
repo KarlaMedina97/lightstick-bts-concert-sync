@@ -7,7 +7,7 @@
   "primerTiempo": 0.32,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: rap introspectivo y contundente de autodescubrimiento con estética hip-hop noventera y simbolismo teatral",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,79 +15,69 @@
   },
   "paleta": [
     {
-      "nombre": "#4b1a8a",
-      "hex": "#4b1a8a",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#0193ff",
-      "hex": "#0193ff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffc840",
       "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#8a2be2",
       "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffd000",
-      "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#f97316",
+      "hex": "#f97316",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff5b20",
-      "hex": "#ff5b20",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#8b5cf6",
+      "hex": "#8b5cf6",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff4119",
-      "hex": "#ff4119",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#7c3aed",
+      "hex": "#7c3aed",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff5b25",
-      "hex": "#ff5b25",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ea580c",
+      "hex": "#ea580c",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#dc2626",
+      "hex": "#dc2626",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#2563eb",
+      "hex": "#2563eb",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffc65e",
-      "hex": "#ffc65e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffd000",
+      "hex": "#ffd000",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff5e23",
-      "hex": "#ff5e23",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#fed7aa",
+      "hex": "#fed7aa",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff7329",
-      "hex": "#ff7329",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#fb923c",
+      "hex": "#fb923c",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -95,10 +85,10 @@
       "inicio": 0,
       "fin": 6.9,
       "seccion": "intro",
-      "evidencia": "graves ×2.3, agudos ×0.6, energía ×0.6 y 1 golpes por segundo (intro)",
+      "evidencia": "graves ×2.3, agudos ×0.6, energía ×0.6 y 1 golpes por segundo (intro) · escena: Logo de Big Hit Entertainment en fondo blanco minimalista",
       "sigue": "el pulso del compás",
-      "color": "#4b1a8a",
-      "color2": "#0193ff",
+      "color": "#ffffff",
+      "color2": "#ffffff",
       "brillo": 0.25,
       "brilloFin": 0.45,
       "transicion": "fundido",
@@ -131,9 +121,9 @@
       "inicio": 9.4,
       "fin": 19.2,
       "seccion": "verso",
-      "evidencia": "graves ×2.4, agudos ×0.8, energía ×0.9 y 1.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.4, agudos ×0.8, energía ×0.9 y 1.1 golpes por segundo (pesado) · escena: RM rapeando en un aula vacía con chaqueta beige y una gran pizarra de fondo",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
+      "color": "#ffc840",
       "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
@@ -155,10 +145,10 @@
       "inicio": 19.2,
       "fin": 27.6,
       "seccion": "verso",
-      "evidencia": "graves ×4.5, agudos ×2.1, energía ×1.8 y 2.4 golpes por segundo (pesado)",
+      "evidencia": "graves ×4.5, agudos ×2.1, energía ×1.8 y 2.4 golpes por segundo (pesado) · escena: RM rapeando en un aula vacía con chaqueta beige y una gran pizarra de fondo",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#ffffff",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -185,10 +175,10 @@
       "inicio": 27.6,
       "fin": 46.4,
       "seccion": "verso",
-      "evidencia": "graves ×1.5, agudos ×1.4, energía ×1.1 y 1.5 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.5, agudos ×1.4, energía ×1.1 y 1.5 golpes por segundo (pesado) · escena: RM con bata bordada oriental alternando entre llamas animadas y fondos púrpura",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#f97316",
+      "color2": "#8b5cf6",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -214,10 +204,10 @@
       "inicio": 46.4,
       "fin": 59,
       "seccion": "verso",
-      "evidencia": "graves ×1.8, agudos ×1.3, energía ×1.2 y 1.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.8, agudos ×1.3, energía ×1.2 y 1.1 golpes por segundo (pesado) · escena: RM rapeando en sala de espejos con tono ámbar y planos con fondo degradado morado",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#7c3aed",
+      "color2": "#ea580c",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -241,10 +231,10 @@
       "inicio": 59,
       "fin": 67.4,
       "seccion": "verso",
-      "evidencia": "graves ×3.8, agudos ×1.5, energía ×1.4 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.8, agudos ×1.5, energía ×1.4 y 2.1 golpes por segundo (pesado) · escena: RM rapeando en sala de espejos con tono ámbar y planos con fondo degradado morado",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5b20",
-      "color2": "#ffc840",
+      "color": "#ea580c",
+      "color2": "#7c3aed",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -268,10 +258,10 @@
       "inicio": 67.4,
       "fin": 75.8,
       "seccion": "verso",
-      "evidencia": "graves ×2.2, agudos ×1.4, energía ×1.2 y 1.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.2, agudos ×1.4, energía ×1.2 y 1.2 golpes por segundo (pesado) · escena: RM rapeando en sala de espejos con tono ámbar y planos con fondo degradado morado",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5b20",
-      "color2": "#ffd000",
+      "color": "#7c3aed",
+      "color2": "#ea580c",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -295,10 +285,10 @@
       "inicio": 75.8,
       "fin": 84.2,
       "seccion": "verso",
-      "evidencia": "graves ×3.4, agudos ×1.5, energía ×1.4 y 2.3 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.4, agudos ×1.5, energía ×1.4 y 2.3 golpes por segundo (pesado) · escena: Aula oscura repleta de graffitis, lente ojo de pez y luces de neón rojas y cianes",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff4119",
-      "color2": "#ffffff",
+      "color": "#dc2626",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -322,10 +312,10 @@
       "inicio": 84.2,
       "fin": 94.6,
       "seccion": "verso",
-      "evidencia": "graves ×1.6, agudos ×1.2, energía ×0.9 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.6, agudos ×1.2, energía ×0.9 y 1.8 golpes por segundo (pesado) · escena: Aula oscura repleta de graffitis, lente ojo de pez y luces de neón rojas y cianes",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#8a2be2",
+      "color2": "#dc2626",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -349,10 +339,10 @@
       "inicio": 94.6,
       "fin": 109.3,
       "seccion": "verso",
-      "evidencia": "graves ×1.3, agudos ×1.3, energía ×1 y 1.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.3, agudos ×1.3, energía ×1 y 1.2 golpes por segundo (pesado) · escena: Montaje rápido entre el patio escolar con cielo azul y el aula oscura con graffitis",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5b25",
-      "color2": "#ffd000",
+      "color": "#dc2626",
+      "color2": "#2563eb",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -397,10 +387,10 @@
       "inicio": 117.7,
       "fin": 134.5,
       "seccion": "coro",
-      "evidencia": "graves ×1.9, agudos ×2.1, energía ×1.6 y 1.5 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.9, agudos ×2.1, energía ×1.6 y 1.5 golpes por segundo (brillo) · escena: RM vestido de blanco frente a cortinas durazno y la aparición de un avatar gigante CGI",
       "sigue": "el pulso del compás",
-      "color": "#ffc65e",
-      "color2": "#ffffff",
+      "color": "#ffffff",
+      "color2": "#fed7aa",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -433,9 +423,9 @@
       "inicio": 134.5,
       "fin": 151.2,
       "seccion": "verso",
-      "evidencia": "graves ×1.7, agudos ×1.2, energía ×1 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.7, agudos ×1.2, energía ×1 y 1.6 golpes por segundo (pesado) · escena: RM de traje escolar rodeado de maniquíes idénticos de rostro plateado",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5e23",
+      "color": "#fb923c",
       "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
@@ -467,10 +457,10 @@
       "inicio": 151.2,
       "fin": 163.8,
       "seccion": "verso",
-      "evidencia": "graves ×1.4, agudos ×1.5, energía ×1.1 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.4, agudos ×1.5, energía ×1.1 y 1.7 golpes por segundo (pesado) · escena: RM de traje escolar rodeado de maniquíes idénticos de rostro plateado",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5e23",
-      "color2": "#ffc840",
+      "color": "#ffffff",
+      "color2": "#fb923c",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -496,10 +486,10 @@
       "inicio": 163.8,
       "fin": 170.1,
       "seccion": "verso",
-      "evidencia": "graves ×1.1, agudos ×1.1, energía ×1 y 1.3 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.1, agudos ×1.1, energía ×1 y 1.3 golpes por segundo (pesado) · escena: RM sobre un podio blanco frente a una multitud de clones y maniquíes anatómicos",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#f97316",
+      "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -518,9 +508,9 @@
       "inicio": 170.1,
       "fin": 178.3,
       "seccion": "final",
-      "evidencia": "graves ×0.9, agudos ×1.2, energía ×0.8 y 0.9 golpes por segundo (final)",
+      "evidencia": "graves ×0.9, agudos ×1.2, energía ×0.8 y 0.9 golpes por segundo (final) · escena: RM sobre un podio blanco frente a una multitud de clones y maniquíes anatómicos",
       "sigue": "el pulso del compás",
-      "color": "#ff7329",
+      "color": "#ffffff",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

@@ -1,0 +1,183 @@
+{
+  "song": "bst",
+  "yt": "hmE9f-TEutc",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-13",
+  "duracion": 363,
+  "aura": "sensualidad barroca, misterio y tentación con ritmo moombahton apasionado",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Logo animado de Big Hit en fondo blanco minimalista",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#cccccc"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 56.5,
+      "escena": "Galería de arte clásico con estatuas y cuadros renacentistas, Jin contemplando 'La caída de los ángeles rebeldes'",
+      "ambiente": "tension",
+      "colores": [
+        "#d4c4a8",
+        "#2c2826",
+        "#e8ded1"
+      ]
+    },
+    {
+      "inicio": 56.5,
+      "fin": 87,
+      "escena": "Comienzo del tema con coreografía elegante en el salón blanco con luz cenital, Jungkook levitando",
+      "ambiente": "fuerza",
+      "colores": [
+        "#eae5dc",
+        "#181a24",
+        "#30415d"
+      ]
+    },
+    {
+      "inicio": 87,
+      "fin": 97.5,
+      "escena": "Suga rapeando en una habitación azulada con densa niebla verde esmeralda",
+      "ambiente": "tension",
+      "colores": [
+        "#0b2239",
+        "#2ecc71"
+      ]
+    },
+    {
+      "inicio": 97.5,
+      "fin": 117,
+      "escena": "RM con licor de ajenjo y humo de colores, J-Hope en un estanque frente a la Piedad sosteniendo un arco",
+      "ambiente": "drama",
+      "colores": [
+        "#164a41",
+        "#ff007f",
+        "#090a0f"
+      ]
+    },
+    {
+      "inicio": 117,
+      "fin": 139,
+      "escena": "Coreografía grupal enérgica alternando con Jin bajo un velo translúcido y Jungkook suspendido",
+      "ambiente": "fuerza",
+      "colores": [
+        "#f3efe6",
+        "#1c1c1c",
+        "#bfa780"
+      ]
+    },
+    {
+      "inicio": 139,
+      "fin": 160,
+      "escena": "Drop rítmico 'manhi manhi', banquete al aire libre frente a un cielo crepuscular encendido de tonos carmesí",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e05263",
+        "#ff7a59",
+        "#1f1d36"
+      ]
+    },
+    {
+      "inicio": 160,
+      "fin": 180,
+      "escena": "J-Hope y Suga interpretando partes rápidas entre estatuas y salpicaduras de pintura abstracta",
+      "ambiente": "fuerza",
+      "colores": [
+        "#101b38",
+        "#c5a059",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 180,
+      "fin": 201,
+      "escena": "Jimin bailando en el centro del atrio, habitación invadida de humo verde menta y manzana roja",
+      "ambiente": "melancolia",
+      "colores": [
+        "#204051",
+        "#84a9ac",
+        "#dfd8c8"
+      ]
+    },
+    {
+      "inicio": 201,
+      "fin": 221,
+      "escena": "Coro 'manhi manhi' en un pasillo oscuro bañado en luz de neón fucsia y magenta brillante",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ff007f",
+        "#800080",
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 221,
+      "fin": 242,
+      "escena": "Puente melódico suave, Jungkook flotando en el aire y Jimin vendado cayendo de rodillas",
+      "ambiente": "drama",
+      "colores": [
+        "#7286a0",
+        "#192231",
+        "#e3d3b7"
+      ]
+    },
+    {
+      "inicio": 242,
+      "fin": 259,
+      "escena": "Fondo rojo carmesí absoluto con silueta negra soltando un globo y narración en off",
+      "ambiente": "tension",
+      "colores": [
+        "#b30000",
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 259,
+      "fin": 280,
+      "escena": "Suga tocando el órgano tubular en penumbra mientras los miembros abandonan la galería corriendo",
+      "ambiente": "drama",
+      "colores": [
+        "#111116",
+        "#ffffff",
+        "#434b5c"
+      ]
+    },
+    {
+      "inicio": 280,
+      "fin": 333,
+      "escena": "Jin se detiene, V le cubre los ojos y revela la estatua alada negra a la que Jin besa; cicatrices de alas en la espalda de V",
+      "ambiente": "climax",
+      "colores": [
+        "#e8ded1",
+        "#1a1a1a",
+        "#7a5c43"
+      ]
+    },
+    {
+      "inicio": 333,
+      "fin": 354,
+      "escena": "Estallido final con fuentes de agua tintada, lágrimas de cera verde y coreografía culminante",
+      "ambiente": "climax",
+      "colores": [
+        "#00a86b",
+        "#d1526d",
+        "#1a1a24"
+      ]
+    },
+    {
+      "inicio": 354,
+      "fin": 363,
+      "escena": "Jin frente al espejo con flores y el rostro comenzando a resquebrajarse en silencio",
+      "ambiente": "melancolia",
+      "colores": [
+        "#1f2421",
+        "#e0cfb8",
+        "#8b0000"
+      ]
+    }
+  ]
+}

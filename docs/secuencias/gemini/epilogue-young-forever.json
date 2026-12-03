@@ -1,0 +1,141 @@
+{
+  "song": "epilogue-young-forever",
+  "yt": "LbvE0FV_70U",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-14",
+  "duracion": 205,
+  "aura": "Nostalgia esperanzadora y juventud eterna con armonías emotivas",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 23,
+      "escena": "Logo de Big Hit, pantalla negra con caracteres coreanos y estática de video con el título Young Forever",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#0A0A0A"
+      ]
+    },
+    {
+      "inicio": 23,
+      "fin": 38,
+      "escena": "Vista cenital del laberinto de vallas metálicas, bandada de aves y destello de luz sobre la cerca",
+      "ambiente": "tension",
+      "colores": [
+        "#96A5B4",
+        "#DDE4EB",
+        "#576675"
+      ]
+    },
+    {
+      "inicio": 38,
+      "fin": 60,
+      "escena": "RM camina entre humo por el laberinto, cintas blancas en la malla, Jin observando y recuerdos del pasado",
+      "ambiente": "melancolia",
+      "colores": [
+        "#8FA0B0",
+        "#D8E0E8",
+        "#333A42"
+      ]
+    },
+    {
+      "inicio": 60,
+      "fin": 72,
+      "escena": "Suga avanza junto a la reja mientras arden fotografías polaroid en el suelo y fuego en la habitación",
+      "ambiente": "drama",
+      "colores": [
+        "#E05E1B",
+        "#2A2320",
+        "#B2B8BE"
+      ]
+    },
+    {
+      "inicio": 72,
+      "fin": 83,
+      "escena": "Jungkook sentado en el suelo del laberinto sosteniendo una pluma blanca con cortes a recuerdos oscuros",
+      "ambiente": "melancolia",
+      "colores": [
+        "#7B8B9B",
+        "#C5CBD3",
+        "#282930"
+      ]
+    },
+    {
+      "inicio": 83,
+      "fin": 93,
+      "escena": "J-Hope apoyado en la malla metálica bajo una lluvia de plumas blancas y memorias corriendo en la noche",
+      "ambiente": "melancolia",
+      "colores": [
+        "#8E9FA9",
+        "#E8ECF0",
+        "#3E4652"
+      ]
+    },
+    {
+      "inicio": 93,
+      "fin": 107,
+      "escena": "Jimin con el cabello húmedo contra la cerca y corriendo apresurado, fuego en el agua y V corriendo",
+      "ambiente": "tension",
+      "colores": [
+        "#687B8E",
+        "#AFC0CF",
+        "#262B34"
+      ]
+    },
+    {
+      "inicio": 107,
+      "fin": 128,
+      "escena": "Inicio del estribillo con planos cenitales del laberinto, los miembros corriendo desesperados por las verjas",
+      "ambiente": "emocion",
+      "colores": [
+        "#778B9E",
+        "#D5DEE6",
+        "#C85E42"
+      ]
+    },
+    {
+      "inicio": 128,
+      "fin": 146,
+      "escena": "Montaje veloz de recuerdos de HYYH: carreras por la playa, riñas, risas compartidas y monitores CRT",
+      "ambiente": "melancolia",
+      "colores": [
+        "#C97657",
+        "#445C73",
+        "#1F232A"
+      ]
+    },
+    {
+      "inicio": 146,
+      "fin": 162,
+      "escena": "Perspectiva invertida de la pista de aterrizaje y V de espaldas bajo un cielo teñido de tonos pastel",
+      "ambiente": "calma",
+      "colores": [
+        "#D69DA6",
+        "#E8B3A4",
+        "#5F6072"
+      ]
+    },
+    {
+      "inicio": 162,
+      "fin": 183,
+      "escena": "Los siete integrantes reunidos caminan y luego corren libres por la pista de despegue hacia el atardecer",
+      "ambiente": "climax",
+      "colores": [
+        "#EA997F",
+        "#C47384",
+        "#483D50"
+      ]
+    },
+    {
+      "inicio": 183,
+      "fin": 205,
+      "escena": "El grupo corre hacia el horizonte crepuscular con brazos abiertos, avión en el cielo y televisor en el suelo",
+      "ambiente": "emocion",
+      "colores": [
+        "#D08595",
+        "#EEAD92",
+        "#2B2433"
+      ]
+    }
+  ]
+}

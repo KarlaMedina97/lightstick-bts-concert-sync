@@ -7,7 +7,7 @@
   "primerTiempo": 0.53,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: dulzura etérea, calidez romántica y serenidad cósmica",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,69 +15,39 @@
   },
   "paleta": [
     {
-      "nombre": "#4b1a8a",
-      "hex": "#4b1a8a",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#4fbfff",
-      "hex": "#4fbfff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#4fdfff",
-      "hex": "#4fdfff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff3576",
-      "hex": "#ff3576",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#8a2be2",
       "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffd000",
-      "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#48a9a6",
+      "hex": "#48a9a6",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffdd2a",
-      "hex": "#ffdd2a",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#facc15",
+      "hex": "#facc15",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#326bff",
-      "hex": "#326bff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#1d4ed8",
+      "hex": "#1d4ed8",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#fef08a",
+      "hex": "#fef08a",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#266bff",
-      "hex": "#266bff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#2563eb",
+      "hex": "#2563eb",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -85,10 +55,10 @@
       "inicio": 0,
       "fin": 7,
       "seccion": "intro",
-      "evidencia": "graves ×6.9, agudos ×1.1, energía ×0.7 y 1.6 golpes por segundo (intro)",
+      "evidencia": "graves ×6.9, agudos ×1.1, energía ×0.7 y 1.6 golpes por segundo (intro) · escena: Logo de Big Hit Entertainment en animación 3D minimalista sobre fondo blanco",
       "sigue": "el pulso del compás",
-      "color": "#4b1a8a",
-      "color2": "#4fbfff",
+      "color": "#ffffff",
+      "color2": "#ffffff",
       "brillo": 0.25,
       "brilloFin": 0.45,
       "transicion": "fundido",
@@ -124,9 +94,9 @@
       "inicio": 9.1,
       "fin": 17.1,
       "seccion": "verso",
-      "evidencia": "graves ×10.8, agudos ×1.7, energía ×1.2 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×10.8, agudos ×1.7, energía ×1.2 y 1.9 golpes por segundo (pesado) · escena: Vista de la Tierra en el espacio profundo y acercamiento a la pupila del ojo",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
+      "color": "#8a2be2",
       "color2": "#ffffff",
       "brillo": 0.75,
       "brilloFin": 0.85,
@@ -146,10 +116,10 @@
       "inicio": 17.1,
       "fin": 44.6,
       "seccion": "verso",
-      "evidencia": "graves ×2.6, agudos ×2.2, energía ×1.1 y 0.5 golpes por segundo (medio)",
+      "evidencia": "graves ×2.6, agudos ×2.2, energía ×1.1 y 0.5 golpes por segundo (medio) · escena: Jimin cantando en una habitación de luz cian tenue y bajo sábanas blancas con un cactus",
       "sigue": "el pulso del compás",
-      "color": "#4fdfff",
-      "color2": "#ff1f51",
+      "color": "#48a9a6",
+      "color2": "#ffffff",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -172,10 +142,10 @@
       "inicio": 44.6,
       "fin": 58.4,
       "seccion": "verso",
-      "evidencia": "graves ×15.9, agudos ×2.7, energía ×1.5 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×15.9, agudos ×2.7, energía ×1.5 y 1.7 golpes por segundo (pesado) · escena: Habitación blanca bajo una claraboya donde Jimin interactúa con una pequeña esfera amarilla",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff3576",
-      "color2": "#ffc840",
+      "color": "#facc15",
+      "color2": "#8a2be2",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -196,10 +166,10 @@
       "inicio": 58.4,
       "fin": 74.9,
       "seccion": "verso",
-      "evidencia": "graves ×15.4, agudos ×2.6, energía ×1.4 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×15.4, agudos ×2.6, energía ×1.4 y 1.7 golpes por segundo (pesado) · escena: Eclipse solar parcial, esfera gigante amarilla y ventanal abierto al mar turquesa",
       "sigue": "golpes de bombo y retumbones de bajo",
       "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color2": "#facc15",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -221,9 +191,9 @@
       "inicio": 74.9,
       "fin": 88.7,
       "seccion": "verso",
-      "evidencia": "graves ×2.7, agudos ×1.7, energía ×1 y 1.6 golpes por segundo (medio)",
+      "evidencia": "graves ×2.7, agudos ×1.7, energía ×1 y 1.6 golpes por segundo (medio) · escena: Cielo nocturno tapizado de estrellas azules y enorme luna llena luminosa",
       "sigue": "el pulso del compás",
-      "color": "#ffdd2a",
+      "color": "#1d4ed8",
       "color2": "#8a2be2",
       "brillo": 0.5,
       "brilloFin": 0.6,
@@ -244,10 +214,10 @@
       "inicio": 88.7,
       "fin": 105.2,
       "seccion": "verso",
-      "evidencia": "graves ×2.1, agudos ×1.8, energía ×1 y 1.4 golpes por segundo (medio)",
+      "evidencia": "graves ×2.1, agudos ×1.8, energía ×1 y 1.4 golpes por segundo (medio) · escena: Jimin acariciando un gato calicó en la penumbra de la ventana y cantando en luz blanca",
       "sigue": "el pulso del compás",
-      "color": "#326bff",
-      "color2": "#ffc840",
+      "color": "#fef08a",
+      "color2": "#ffffff",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -268,10 +238,10 @@
       "inicio": 105.2,
       "fin": 119,
       "seccion": "verso",
-      "evidencia": "graves ×11.8, agudos ×2.3, energía ×1.5 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×11.8, agudos ×2.3, energía ×1.5 y 1.8 golpes por segundo (pesado) · escena: Jimin cae hacia atrás en una lluvia de estrellas fugaces y la habitación tiembla intensamente",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#2563eb",
+      "color2": "#8a2be2",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -293,10 +263,10 @@
       "inicio": 119,
       "fin": 135.5,
       "seccion": "verso",
-      "evidencia": "graves ×9.2, agudos ×2.3, energía ×1.2 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×9.2, agudos ×2.3, energía ×1.2 y 1.6 golpes por segundo (pesado) · escena: Jimin suspendido en ingravidez cósmica, mirando por el telescopio con un globo amarillo",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#facc15",
+      "color2": "#8a2be2",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -336,9 +306,9 @@
       "inicio": 138.1,
       "fin": 151.5,
       "seccion": "final",
-      "evidencia": "graves ×0.3, agudos ×0.3, energía ×0.4 y 0 golpes por segundo (final)",
+      "evidencia": "graves ×0.3, agudos ×0.3, energía ×0.4 y 0 golpes por segundo (final) · escena: Destello final del eclipse solar y Jimin sonriendo sentado pacíficamente en la habitación blanca",
       "sigue": "el pulso del compás",
-      "color": "#266bff",
+      "color": "#ffffff",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

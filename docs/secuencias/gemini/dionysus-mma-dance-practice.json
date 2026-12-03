@@ -1,0 +1,227 @@
+{
+  "song": "dionysus-mma-dance-practice",
+  "yt": "bccr1BwNI0Y",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-25",
+  "duracion": 369,
+  "aura": "Poder mitológico, euforia rock-hip hop y coreografía acrobática de máxima potencia",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 11,
+      "escena": "Bailarines vestidos de negro alineados cabizbajos en estudio blanco",
+      "ambiente": "tension",
+      "colores": [
+        "#FFFFFF",
+        "#1A1A1A"
+      ]
+    },
+    {
+      "inicio": 11,
+      "fin": 23,
+      "escena": "Apertura de la formación revelando a BTS sentados sobre la mesa ornamental",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#2B2B2B",
+        "#8C7B6B"
+      ]
+    },
+    {
+      "inicio": 23,
+      "fin": 44.5,
+      "escena": "Verso de rap de RM sobre la mesa mientras los demás realizan movimientos precisos",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#3A3A3A",
+        "#B0A8A0"
+      ]
+    },
+    {
+      "inicio": 44.5,
+      "fin": 55.5,
+      "escena": "Pre-coro con saltos enérgicos y relevos vocales sobre la mesa",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#4A5568",
+        "#1A202C"
+      ]
+    },
+    {
+      "inicio": 55.5,
+      "fin": 67,
+      "escena": "Transición pausada con Jin y J-Hope interactuando frente a la mesa",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#D2D6DC",
+        "#2D3748"
+      ]
+    },
+    {
+      "inicio": 67,
+      "fin": 89,
+      "escena": "Primer estribillo con coreografía explosiva y coordinada de todo el grupo",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#111827",
+        "#854D0E"
+      ]
+    },
+    {
+      "inicio": 89,
+      "fin": 99.5,
+      "escena": "Canto grupal rítmico con formación abierta y energía festiva",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#1F2937",
+        "#6B7280"
+      ]
+    },
+    {
+      "inicio": 99.5,
+      "fin": 121,
+      "escena": "Versos de J-Hope y V alrededor del podio con juego de pasos ágiles",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#78350F",
+        "#374151"
+      ]
+    },
+    {
+      "inicio": 121,
+      "fin": 143,
+      "escena": "Segundo pre-coro con desplazamiento sincronizado hacia el frente",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#4B5563",
+        "#1F2937"
+      ]
+    },
+    {
+      "inicio": 143,
+      "fin": 165,
+      "escena": "Segundo coro intenso con cambios dinámicos de nivel y formación",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#111827",
+        "#312E81"
+      ]
+    },
+    {
+      "inicio": 165,
+      "fin": 187,
+      "escena": "Rap feroz de Suga rodeado por el cuerpo de bailarines alrededor del trono",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#7F1D1D",
+        "#18181B"
+      ]
+    },
+    {
+      "inicio": 187,
+      "fin": 229,
+      "escena": "Transición épica MMA: despliegue de la larga mesa negra estilo banquete y percusión corporal",
+      "ambiente": "drama",
+      "colores": [
+        "#FFFFFF",
+        "#0A0A0A",
+        "#7F1D1D"
+      ]
+    },
+    {
+      "inicio": 229,
+      "fin": 255,
+      "escena": "Dance break acrobático con saltos, giros y carreras sobre la extensa mesa",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#000000",
+        "#4B5563"
+      ]
+    },
+    {
+      "inicio": 255,
+      "fin": 283,
+      "escena": "Desplazamiento longitudinal de los integrantes corriendo y saltando a lo largo del tablón",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#18181B",
+        "#9CA3AF"
+      ]
+    },
+    {
+      "inicio": 283,
+      "fin": 298,
+      "escena": "Drop de bajo demoledor con saltos hacia adelante desde la mesa al suelo",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#0F172A",
+        "#64748B"
+      ]
+    },
+    {
+      "inicio": 298,
+      "fin": 308,
+      "escena": "Pausa dramática con llamada vocal desafiante mientras se reacomoda el escenario",
+      "ambiente": "tension",
+      "colores": [
+        "#FFFFFF",
+        "#1E293B"
+      ]
+    },
+    {
+      "inicio": 308,
+      "fin": 330,
+      "escena": "Coro final apoteósico con BTS y decenas de bailarines en máxima sincronía",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#000000",
+        "#7F1D1D"
+      ]
+    },
+    {
+      "inicio": 330,
+      "fin": 353,
+      "escena": "Remate rock con sillas colocadas sobre las mesas y baile eufórico",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#111827",
+        "#475569"
+      ]
+    },
+    {
+      "inicio": 353,
+      "fin": 361,
+      "escena": "Pose final sentados en fila sobre las sillas del trono recuperando el aliento",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#334155",
+        "#0F172A"
+      ]
+    },
+    {
+      "inicio": 361,
+      "fin": 369,
+      "escena": "Pantalla negra final con logotipo de Big Hit",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

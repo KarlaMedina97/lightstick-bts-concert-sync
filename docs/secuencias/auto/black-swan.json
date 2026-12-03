@@ -7,7 +7,7 @@
   "primerTiempo": 0.03,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: melancolía dramática y fuerza artística teatral",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,79 +15,79 @@
   },
   "paleta": [
     {
-      "nombre": "#4b1a8a",
-      "hex": "#4b1a8a",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff9b10",
-      "hex": "#ff9b10",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#8a2be2",
-      "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff7a00",
-      "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ffd000",
-      "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffc840",
       "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff781b",
-      "hex": "#ff781b",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ff7a00",
+      "hex": "#ff7a00",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff760b",
-      "hex": "#ff760b",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffd000",
+      "hex": "#ffd000",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffb81a",
-      "hex": "#ffb81a",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#c4923e",
+      "hex": "#c4923e",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff7e1b",
-      "hex": "#ff7e1b",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#8a2be2",
+      "hex": "#8a2be2",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#b388ff",
-      "hex": "#b388ff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#c59b27",
+      "hex": "#c59b27",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff8f02",
-      "hex": "#ff8f02",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#cca643",
+      "hex": "#cca643",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#bfa15f",
+      "hex": "#bfa15f",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#967530",
+      "hex": "#967530",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#8e6e33",
+      "hex": "#8e6e33",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#cba864",
+      "hex": "#cba864",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#b58d3d",
+      "hex": "#b58d3d",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d4af37",
+      "hex": "#d4af37",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#876f3b",
+      "hex": "#876f3b",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -95,10 +95,10 @@
       "inicio": 0,
       "fin": 6.9,
       "seccion": "intro",
-      "evidencia": "graves ×2.9, agudos ×0.5, energía ×0.4 y 1 golpes por segundo (intro)",
+      "evidencia": "graves ×2.9, agudos ×0.5, energía ×0.4 y 1 golpes por segundo (intro) · escena: Logo de Big Hit sobre fondo blanco minimalista",
       "sigue": "el pulso del compás",
-      "color": "#4b1a8a",
-      "color2": "#ff9b10",
+      "color": "#ffffff",
+      "color2": "#ffffff",
       "brillo": 0.25,
       "brilloFin": 0.45,
       "transicion": "fundido",
@@ -131,10 +131,10 @@
       "inicio": 9.1,
       "fin": 22.1,
       "seccion": "verso",
-      "evidencia": "graves ×0.8, agudos ×0.2, energía ×0.4 y 0.5 golpes por segundo (suave)",
+      "evidencia": "graves ×0.8, agudos ×0.2, energía ×0.4 y 0.5 golpes por segundo (suave) · escena: Jimin y el grupo en trajes blancos en escenario oscuro bajo un foco puntual",
       "sigue": "el pulso del compás",
-      "color": "#8a2be2",
-      "color2": "#ff9b10",
+      "color": "#ffc840",
+      "color2": "#ffffff",
       "brillo": 0.35,
       "brilloFin": 0.5,
       "transicion": "fundido",
@@ -167,10 +167,10 @@
       "inicio": 36.8,
       "fin": 58.9,
       "seccion": "verso",
-      "evidencia": "graves ×13, agudos ×2.8, energía ×1.6 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×13, agudos ×2.8, energía ×1.6 y 1.9 golpes por segundo (pesado) · escena: Suga rapea frente al telón barroco mientras su sombra cobra vida propia",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#c4923e",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -209,10 +209,10 @@
       "inicio": 58.9,
       "fin": 66.3,
       "seccion": "verso",
-      "evidencia": "graves ×15.3, agudos ×2.3, energía ×1.5 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×15.3, agudos ×2.3, energía ×1.5 y 2 golpes por segundo (pesado) · escena: V canta bajo la gran araña de cristal y Jimin baila solo bajo la luz cenital",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#ffffff",
+      "color2": "#c59b27",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -236,10 +236,10 @@
       "inicio": 66.3,
       "fin": 73.9,
       "seccion": "verso",
-      "evidencia": "graves ×9.6, agudos ×2.1, energía ×1.2 y 1.7 golpes por segundo (medio)",
+      "evidencia": "graves ×9.6, agudos ×2.1, energía ×1.2 y 1.7 golpes por segundo (medio) · escena: V canta bajo la gran araña de cristal y Jimin baila solo bajo la luz cenital",
       "sigue": "el pulso del compás",
-      "color": "#ff781b",
-      "color2": "#ff1f51",
+      "color": "#c59b27",
+      "color2": "#ffffff",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -282,10 +282,10 @@
       "inicio": 74.3,
       "fin": 83.5,
       "seccion": "coro",
-      "evidencia": "graves ×11, agudos ×3, energía ×1.7 y 1.8 golpes por segundo (brillo)",
+      "evidencia": "graves ×11, agudos ×3, energía ×1.7 y 1.8 golpes por segundo (brillo) · escena: Estribillo con coreografía grupal en trajes negros en el salón dorado",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#ffffff",
+      "color2": "#cca643",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -311,10 +311,10 @@
       "inicio": 83.5,
       "fin": 100.6,
       "seccion": "verso",
-      "evidencia": "graves ×13.9, agudos ×2.6, energía ×1.6 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×13.9, agudos ×2.6, energía ×1.6 y 1.9 golpes por segundo (pesado) · escena: Post-estribillo con danza intensa alternando trajes blancos y negros",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#bfa15f",
+      "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -367,10 +367,10 @@
       "inicio": 112.9,
       "fin": 127.6,
       "seccion": "coro 2",
-      "evidencia": "graves ×12.3, agudos ×3, energía ×1.6 y 1.9 golpes por segundo (brillo)",
+      "evidencia": "graves ×12.3, agudos ×3, energía ×1.6 y 1.9 golpes por segundo (brillo) · escena: J-Hope rapea intensamente en la escalinata con sombras expresivas",
       "sigue": "el pulso del compás",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#967530",
+      "color2": "#ffd000",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -402,10 +402,10 @@
       "inicio": 127.6,
       "fin": 137.4,
       "seccion": "verso",
-      "evidencia": "graves ×12.1, agudos ×2.3, energía ×1.4 y 1.7 golpes por segundo (medio)",
+      "evidencia": "graves ×12.1, agudos ×2.3, energía ×1.4 y 1.7 golpes por segundo (medio) · escena: Suga rapea en el salón y baila con su sombra en el escenario histórico",
       "sigue": "el pulso del compás",
-      "color": "#ff760b",
-      "color2": "#8a2be2",
+      "color": "#8a2be2",
+      "color2": "#8e6e33",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -432,10 +432,10 @@
       "inicio": 137.4,
       "fin": 144.8,
       "seccion": "verso",
-      "evidencia": "graves ×16.2, agudos ×2.2, energía ×1.4 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×16.2, agudos ×2.2, energía ×1.4 y 2.2 golpes por segundo (pesado) · escena: Jungkook en el palco del teatro y Jin en la sala de espejos con bombillas",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#cba864",
+      "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -459,10 +459,10 @@
       "inicio": 144.8,
       "fin": 157.1,
       "seccion": "verso",
-      "evidencia": "graves ×10.6, agudos ×2.4, energía ×1.4 y 1.7 golpes por segundo (medio)",
+      "evidencia": "graves ×10.6, agudos ×2.4, energía ×1.4 y 1.7 golpes por segundo (medio) · escena: Jungkook en el palco del teatro y Jin en la sala de espejos con bombillas",
       "sigue": "el pulso del compás",
-      "color": "#ffb81a",
-      "color2": "#ffc840",
+      "color": "#ffffff",
+      "color2": "#cba864",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -491,10 +491,10 @@
       "inicio": 157.1,
       "fin": 166.9,
       "seccion": "verso",
-      "evidencia": "graves ×13.1, agudos ×2.9, energía ×1.8 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×13.1, agudos ×2.9, energía ×1.8 y 1.8 golpes por segundo (pesado) · escena: Segundo estribillo con coreografía potente en trajes oscuros",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#b58d3d",
+      "color2": "#ff7a00",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -519,10 +519,10 @@
       "inicio": 166.9,
       "fin": 179.2,
       "seccion": "verso",
-      "evidencia": "graves ×10.9, agudos ×2.1, energía ×1.4 y 1.9 golpes por segundo (medio)",
+      "evidencia": "graves ×10.9, agudos ×2.1, energía ×1.4 y 1.9 golpes por segundo (medio) · escena: Jimin danza contemporánea en el suelo bajo haz de reflector y Jin frente a su reflejo",
       "sigue": "el pulso del compás",
-      "color": "#ff7e1b",
-      "color2": "#ff1f51",
+      "color": "#ffffff",
+      "color2": "#d4af37",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -552,10 +552,10 @@
       "inicio": 179.2,
       "fin": 191.4,
       "seccion": "puente",
-      "evidencia": "graves ×0.5, agudos ×0.6, energía ×0.5 y 0.1 golpes por segundo (suave)",
+      "evidencia": "graves ×0.5, agudos ×0.6, energía ×0.5 y 0.1 golpes por segundo (suave) · escena: Clímax final con danza enérgica a contraluz proyectando largas sombras",
       "sigue": "el pulso del compás",
-      "color": "#b388ff",
-      "color2": "#ff8f02",
+      "color": "#876f3b",
+      "color2": "#ffffff",
       "brillo": 0.35,
       "brilloFin": 0.5,
       "transicion": "fundido",
@@ -570,9 +570,9 @@
       "inicio": 191.4,
       "fin": 217.7,
       "seccion": "final",
-      "evidencia": "graves ×0.5, agudos ×0.1, energía ×0.2 y 0.1 golpes por segundo (final)",
+      "evidencia": "graves ×0.5, agudos ×0.1, energía ×0.2 y 0.1 golpes por segundo (final) · escena: Pose final del grupo en silueta bajo el reflector central del teatro",
       "sigue": "el pulso del compás",
-      "color": "#ff8f02",
+      "color": "#ffffff",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

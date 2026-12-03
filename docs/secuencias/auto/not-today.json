@@ -7,7 +7,7 @@
   "primerTiempo": 0.38,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: poder revolucionario, intensidad marcial y coreografía explosiva de rebelión",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,79 +15,134 @@
   },
   "paleta": [
     {
-      "nombre": "#ff5f86",
-      "hex": "#ff5f86",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffd000",
       "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e87a38",
+      "hex": "#e87a38",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#9b6a87",
+      "hex": "#9b6a87",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#8a2be2",
       "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffc840",
+      "hex": "#ffc840",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#4085ff",
-      "hex": "#4085ff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#536b82",
+      "hex": "#536b82",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff2a19",
-      "hex": "#ff2a19",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#1c3d6a",
+      "hex": "#1c3d6a",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff5f75",
-      "hex": "#ff5f75",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#d18a2c",
+      "hex": "#d18a2c",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff657a",
-      "hex": "#ff657a",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e0272b",
+      "hex": "#e0272b",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff5f83",
-      "hex": "#ff5f83",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#d3923c",
+      "hex": "#d3923c",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff4b78",
-      "hex": "#ff4b78",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#c27c2b",
+      "hex": "#c27c2b",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff5784",
-      "hex": "#ff5784",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#f48082",
+      "hex": "#f48082",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#e666ff",
-      "hex": "#e666ff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#b9536f",
+      "hex": "#b9536f",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#8d3450",
+      "hex": "#8d3450",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#fb7b79",
+      "hex": "#fb7b79",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#144abf",
+      "hex": "#144abf",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#0a1c4d",
+      "hex": "#0a1c4d",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d293a9",
+      "hex": "#d293a9",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#47323d",
+      "hex": "#47323d",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#e33238",
+      "hex": "#e33238",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#a45579",
+      "hex": "#a45579",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#aa778b",
+      "hex": "#aa778b",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#8c5574",
+      "hex": "#8c5574",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#31395e",
+      "hex": "#31395e",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -113,9 +168,9 @@
       "inicio": 0.6,
       "fin": 4.7,
       "seccion": "rap",
-      "evidencia": "graves ×1.8, agudos ×0.4, energía ×0.5 y 1.5 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.8, agudos ×0.4, energía ×0.5 y 1.5 golpes por segundo (pesado) · escena: Logotipo de Big Hit sobre fondo blanco y transición a pantalla oscura",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5f86",
+      "color": "#ffffff",
       "color2": "#ffffff",
       "brillo": 0.9,
       "brilloFin": 0.95,
@@ -153,10 +208,10 @@
       "inicio": 11.3,
       "fin": 20,
       "seccion": "rap",
-      "evidencia": "graves ×3, agudos ×0.4, energía ×0.6 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×3, agudos ×0.4, energía ×0.6 y 2.2 golpes por segundo (pesado) · escena: Vista aérea de cantera rocosa, multitud encapuchada corriendo, primer plano de Jungkook y estallido con título",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5f86",
-      "color2": "#ffc840",
+      "color": "#e87a38",
+      "color2": "#9b6a87",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -214,10 +269,10 @@
       "inicio": 28.7,
       "fin": 35.2,
       "seccion": "rap",
-      "evidencia": "graves ×1.8, agudos ×1.4, energía ×1.1 y 1.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.8, agudos ×1.4, energía ×1.1 y 1.2 golpes por segundo (pesado) · escena: RM camina solitario por un estacionamiento subterráneo oscuro hacia un potente halo azul",
       "sigue": "golpes de bombo y retumbones de bajo",
       "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color2": "#ffffff",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -235,10 +290,10 @@
       "inicio": 35.2,
       "fin": 43.9,
       "seccion": "rap",
-      "evidencia": "graves ×1.5, agudos ×0, energía ×0.2 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.5, agudos ×0, energía ×0.2 y 1.6 golpes por segundo (pesado) · escena: RM camina solitario por un estacionamiento subterráneo oscuro hacia un potente halo azul",
       "sigue": "golpes de bombo y retumbones de bajo",
       "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color2": "#8a2be2",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -255,10 +310,10 @@
       "inicio": 43.9,
       "fin": 50.3,
       "seccion": "verso",
-      "evidencia": "graves ×0.6, agudos ×0.1, energía ×0.1 y 0 golpes por segundo (suave)",
+      "evidencia": "graves ×0.6, agudos ×0.1, energía ×0.1 y 0 golpes por segundo (suave) · escena: RM camina solitario por un estacionamiento subterráneo oscuro hacia un potente halo azul",
       "sigue": "el pulso del compás",
-      "color": "#8a2be2",
-      "color2": "#4085ff",
+      "color": "#536b82",
+      "color2": "#1c3d6a",
       "brillo": 0.35,
       "brilloFin": 0.5,
       "transicion": "fundido",
@@ -309,10 +364,10 @@
       "inicio": 59.2,
       "fin": 74.4,
       "seccion": "coro",
-      "evidencia": "graves ×1.2, agudos ×4.1, energía ×3 y 0.7 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.2, agudos ×4.1, energía ×3 y 0.7 golpes por segundo (brillo) · escena: Discurso inicial de RM frente a decenas de figuras arrodilladas vestidas de negro bajo vigas industriales",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#d18a2c",
+      "color2": "#8a2be2",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -334,10 +389,10 @@
       "inicio": 74.4,
       "fin": 83.1,
       "seccion": "rap",
-      "evidencia": "graves ×5.4, agudos ×1.8, energía ×1.6 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×5.4, agudos ×1.8, energía ×1.6 y 2.2 golpes por segundo (pesado) · escena: Suga con chaqueta roja lidera el baile inicial y el rap en el estacionamiento industrial",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff2a19",
-      "color2": "#ffc840",
+      "color": "#e0272b",
+      "color2": "#d3923c",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -361,10 +416,10 @@
       "inicio": 83.1,
       "fin": 91.9,
       "seccion": "rap",
-      "evidencia": "graves ×3.4, agudos ×2.5, energía ×1.9 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.4, agudos ×2.5, energía ×1.9 y 1.7 golpes por segundo (pesado) · escena: Suga con chaqueta roja lidera el baile inicial y el rap en el estacionamiento industrial",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5f75",
-      "color2": "#ffd000",
+      "color": "#d3923c",
+      "color2": "#e0272b",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -386,10 +441,10 @@
       "inicio": 91.9,
       "fin": 102.7,
       "seccion": "rap",
-      "evidencia": "graves ×3.8, agudos ×1.6, energía ×1.5 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.8, agudos ×1.6, energía ×1.5 y 1.6 golpes por segundo (pesado) · escena: RM rapea enérgicamente mientras el grupo avanza entre bailarines en formación dentro del almacén",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5f75",
-      "color2": "#ffffff",
+      "color": "#8a2be2",
+      "color2": "#c27c2b",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -414,10 +469,10 @@
       "inicio": 102.7,
       "fin": 111.5,
       "seccion": "rap",
-      "evidencia": "graves ×3.8, agudos ×2.4, energía ×2 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.8, agudos ×2.4, energía ×2 y 1.9 golpes por segundo (pesado) · escena: RM rapea enérgicamente mientras el grupo avanza entre bailarines en formación dentro del almacén",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#c27c2b",
+      "color2": "#8a2be2",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -440,10 +495,10 @@
       "inicio": 111.5,
       "fin": 124.5,
       "seccion": "rap",
-      "evidencia": "graves ×1.4, agudos ×1.5, energía ×1.2 y 1.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.4, agudos ×1.5, energía ×1.2 y 1.2 golpes por segundo (pesado) · escena: Jungkook, Jimin y V bailan sobre una azotea abierta bajo un vívido cielo crepuscular rosado",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5f75",
-      "color2": "#ffd000",
+      "color": "#f48082",
+      "color2": "#b9536f",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -463,10 +518,10 @@
       "inicio": 124.5,
       "fin": 133.2,
       "seccion": "rap",
-      "evidencia": "graves ×3.1, agudos ×1, energía ×0.9 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.1, agudos ×1, energía ×0.9 y 2 golpes por segundo (pesado) · escena: Estribillo explosivo en la azotea al atardecer, bailarines lanzan prendas y coreografía sincronizada",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff657a",
-      "color2": "#ffffff",
+      "color": "#8d3450",
+      "color2": "#fb7b79",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -488,10 +543,10 @@
       "inicio": 133.2,
       "fin": 165.9,
       "seccion": "rap",
-      "evidencia": "graves ×2.4, agudos ×1.2, energía ×1 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.4, agudos ×1.2, energía ×1 y 1.7 golpes por segundo (pesado) · escena: Estribillo explosivo en la azotea al atardecer, bailarines lanzan prendas y coreografía sincronizada",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff657a",
-      "color2": "#ffc840",
+      "color": "#fb7b79",
+      "color2": "#8d3450",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -534,10 +589,10 @@
       "inicio": 165.9,
       "fin": 181.1,
       "seccion": "rap",
-      "evidencia": "graves ×3.7, agudos ×1.9, energía ×1.6 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.7, agudos ×1.9, energía ×1.6 y 1.9 golpes por segundo (pesado) · escena: Sección de rap de RM y J-Hope bajo intensa iluminación azul fría a contraluz con siluetas",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#144abf",
+      "color2": "#0a1c4d",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -566,10 +621,10 @@
       "inicio": 181.1,
       "fin": 194.2,
       "seccion": "rap",
-      "evidencia": "graves ×1.2, agudos ×1.3, energía ×1.1 y 0.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.2, agudos ×1.3, energía ×1.1 y 0.9 golpes por segundo (pesado) · escena: Los miembros corren desesperadamente por la cantera desértica perseguidos por la multitud negra",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5f83",
-      "color2": "#ffffff",
+      "color": "#d293a9",
+      "color2": "#47323d",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -588,10 +643,10 @@
       "inicio": 194.2,
       "fin": 202.9,
       "seccion": "rap",
-      "evidencia": "graves ×3.1, agudos ×1, energía ×0.9 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.1, agudos ×1, energía ×0.9 y 2 golpes por segundo (pesado) · escena: Segundo coro multitudinario sobre plataforma reflectante circular en la cantera al atardecer",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff4b78",
-      "color2": "#ffc840",
+      "color": "#e33238",
+      "color2": "#a45579",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -632,10 +687,10 @@
       "inicio": 237.8,
       "fin": 246.5,
       "seccion": "coro final",
-      "evidencia": "graves ×1, agudos ×2, energía ×1.4 y 0.8 golpes por segundo (brillo)",
+      "evidencia": "graves ×1, agudos ×2, energía ×1.4 y 0.8 golpes por segundo (brillo) · escena: Disparos en cámara lenta, miembros caen abatidos y Jungkook voltea aterrorizado",
       "sigue": "el pulso del compás",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#ffffff",
+      "color2": "#aa778b",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -653,10 +708,10 @@
       "inicio": 246.5,
       "fin": 255.2,
       "seccion": "rap",
-      "evidencia": "graves ×2.8, agudos ×1, energía ×0.9 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.8, agudos ×1, energía ×0.9 y 2.2 golpes por segundo (pesado) · escena: Dance break final épico sobre la plataforma reflectante al anochecer con formación masiva",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5784",
-      "color2": "#ffd000",
+      "color": "#8c5574",
+      "color2": "#31395e",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -682,10 +737,10 @@
       "inicio": 255.2,
       "fin": 283.5,
       "seccion": "rap",
-      "evidencia": "graves ×2.1, agudos ×1.2, energía ×1 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.1, agudos ×1.2, energía ×1 y 1.8 golpes por segundo (pesado) · escena: Dance break final épico sobre la plataforma reflectante al anochecer con formación masiva",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#31395e",
+      "color2": "#8c5574",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -724,9 +779,9 @@
       "inicio": 283.5,
       "fin": 290.4,
       "seccion": "final",
-      "evidencia": "graves ×0.4, agudos ×0.1, energía ×0.1 y 0.3 golpes por segundo (final)",
+      "evidencia": "graves ×0.4, agudos ×0.1, energía ×0.1 y 0.3 golpes por segundo (final) · escena: Destello ígneo cegador y cierre con pantalla blanca y logotipo Not Today",
       "sigue": "el pulso del compás",
-      "color": "#e666ff",
+      "color": "#ffffff",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

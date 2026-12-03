@@ -1,0 +1,118 @@
+{
+  "song": "singularity",
+  "yt": "p8npDG2ulKQ",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-16",
+  "duracion": 212,
+  "aura": "neo-soul melancólico, sensual y enigmático con atmósfera íntima y teatral",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8.5,
+      "escena": "Animación de presentación de Big Hit sobre fondo blanco",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#d6d6d6"
+      ]
+    },
+    {
+      "inicio": 8.5,
+      "fin": 36,
+      "escena": "V bailando con un perchero con abrigo rojo en un escenario oscuro y sobrio",
+      "ambiente": "tension",
+      "colores": [
+        "#121214",
+        "#8c1b26",
+        "#a88863"
+      ]
+    },
+    {
+      "inicio": 36,
+      "fin": 63.5,
+      "escena": "Coreografía grupal en una habitación bañada en luz roja y naranja intensa",
+      "ambiente": "tension",
+      "colores": [
+        "#c72818",
+        "#ff6f1d",
+        "#240b07"
+      ]
+    },
+    {
+      "inicio": 63.5,
+      "fin": 72,
+      "escena": "V vestido de blanco manipulando máscaras teatrales blancas en oscuridad total",
+      "ambiente": "drama",
+      "colores": [
+        "#000000",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 72,
+      "fin": 91.5,
+      "escena": "Set minimalista con fondo azul cobalto profundo y destellos púrpuras",
+      "ambiente": "melancolia",
+      "colores": [
+        "#082cd4",
+        "#951ebf",
+        "#0e0e12"
+      ]
+    },
+    {
+      "inicio": 91.5,
+      "fin": 117.5,
+      "escena": "Habitación cubierta de periódicos y rosas iluminada con luces de neón magenta y violeta",
+      "ambiente": "melancolia",
+      "colores": [
+        "#7b278f",
+        "#1f3e78",
+        "#b5395f"
+      ]
+    },
+    {
+      "inicio": 117.5,
+      "fin": 146,
+      "escena": "Baile coreografiado frente a un fondo blanco brillante con V en chaqueta floral",
+      "ambiente": "tension",
+      "colores": [
+        "#f5f5f5",
+        "#1c1c1c",
+        "#5c4738"
+      ]
+    },
+    {
+      "inicio": 146,
+      "fin": 174,
+      "escena": "Planos en vacío oscuro con máscaras flotantes y reflejos en agua helada",
+      "ambiente": "drama",
+      "colores": [
+        "#050505",
+        "#f0f0f0",
+        "#3c5b78"
+      ]
+    },
+    {
+      "inicio": 174,
+      "fin": 195,
+      "escena": "Coreografía en un túnel blanco a contraluz potente que envuelve a los bailarines",
+      "ambiente": "climax",
+      "colores": [
+        "#ffffff",
+        "#9e8369",
+        "#141414"
+      ]
+    },
+    {
+      "inicio": 195,
+      "fin": 212,
+      "escena": "V arrodillado frente a un estanque y poniéndose una máscara blanca con lágrima negra",
+      "ambiente": "melancolia",
+      "colores": [
+        "#0a0a0c",
+        "#1a362a",
+        "#ba344d"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "song": "bst-dance-practice",
+  "yt": "v8z1TtlY1no",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-14",
+  "duracion": 216,
+  "aura": "Sensualidad elegante y precisión milimétrica en una coreografía intensa de moombahton trap",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 23.5,
+      "escena": "Práctica en sala blanca, miembros agrupados en torno a Jimin antes de desplegarse",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#1E1E1E",
+        "#7A7A7A"
+      ]
+    },
+    {
+      "inicio": 23.5,
+      "fin": 45,
+      "escena": "Alineación y primeros compases rítmicos con pasos fluidos y giros estilizados",
+      "ambiente": "tension",
+      "colores": [
+        "#FFFFFF",
+        "#202020",
+        "#B0B0B0"
+      ]
+    },
+    {
+      "inicio": 45,
+      "fin": 66.5,
+      "escena": "Formación baja con varios miembros arrodillados durante la sección de rap",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#1C1C1C",
+        "#9E9E9E"
+      ]
+    },
+    {
+      "inicio": 66.5,
+      "fin": 86,
+      "escena": "Estribillo principal con caída sincronizada al suelo y movimiento corporal fluido",
+      "ambiente": "drama",
+      "colores": [
+        "#FFFFFF",
+        "#1A1A1A",
+        "#6E6E6E"
+      ]
+    },
+    {
+      "inicio": 86,
+      "fin": 108,
+      "escena": "Drop bailable con juego rápido de pies y saltos enérgicos en sala blanca",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#222222",
+        "#888888"
+      ]
+    },
+    {
+      "inicio": 108,
+      "fin": 128.5,
+      "escena": "Sección solista de J-Hope y desplazamientos teatrales hacia los laterales",
+      "ambiente": "tension",
+      "colores": [
+        "#FFFFFF",
+        "#1B1B1B",
+        "#A5A5A5"
+      ]
+    },
+    {
+      "inicio": 128.5,
+      "fin": 147.5,
+      "escena": "Segundo coro con Jimin al centro y regreso a las caídas coordinadas en el suelo",
+      "ambiente": "drama",
+      "colores": [
+        "#FFFFFF",
+        "#181818",
+        "#707070"
+      ]
+    },
+    {
+      "inicio": 147.5,
+      "fin": 169,
+      "escena": "Segundo drop instrumental ejecutado con máxima energía y sincronización",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#1F1F1F",
+        "#909090"
+      ]
+    },
+    {
+      "inicio": 169,
+      "fin": 188.5,
+      "escena": "Puente melódico con Jin avanzando y formación de manos cubriendo los ojos",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#151515",
+        "#808080"
+      ]
+    },
+    {
+      "inicio": 188.5,
+      "fin": 216,
+      "escena": "Remate final con saltos altos espectaculares y pose congelada tapándose los ojos",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#111111",
+        "#9C9C9C"
+      ]
+    }
+  ]
+}

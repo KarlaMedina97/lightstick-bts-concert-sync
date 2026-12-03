@@ -1,0 +1,113 @@
+{
+  "song": "lost-stars-cover",
+  "yt": "VLzRQCIZrmE",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "ajustes": [
+    "1 tramo(s) sin duración quitados",
+    "tiempos escalados ×0.64 (terminaba en 418 s, el video dura 268 s)"
+  ],
+  "duracion": 268,
+  "aura": "Melancolía íntima, introspección y vulnerabilidad vocal en una emotiva balada acústica",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 7.7,
+      "escena": "Pantalla en negro con suave introducción acústica y vocalización inicial",
+      "ambiente": "calma",
+      "colores": [
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 7.7,
+      "fin": 22.1,
+      "escena": "Pantalla en negro durante el primer verso íntimo y delicado",
+      "ambiente": "melancolia",
+      "colores": [
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 22.1,
+      "fin": 36.5,
+      "escena": "Pantalla en negro durante el pre-coro con guitarra acústica pausada",
+      "ambiente": "calma",
+      "colores": [
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 36.5,
+      "fin": 82.4,
+      "escena": "Pantalla en negro mientras se interpreta el primer coro con sentida emoción",
+      "ambiente": "emocion",
+      "colores": [
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 82.4,
+      "fin": 96.2,
+      "escena": "Pantalla en negro durante el segundo verso reflexivo",
+      "ambiente": "melancolia",
+      "colores": [
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 96.2,
+      "fin": 135.9,
+      "escena": "Pantalla en negro durante el segundo pre-coro con aumento gradual de intensidad",
+      "ambiente": "emocion",
+      "colores": [
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 135.9,
+      "fin": 156.4,
+      "escena": "Pantalla en negro en el segundo coro con creciente entrega vocal",
+      "ambiente": "emocion",
+      "colores": [
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 156.4,
+      "fin": 197.8,
+      "escena": "Pantalla en negro durante el puente con armonías y tensión contenida",
+      "ambiente": "tension",
+      "colores": [
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 197.8,
+      "fin": 216.1,
+      "escena": "Pantalla en negro en la explosión rítmica del coro principal con batería y notas altas",
+      "ambiente": "climax",
+      "colores": [
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 216.1,
+      "fin": 227.6,
+      "escena": "Pantalla en negro con poderosas improvisaciones vocales y falsetes de máxima intensidad",
+      "ambiente": "climax",
+      "colores": [
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 227.6,
+      "fin": 268,
+      "escena": "Pantalla en negro durante el coro final resolutivo y apasionado",
+      "ambiente": "emocion",
+      "colores": [
+        "#000000"
+      ]
+    }
+  ]
+}

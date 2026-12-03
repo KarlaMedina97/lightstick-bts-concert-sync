@@ -1,0 +1,164 @@
+{
+  "song": "mic-drop-dance-practice",
+  "yt": "eRkpkveBWyo",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "duracion": 305.8,
+  "aura": "pura fuerza, hip-hop desafiante y coreografía explosiva de máxima sincronización",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 28,
+      "escena": "Sala de prácticas iluminada; los miembros de espaldas contra la pared inician el movimiento al sonar el beat.",
+      "ambiente": "tension",
+      "colores": [
+        "#1C1C1C",
+        "#EDEDED",
+        "#8C5E3B"
+      ]
+    },
+    {
+      "inicio": 28,
+      "fin": 50,
+      "escena": "J-Hope lidera el primer verso rapeando en el centro con ropa deportiva y movimientos elásticos junto al grupo.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#202020",
+        "#F5F5F5",
+        "#946845"
+      ]
+    },
+    {
+      "inicio": 50,
+      "fin": 73,
+      "escena": "Suga toma la posición frontal con gorra y micrófono imaginario, ejecutando pasos afilados y actitud rap.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#171717",
+        "#ECECEC",
+        "#845634"
+      ]
+    },
+    {
+      "inicio": 73,
+      "fin": 96,
+      "escena": "Primer estribillo potente con los siete integrantes perfectamente sincronizados en el centro del salón.",
+      "ambiente": "climax",
+      "colores": [
+        "#1A1A1A",
+        "#FFFFFF",
+        "#9E7350"
+      ]
+    },
+    {
+      "inicio": 96,
+      "fin": 118,
+      "escena": "Post-estribillo con rebotes rítmicos, patadas coordinadas y juego de posiciones fluido.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#1F1F1F",
+        "#F0F0F0",
+        "#8D6240"
+      ]
+    },
+    {
+      "inicio": 118,
+      "fin": 141.5,
+      "escena": "Decenas de bailarines de apoyo ingresan a los costados formando un pasillo mientras Jungkook realiza un enérgico solo central.",
+      "ambiente": "climax",
+      "colores": [
+        "#151515",
+        "#E8E8E8",
+        "#8B5F3E"
+      ]
+    },
+    {
+      "inicio": 141.5,
+      "fin": 164,
+      "escena": "RM comanda el segundo verso con presencia imponente rodeado de integrantes y bailarines.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#222222",
+        "#F2F2F2",
+        "#936644"
+      ]
+    },
+    {
+      "inicio": 164,
+      "fin": 186,
+      "escena": "Segundo estribillo con despliegue coreográfico expansivo que abarca todo el ancho de la sala.",
+      "ambiente": "climax",
+      "colores": [
+        "#1C1C1C",
+        "#FFFFFF",
+        "#9A6D4A"
+      ]
+    },
+    {
+      "inicio": 186,
+      "fin": 209,
+      "escena": "Remate del segundo coro con movimientos cortantes y gran despliegue de energía grupal.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#1E1E1E",
+        "#EFEFEF",
+        "#885C3B"
+      ]
+    },
+    {
+      "inicio": 209,
+      "fin": 232,
+      "escena": "Transición de enlace con coreografía acelerada preparando el cambio característico de la versión MAMA.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#181818",
+        "#F7F7F7",
+        "#916543"
+      ]
+    },
+    {
+      "inicio": 232,
+      "fin": 265,
+      "escena": "Puente especial MAMA con tempo ralentizado; Jin avanza al centro con canto melódico y atmósfera solemne.",
+      "ambiente": "drama",
+      "colores": [
+        "#1A1A1A",
+        "#E6E6E6",
+        "#7D5335"
+      ]
+    },
+    {
+      "inicio": 265,
+      "fin": 276,
+      "escena": "V lidera la acumulación de energía mientras todos los bailarines se agrupan en círculo cerrado.",
+      "ambiente": "tension",
+      "colores": [
+        "#1D1D1D",
+        "#EBEBEB",
+        "#8F6341"
+      ]
+    },
+    {
+      "inicio": 276,
+      "fin": 297,
+      "escena": "Gran dance break final con BTS y más de una docena de bailarines desatando una danza frenética e imparable.",
+      "ambiente": "climax",
+      "colores": [
+        "#121212",
+        "#FFFFFF",
+        "#966A48"
+      ]
+    },
+    {
+      "inicio": 297,
+      "fin": 305.8,
+      "escena": "Suga avanza solo hacia adelante, deja caer el micrófono al suelo con desdén y todos se retiran a la pared de fondo.",
+      "ambiente": "calma",
+      "colores": [
+        "#1B1B1B",
+        "#F0F0F0",
+        "#875B3A"
+      ]
+    }
+  ]
+}

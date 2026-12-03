@@ -1,0 +1,196 @@
+{
+  "song": "bwl",
+  "yt": "XsX3ATc3FbA",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-23",
+  "duracion": 253,
+  "aura": "Pop alegre, vibrante y romántico con estética retro, coreografías enérgicas y luminosa paleta pastel",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Introducción animada con el logotipo de Big Hit Entertainment",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#C0C0C0"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 17.5,
+      "escena": "Halsey aburrida en la taquilla de cine cerrando la ventanilla",
+      "ambiente": "calma",
+      "colores": [
+        "#FF6F61",
+        "#F4D06F",
+        "#1D3557"
+      ]
+    },
+    {
+      "inicio": 17.5,
+      "fin": 49.5,
+      "escena": "BTS bailando frente al teatro Persona de día con trajes rosados",
+      "ambiente": "alegria",
+      "colores": [
+        "#FF6F91",
+        "#F79D2D",
+        "#56B4D3"
+      ]
+    },
+    {
+      "inicio": 49.5,
+      "fin": 65.5,
+      "escena": "V y Jin cantando frente a fachada retro azul y rosa",
+      "ambiente": "alegria",
+      "colores": [
+        "#4FA4D7",
+        "#F07B9E",
+        "#FCD34D"
+      ]
+    },
+    {
+      "inicio": 65.5,
+      "fin": 79.5,
+      "escena": "Jimin, Jungkook y J-Hope bailando en un salón retro de paneles de madera",
+      "ambiente": "fiesta",
+      "colores": [
+        "#8B4513",
+        "#D28C4A",
+        "#FDFBF7"
+      ]
+    },
+    {
+      "inicio": 79.5,
+      "fin": 98.5,
+      "escena": "Estribillo en cafetería diner retro con paredes amarillas y cabinas rojas",
+      "ambiente": "fiesta",
+      "colores": [
+        "#F6D04D",
+        "#D83A42",
+        "#8ECAE6"
+      ]
+    },
+    {
+      "inicio": 98.5,
+      "fin": 114,
+      "escena": "Baile en la calle con pared celeste y sofá amarillo cayendo",
+      "ambiente": "alegria",
+      "colores": [
+        "#63B4D1",
+        "#F9DB24",
+        "#F48FB1"
+      ]
+    },
+    {
+      "inicio": 114,
+      "fin": 129.5,
+      "escena": "Suga rapea en traje azul caminando sobre un teclado de piano luminoso",
+      "ambiente": "fuerza",
+      "colores": [
+        "#000000",
+        "#FFFFFF",
+        "#1E3A8A"
+      ]
+    },
+    {
+      "inicio": 129.5,
+      "fin": 145.5,
+      "escena": "J-Hope y el grupo con trajes blancos en vestíbulo luminoso y calle atardecer",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#E0A96D",
+        "#DE6B89"
+      ]
+    },
+    {
+      "inicio": 145.5,
+      "fin": 161.5,
+      "escena": "Coreografía bajo farolas cálidas frente a un mural urbano al anochecer",
+      "ambiente": "emocion",
+      "colores": [
+        "#E76F51",
+        "#F4A261",
+        "#2A9D8F"
+      ]
+    },
+    {
+      "inicio": 161.5,
+      "fin": 177.5,
+      "escena": "BTS y Halsey juntos en el sofá amarillo y enérgicos pasos de baile",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFDE59",
+        "#FF577F",
+        "#FBFBFB"
+      ]
+    },
+    {
+      "inicio": 177.5,
+      "fin": 193.5,
+      "escena": "Noche exterior con luces de neón del cine Persona y baile grupal con Halsey",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FF1493",
+        "#1A1A40",
+        "#FFA07A"
+      ]
+    },
+    {
+      "inicio": 193.5,
+      "fin": 209.5,
+      "escena": "Rap de RM en traje blanco y sombrero con letreros luminosos de fondo",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#0A0A0A",
+        "#ECC94B"
+      ]
+    },
+    {
+      "inicio": 209.5,
+      "fin": 226.5,
+      "escena": "Show estilo Broadway ante una multitud con enorme letrero luminoso Love",
+      "ambiente": "climax",
+      "colores": [
+        "#E53E3E",
+        "#ECC94B",
+        "#1A202C"
+      ]
+    },
+    {
+      "inicio": 226.5,
+      "fin": 240,
+      "escena": "Coreografía central deslumbrante con luces intensas de marquesina",
+      "ambiente": "climax",
+      "colores": [
+        "#FF3B30",
+        "#FFCC00",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 240,
+      "fin": 246.5,
+      "escena": "Plano cercano de BTS al sol en trajes rosas gritando felices",
+      "ambiente": "alegria",
+      "colores": [
+        "#FF6584",
+        "#F4A261",
+        "#FDE047"
+      ]
+    },
+    {
+      "inicio": 246.5,
+      "fin": 253,
+      "escena": "Silueta final del grupo de espaldas contemplando el gran letrero Love",
+      "ambiente": "calma",
+      "colores": [
+        "#B91C1C",
+        "#F59E0B",
+        "#000000"
+      ]
+    }
+  ]
+}

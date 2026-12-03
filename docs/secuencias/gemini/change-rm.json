@@ -1,0 +1,232 @@
+{
+  "song": "change-rm",
+  "yt": "9rAyprZdo7o",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-16",
+  "ajustes": [
+    "tiempos escalados ×0.64 (terminaba en 449 s, el video dura 289 s)"
+  ],
+  "duracion": 289,
+  "aura": "hip-hop reflexivo y de protesta social con atmósfera urbana e iluminación de alto contraste",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 10.6,
+      "escena": "Claqueta de rodaje y tocadiscos de vinilo en blanco y negro dentro de una enorme nave industrial.",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#000000",
+        "#737373"
+      ]
+    },
+    {
+      "inicio": 10.6,
+      "fin": 38.9,
+      "escena": "RM rapeando en plano medio y entero con abrigo negro y gorra en la nave vacía en blanco y negro.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#ffffff",
+        "#111111",
+        "#808080"
+      ]
+    },
+    {
+      "inicio": 38.9,
+      "fin": 51.8,
+      "escena": "Silueta de RM sobre fondo blanco en doble exposición con escenas de una estudiante y un tatuador.",
+      "ambiente": "tension",
+      "colores": [
+        "#ffffff",
+        "#0a0a0a",
+        "#4a4a4a"
+      ]
+    },
+    {
+      "inicio": 51.8,
+      "fin": 63.4,
+      "escena": "Primeros planos de la estudiante estudiando y el hombre concentrado en su mesa en estricto monocromo.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#ffffff",
+        "#141414",
+        "#8c8c8c"
+      ]
+    },
+    {
+      "inicio": 63.4,
+      "fin": 77.6,
+      "escena": "Político en un atril y una pareja recostada espalda con espalda en penumbra durante el estribillo.",
+      "ambiente": "drama",
+      "colores": [
+        "#ffffff",
+        "#000000",
+        "#2b2b2b"
+      ]
+    },
+    {
+      "inicio": 77.6,
+      "fin": 89.1,
+      "escena": "Hombre de traje azul en un escritorio oscuro frente a un monitor antiguo en blanco y negro con acento azul.",
+      "ambiente": "tension",
+      "colores": [
+        "#1b3b82",
+        "#ffffff",
+        "#0a0a0a"
+      ]
+    },
+    {
+      "inicio": 89.1,
+      "fin": 106.2,
+      "escena": "Wale rapea sobre una tarima con capucha verde fluorescente intercalado con siluetas rojas intensas.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#00ff66",
+        "#ff0000",
+        "#0a0a0a"
+      ]
+    },
+    {
+      "inicio": 106.2,
+      "fin": 131.6,
+      "escena": "Wale cantando en la nave oscura con luces verdes en su ropa y cortes abruptos a fondos rojo carmesí.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#39ff14",
+        "#cc0000",
+        "#181818"
+      ]
+    },
+    {
+      "inicio": 131.6,
+      "fin": 139.7,
+      "escena": "Wale de perfil en un fondo rojo saturado con efectos de distorsión y glitch digital.",
+      "ambiente": "tension",
+      "colores": [
+        "#ff0033",
+        "#111111"
+      ]
+    },
+    {
+      "inicio": 139.7,
+      "fin": 152.9,
+      "escena": "Wale rapeando en la nave nocturna con destellos rojos y cortes a RM moviéndose enérgicamente.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#00ff55",
+        "#e60000",
+        "#0c0d14"
+      ]
+    },
+    {
+      "inicio": 152.9,
+      "fin": 162.2,
+      "escena": "Iluminación violeta y púrpura sobre Wale y RM mientras una pareja usa gafas de realidad virtual.",
+      "ambiente": "tension",
+      "colores": [
+        "#8a2be2",
+        "#ff007f",
+        "#120024"
+      ]
+    },
+    {
+      "inicio": 162.2,
+      "fin": 175.4,
+      "escena": "Estribillo con joven conectada a cables en una habitación azul fría y cortes a RM en el almacén.",
+      "ambiente": "drama",
+      "colores": [
+        "#0033ff",
+        "#ffffff",
+        "#0d1b2a"
+      ]
+    },
+    {
+      "inicio": 175.4,
+      "fin": 187.9,
+      "escena": "Mucama limpiando y político fumando un puro bajo iluminación azul cobalto y neón rojo.",
+      "ambiente": "tension",
+      "colores": [
+        "#0022cc",
+        "#ff0033",
+        "#3a0ca3"
+      ]
+    },
+    {
+      "inicio": 187.9,
+      "fin": 203.1,
+      "escena": "Hombre tatuado bajo foco rojo y Wale silueteado contra fondo blanco deslumbrante.",
+      "ambiente": "drama",
+      "colores": [
+        "#ff0033",
+        "#ffffff",
+        "#121212"
+      ]
+    },
+    {
+      "inicio": 203.1,
+      "fin": 215.6,
+      "escena": "Montaje rítmico acelerado de RM y Wale con humo violeta y luces intermitentes en la nave.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#6f2dbd",
+        "#ff0040",
+        "#002080"
+      ]
+    },
+    {
+      "inicio": 215.6,
+      "fin": 229.8,
+      "escena": "RM y Wale juntos en el centro de la nave bajo una intensa y cálida luz roja cenital.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#ff0000",
+        "#1a0000",
+        "#0f1423"
+      ]
+    },
+    {
+      "inicio": 229.8,
+      "fin": 255.5,
+      "escena": "RM y Wale cantando hombro con hombro en la nave iluminada con tonos azules y destellos rojizos.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#2040aa",
+        "#ff1a40",
+        "#0d1117"
+      ]
+    },
+    {
+      "inicio": 255.5,
+      "fin": 269,
+      "escena": "Ambos artistas bailan y chocan las manos celebrando al ritmo del estribillo en tonos azules y púrpuras.",
+      "ambiente": "alegria",
+      "colores": [
+        "#3a5aeb",
+        "#8338ec",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 269,
+      "fin": 283.9,
+      "escena": "Clímax final con RM y Wale rapeando con máxima energía mientras la nave se inunda de luz azul y roja.",
+      "ambiente": "climax",
+      "colores": [
+        "#1e3dff",
+        "#ff0844",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 283.9,
+      "fin": 289,
+      "escena": "RM sonríe en la nave iluminada en azul mientras se apaga la música y la escena desvanece a negro.",
+      "ambiente": "calma",
+      "colores": [
+        "#1d2d50",
+        "#ffffff",
+        "#000000"
+      ]
+    }
+  ]
+}

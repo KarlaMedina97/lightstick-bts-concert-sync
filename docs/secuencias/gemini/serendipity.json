@@ -1,0 +1,130 @@
+{
+  "song": "serendipity",
+  "yt": "BEMaH9Sm3lQ",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "duracion": 152,
+  "aura": "dulzura etérea, calidez romántica y serenidad cósmica",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Logo de Big Hit Entertainment en animación 3D minimalista sobre fondo blanco",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#cccccc"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 16,
+      "escena": "Vista de la Tierra en el espacio profundo y acercamiento a la pupila del ojo",
+      "ambiente": "calma",
+      "colores": [
+        "#0b1a3d",
+        "#1e4d8c",
+        "#87ceeb"
+      ]
+    },
+    {
+      "inicio": 16,
+      "fin": 43.5,
+      "escena": "Jimin cantando en una habitación de luz cian tenue y bajo sábanas blancas con un cactus",
+      "ambiente": "calma",
+      "colores": [
+        "#48a9a6",
+        "#ffffff",
+        "#f6e05e"
+      ]
+    },
+    {
+      "inicio": 43.5,
+      "fin": 50,
+      "escena": "Explosión de nebulosa cósmica brillante y vórtice galáctico en tonos cálidos y magentas",
+      "ambiente": "emocion",
+      "colores": [
+        "#f59e0b",
+        "#ec4899",
+        "#8b5cf6"
+      ]
+    },
+    {
+      "inicio": 50,
+      "fin": 60.5,
+      "escena": "Habitación blanca bajo una claraboya donde Jimin interactúa con una pequeña esfera amarilla",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#facc15",
+        "#38bdf8"
+      ]
+    },
+    {
+      "inicio": 60.5,
+      "fin": 74,
+      "escena": "Eclipse solar parcial, esfera gigante amarilla y ventanal abierto al mar turquesa",
+      "ambiente": "alegria",
+      "colores": [
+        "#facc15",
+        "#ffffff",
+        "#0284c7"
+      ]
+    },
+    {
+      "inicio": 74,
+      "fin": 89,
+      "escena": "Cielo nocturno tapizado de estrellas azules y enorme luna llena luminosa",
+      "ambiente": "melancolia",
+      "colores": [
+        "#0f172a",
+        "#1d4ed8",
+        "#93c5fd"
+      ]
+    },
+    {
+      "inicio": 89,
+      "fin": 104,
+      "escena": "Jimin acariciando un gato calicó en la penumbra de la ventana y cantando en luz blanca",
+      "ambiente": "emocion",
+      "colores": [
+        "#1e293b",
+        "#fef08a",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 104,
+      "fin": 119,
+      "escena": "Jimin cae hacia atrás en una lluvia de estrellas fugaces y la habitación tiembla intensamente",
+      "ambiente": "climax",
+      "colores": [
+        "#2563eb",
+        "#60a5fa",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 119,
+      "fin": 138,
+      "escena": "Jimin suspendido en ingravidez cósmica, mirando por el telescopio con un globo amarillo",
+      "ambiente": "emocion",
+      "colores": [
+        "#0a0a0a",
+        "#facc15",
+        "#38bdf8"
+      ]
+    },
+    {
+      "inicio": 138,
+      "fin": 152,
+      "escena": "Destello final del eclipse solar y Jimin sonriendo sentado pacíficamente en la habitación blanca",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#000000",
+        "#fef08a"
+      ]
+    }
+  ]
+}

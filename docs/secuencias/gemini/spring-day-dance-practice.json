@@ -1,0 +1,153 @@
+{
+  "song": "spring-day-dance-practice",
+  "yt": "_AlODdAInRY",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "duracion": 278,
+  "aura": "Nostalgia lírica, anhelo melancólico y danza contemporánea emotiva",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 18,
+      "escena": "Sala de prácticas blanca, los miembros inician agrupados en el suelo y se dispersan lentamente",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#1E1E1E",
+        "#C62828"
+      ]
+    },
+    {
+      "inicio": 18,
+      "fin": 36,
+      "escena": "Verso de RM caminando al frente mientras los miembros ejecutan movimientos contemporáneos suaves",
+      "ambiente": "melancolia",
+      "colores": [
+        "#FFFFFF",
+        "#2B2B2B",
+        "#4A6572"
+      ]
+    },
+    {
+      "inicio": 36,
+      "fin": 54,
+      "escena": "Formación lineal de espaldas con brazos levantados, danza pausada y expresiva",
+      "ambiente": "melancolia",
+      "colores": [
+        "#FFFFFF",
+        "#212121",
+        "#3F51B5"
+      ]
+    },
+    {
+      "inicio": 54,
+      "fin": 70,
+      "escena": "Precoro con giros a ras de suelo y transiciones dinámicas entre los vocalistas",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#1A1A1A",
+        "#D32F2F"
+      ]
+    },
+    {
+      "inicio": 70,
+      "fin": 89,
+      "escena": "Estribillo principal con formación sincronizada avanzando hacia la cámara con energía",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#263238",
+        "#B71C1C"
+      ]
+    },
+    {
+      "inicio": 89,
+      "fin": 106,
+      "escena": "Transición lateral rítmica cruzando toda la sala en hilera coordinada",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#212121",
+        "#5C6BC0"
+      ]
+    },
+    {
+      "inicio": 106,
+      "fin": 124,
+      "escena": "Jimin lidera el centro con movimientos dancísticos circulares y giros fluidos",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#1C1C1C",
+        "#42A5F5"
+      ]
+    },
+    {
+      "inicio": 124,
+      "fin": 142,
+      "escena": "Suga y Jimin sentados espalda con espalda en el suelo rodeados por el resto",
+      "ambiente": "drama",
+      "colores": [
+        "#FFFFFF",
+        "#212121",
+        "#C62828"
+      ]
+    },
+    {
+      "inicio": 142,
+      "fin": 157,
+      "escena": "Levantamiento grupal y avance enérgico hacia el segundo coro",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#1E1E1E",
+        "#E53935"
+      ]
+    },
+    {
+      "inicio": 157,
+      "fin": 197,
+      "escena": "Segundo coro expansivo con saltos sincronizados y desplazamientos laterales",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#1A1A1A",
+        "#D32F2F"
+      ]
+    },
+    {
+      "inicio": 197,
+      "fin": 215,
+      "escena": "Puente emocional con Jimin en el centro y los miembros envolviéndolo como alas",
+      "ambiente": "drama",
+      "colores": [
+        "#FFFFFF",
+        "#2C3437",
+        "#3949AB"
+      ]
+    },
+    {
+      "inicio": 215,
+      "fin": 249,
+      "escena": "Clímax final con potente sincronización grupal y saltos expresivos en el centro",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#1C1C1C",
+        "#C62828"
+      ]
+    },
+    {
+      "inicio": 249,
+      "fin": 278,
+      "escena": "Disminución del ritmo, los miembros vuelven a reunirse en el suelo en el centro hasta detenerse",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#212121",
+        "#78909C"
+      ]
+    }
+  ]
+}

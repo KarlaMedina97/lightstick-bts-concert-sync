@@ -1,0 +1,163 @@
+{
+  "song": "idol",
+  "yt": "pBuZEGYXA6E",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-21",
+  "duracion": 231,
+  "aura": "celebración festiva explosiva, fusión de ritmos africanos y folclore tradicional coreano con máxima energía",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Introducción con logo animado en blanco minimalista",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#DCDCDC"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 23,
+      "escena": "Los miembros sentados ante una mesa con un atardecer brillante y siluetas de sabana",
+      "ambiente": "tension",
+      "colores": [
+        "#E65100",
+        "#FFB300",
+        "#212121"
+      ]
+    },
+    {
+      "inicio": 23,
+      "fin": 54,
+      "escena": "Rap de RM con tipografía 3D psicodélica y coreografía en patio de arcos blancos",
+      "ambiente": "fuerza",
+      "colores": [
+        "#76FF03",
+        "#E91E63",
+        "#FFF8E1"
+      ]
+    },
+    {
+      "inicio": 54,
+      "fin": 70,
+      "escena": "Fondo azul vivo con dibujos animados de dragones, trajes coloridos y baile en el patio",
+      "ambiente": "alegria",
+      "colores": [
+        "#0074D9",
+        "#FF4081",
+        "#FFD700"
+      ]
+    },
+    {
+      "inicio": 70,
+      "fin": 85,
+      "escena": "Estribillo en el pabellón tradicional coreano amarillo con trajes hanbok negros",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFEB3B",
+        "#00B0FF",
+        "#212121"
+      ]
+    },
+    {
+      "inicio": 85,
+      "fin": 100,
+      "escena": "Salón festivo multicolor con decoración carnavalesca y baile dinámico",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FF007F",
+        "#00E5FF",
+        "#FFFF00"
+      ]
+    },
+    {
+      "inicio": 100,
+      "fin": 122,
+      "escena": "Muñeco inflable tornasolado, máscaras tradicionales rojas y túnel de luces de neón verde",
+      "ambiente": "fuerza",
+      "colores": [
+        "#00E676",
+        "#D50000",
+        "#FFEE58"
+      ]
+    },
+    {
+      "inicio": 122,
+      "fin": 131,
+      "escena": "Fiesta abarrotada de bailarines alrededor de V en un entorno psicodélico",
+      "ambiente": "alegria",
+      "colores": [
+        "#FF4081",
+        "#FFD600",
+        "#651FFF"
+      ]
+    },
+    {
+      "inicio": 131,
+      "fin": 146,
+      "escena": "Fondo rojo carmesí con luna gigante de conejo y plataforma entre tiras multicolores",
+      "ambiente": "emocion",
+      "colores": [
+        "#D50000",
+        "#FFAB00",
+        "#00E5FF"
+      ]
+    },
+    {
+      "inicio": 146,
+      "fin": 161,
+      "escena": "Cubo de cristal submarino con tiburón gigante nadando detrás del grupo",
+      "ambiente": "fiesta",
+      "colores": [
+        "#0077BE",
+        "#FFFFFF",
+        "#FFD700"
+      ]
+    },
+    {
+      "inicio": 161,
+      "fin": 177,
+      "escena": "Estadio CGI con cielo rojo dramático, potentes reflectores blancos y cortes al pabellón",
+      "ambiente": "fuerza",
+      "colores": [
+        "#B71C1C",
+        "#FFFFFF",
+        "#1A1A1A"
+      ]
+    },
+    {
+      "inicio": 177,
+      "fin": 191,
+      "escena": "Interludio tradicional con abanico de plumas anaranjadas, montañas orientales y tigre blanco",
+      "ambiente": "calma",
+      "colores": [
+        "#FF9800",
+        "#80D8FF",
+        "#FFFDE7"
+      ]
+    },
+    {
+      "inicio": 191,
+      "fin": 222,
+      "escena": "Clímax multitudinario con decenas de bailarines y danzas de máscaras tradicionales",
+      "ambiente": "climax",
+      "colores": [
+        "#FF5722",
+        "#FFEB3B",
+        "#304FFE"
+      ]
+    },
+    {
+      "inicio": 222,
+      "fin": 231,
+      "escena": "Pose final de BTS sentados en sillas frente al sol poniente en la sabana",
+      "ambiente": "calma",
+      "colores": [
+        "#FF6D00",
+        "#FFB300",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

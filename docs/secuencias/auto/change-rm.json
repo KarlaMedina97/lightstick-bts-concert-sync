@@ -7,7 +7,7 @@
   "primerTiempo": 0.22,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: hip-hop reflexivo y de protesta social con atmósfera urbana e iluminación de alto contraste",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,99 +15,114 @@
   },
   "paleta": [
     {
-      "nombre": "#4b1a8a",
-      "hex": "#4b1a8a",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#2155ff",
-      "hex": "#2155ff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff031d",
-      "hex": "#ff031d",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffc840",
       "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ffd000",
-      "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#8a2be2",
       "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff0004",
-      "hex": "#ff0004",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff0200",
-      "hex": "#ff0200",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff020b",
-      "hex": "#ff020b",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff0422",
-      "hex": "#ff0422",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#d90dff",
-      "hex": "#d90dff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#3165ff",
-      "hex": "#3165ff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffd000",
+      "hex": "#ffd000",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff042c",
-      "hex": "#ff042c",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#00ff66",
+      "hex": "#00ff66",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff0637",
-      "hex": "#ff0637",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ff0000",
+      "hex": "#ff0000",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#2762ff",
-      "hex": "#2762ff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#39ff14",
+      "hex": "#39ff14",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#225aff",
-      "hex": "#225aff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#cc0000",
+      "hex": "#cc0000",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ff0033",
+      "hex": "#ff0033",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#00ff55",
+      "hex": "#00ff55",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#e60000",
+      "hex": "#e60000",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#0033ff",
+      "hex": "#0033ff",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#0022cc",
+      "hex": "#0022cc",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#6f2dbd",
+      "hex": "#6f2dbd",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ff0040",
+      "hex": "#ff0040",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#2040aa",
+      "hex": "#2040aa",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ff1a40",
+      "hex": "#ff1a40",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#3a5aeb",
+      "hex": "#3a5aeb",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#8338ec",
+      "hex": "#8338ec",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ff0844",
+      "hex": "#ff0844",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#1e3dff",
+      "hex": "#1e3dff",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -115,10 +130,10 @@
       "inicio": 0,
       "fin": 0.4,
       "seccion": "intro",
-      "evidencia": "graves ×0.2, agudos ×0.5, energía ×0.4 y 0 golpes por segundo (intro)",
+      "evidencia": "graves ×0.2, agudos ×0.5, energía ×0.4 y 0 golpes por segundo (intro) · escena: Claqueta de rodaje y tocadiscos de vinilo en blanco y negro dentro de una enorme nave industrial.",
       "sigue": "el pulso del compás",
-      "color": "#4b1a8a",
-      "color2": "#2155ff",
+      "color": "#ffffff",
+      "color2": "#ffffff",
       "brillo": 0.25,
       "brilloFin": 0.45,
       "transicion": "fundido",
@@ -151,9 +166,9 @@
       "inicio": 1.1,
       "fin": 13.3,
       "seccion": "verso",
-      "evidencia": "graves ×2.8, agudos ×0.4, energía ×0.8 y 1 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.8, agudos ×0.4, energía ×0.8 y 1 golpes por segundo (pesado) · escena: Claqueta de rodaje y tocadiscos de vinilo en blanco y negro dentro de una enorme nave industrial.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff031d",
+      "color": "#ffc840",
       "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
@@ -175,10 +190,10 @@
       "inicio": 13.3,
       "fin": 26.4,
       "seccion": "verso",
-      "evidencia": "graves ×7.6, agudos ×3.4, energía ×3 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×7.6, agudos ×3.4, energía ×3 y 2.2 golpes por segundo (pesado) · escena: RM rapeando en plano medio y entero con abrigo negro y gorra en la nave vacía en blanco y negro.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff031d",
-      "color2": "#ffc840",
+      "color": "#ffffff",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -209,9 +224,9 @@
       "inicio": 26.4,
       "fin": 36.9,
       "seccion": "verso",
-      "evidencia": "graves ×3.1, agudos ×1.4, energía ×1.2 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.1, agudos ×1.4, energía ×1.2 y 2.1 golpes por segundo (pesado) · escena: RM rapeando en plano medio y entero con abrigo negro y gorra en la nave vacía en blanco y negro.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff031d",
+      "color": "#ffffff",
       "color2": "#ffd000",
       "brillo": 0.86,
       "brilloFin": 0.95,
@@ -237,10 +252,10 @@
       "inicio": 36.9,
       "fin": 55.2,
       "seccion": "verso",
-      "evidencia": "graves ×1.8, agudos ×1.3, energía ×1 y 1.2 golpes por segundo (medio)",
+      "evidencia": "graves ×1.8, agudos ×1.3, energía ×1 y 1.2 golpes por segundo (medio) · escena: Silueta de RM sobre fondo blanco en doble exposición con escenas de una estudiante y un tatuador.",
       "sigue": "el pulso del compás",
-      "color": "#2155ff",
-      "color2": "#ff1f51",
+      "color": "#8a2be2",
+      "color2": "#ffffff",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -265,10 +280,10 @@
       "inicio": 55.2,
       "fin": 68.3,
       "seccion": "coro",
-      "evidencia": "graves ×0.7, agudos ×1.6, energía ×1.1 y 0.5 golpes por segundo (brillo)",
+      "evidencia": "graves ×0.7, agudos ×1.6, energía ×1.1 y 0.5 golpes por segundo (brillo) · escena: Primeros planos de la estudiante estudiando y el hombre concentrado en su mesa en estricto monocromo.",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#ffffff",
+      "color2": "#ff7a00",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -286,10 +301,10 @@
       "inicio": 68.3,
       "fin": 84,
       "seccion": "verso",
-      "evidencia": "graves ×2.1, agudos ×1.1, energía ×0.9 y 1.5 golpes por segundo (medio)",
+      "evidencia": "graves ×2.1, agudos ×1.1, energía ×0.9 y 1.5 golpes por segundo (medio) · escena: Político en un atril y una pareja recostada espalda con espalda en penumbra durante el estribillo.",
       "sigue": "el pulso del compás",
-      "color": "#ff031d",
-      "color2": "#8a2be2",
+      "color": "#ffd000",
+      "color2": "#ffffff",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -312,10 +327,10 @@
       "inicio": 84,
       "fin": 94.5,
       "seccion": "verso",
-      "evidencia": "graves ×1.6, agudos ×1.1, energía ×0.9 y 1 golpes por segundo (medio)",
+      "evidencia": "graves ×1.6, agudos ×1.1, energía ×0.9 y 1 golpes por segundo (medio) · escena: Wale rapea sobre una tarima con capucha verde fluorescente intercalado con siluetas rojas intensas.",
       "sigue": "el pulso del compás",
-      "color": "#ff0004",
-      "color2": "#ffc840",
+      "color": "#00ff66",
+      "color2": "#ff0000",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -330,10 +345,10 @@
       "inicio": 94.5,
       "fin": 105,
       "seccion": "verso",
-      "evidencia": "graves ×2.1, agudos ×1, energía ×0.9 y 1.7 golpes por segundo (medio)",
+      "evidencia": "graves ×2.1, agudos ×1, energía ×0.9 y 1.7 golpes por segundo (medio) · escena: Wale rapea sobre una tarima con capucha verde fluorescente intercalado con siluetas rojas intensas.",
       "sigue": "el pulso del compás",
-      "color": "#ff0200",
-      "color2": "#ff1f51",
+      "color": "#ff0000",
+      "color2": "#00ff66",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -352,10 +367,10 @@
       "inicio": 105,
       "fin": 120.7,
       "seccion": "verso",
-      "evidencia": "graves ×2.8, agudos ×0.9, energía ×0.9 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.8, agudos ×0.9, energía ×0.9 y 1.9 golpes por segundo (pesado) · escena: Wale cantando en la nave oscura con luces verdes en su ropa y cortes abruptos a fondos rojo carmesí.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#39ff14",
+      "color2": "#cc0000",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -384,10 +399,10 @@
       "inicio": 120.7,
       "fin": 144.3,
       "seccion": "verso",
-      "evidencia": "graves ×1.8, agudos ×1.2, energía ×1 y 1.2 golpes por segundo (medio)",
+      "evidencia": "graves ×1.8, agudos ×1.2, energía ×1 y 1.2 golpes por segundo (medio) · escena: Wale de perfil en un fondo rojo saturado con efectos de distorsión y glitch digital.",
       "sigue": "el pulso del compás",
-      "color": "#ff020b",
-      "color2": "#8a2be2",
+      "color": "#ff0033",
+      "color2": "#ffc840",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -414,10 +429,10 @@
       "inicio": 144.3,
       "fin": 157.3,
       "seccion": "coro 2",
-      "evidencia": "graves ×0.4, agudos ×1.5, energía ×1.1 y 0.2 golpes por segundo (brillo)",
+      "evidencia": "graves ×0.4, agudos ×1.5, energía ×1.1 y 0.2 golpes por segundo (brillo) · escena: Wale rapeando en la nave nocturna con destellos rojos y cortes a RM moviéndose enérgicamente.",
       "sigue": "el pulso del compás",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#00ff55",
+      "color2": "#e60000",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -434,10 +449,10 @@
       "inicio": 157.3,
       "fin": 167.8,
       "seccion": "verso",
-      "evidencia": "graves ×2.5, agudos ×1.3, energía ×1.2 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.5, agudos ×1.3, energía ×1.2 y 1.7 golpes por segundo (pesado) · escena: Estribillo con joven conectada a cables en una habitación azul fría y cortes a RM en el almacén.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff0422",
-      "color2": "#ffc840",
+      "color": "#0033ff",
+      "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -461,10 +476,10 @@
       "inicio": 167.8,
       "fin": 207.1,
       "seccion": "verso",
-      "evidencia": "graves ×2.1, agudos ×1.2, energía ×1 y 1.7 golpes por segundo (medio)",
+      "evidencia": "graves ×2.1, agudos ×1.2, energía ×1 y 1.7 golpes por segundo (medio) · escena: Mucama limpiando y político fumando un puro bajo iluminación azul cobalto y neón rojo.",
       "sigue": "el pulso del compás",
-      "color": "#d90dff",
-      "color2": "#ffc840",
+      "color": "#ff0033",
+      "color2": "#0022cc",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -496,10 +511,10 @@
       "inicio": 207.1,
       "fin": 212.3,
       "seccion": "verso",
-      "evidencia": "graves ×1.3, agudos ×1.2, energía ×0.9 y 1.3 golpes por segundo (medio)",
+      "evidencia": "graves ×1.3, agudos ×1.2, energía ×0.9 y 1.3 golpes por segundo (medio) · escena: Montaje rítmico acelerado de RM y Wale con humo violeta y luces intermitentes en la nave.",
       "sigue": "el pulso del compás",
-      "color": "#3165ff",
-      "color2": "#ff1f51",
+      "color": "#6f2dbd",
+      "color2": "#ff0040",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -550,10 +565,10 @@
       "inicio": 217.6,
       "fin": 228,
       "seccion": "verso",
-      "evidencia": "graves ×3.1, agudos ×2.2, energía ×2 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.1, agudos ×2.2, energía ×2 y 2.1 golpes por segundo (pesado) · escena: RM y Wale juntos en el centro de la nave bajo una intensa y cálida luz roja cenital.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff042c",
-      "color2": "#ffd000",
+      "color": "#ff0000",
+      "color2": "#ffc840",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -577,10 +592,10 @@
       "inicio": 228,
       "fin": 254.2,
       "seccion": "verso",
-      "evidencia": "graves ×1.5, agudos ×1.4, energía ×1.1 y 1.5 golpes por segundo (medio)",
+      "evidencia": "graves ×1.5, agudos ×1.4, energía ×1.1 y 1.5 golpes por segundo (medio) · escena: RM y Wale cantando hombro con hombro en la nave iluminada con tonos azules y destellos rojizos.",
       "sigue": "el pulso del compás",
-      "color": "#ff0637",
-      "color2": "#8a2be2",
+      "color": "#2040aa",
+      "color2": "#ff1a40",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -603,10 +618,10 @@
       "inicio": 254.2,
       "fin": 267.3,
       "seccion": "verso",
-      "evidencia": "graves ×1.4, agudos ×1.1, energía ×0.9 y 1.3 golpes por segundo (medio)",
+      "evidencia": "graves ×1.4, agudos ×1.1, energía ×0.9 y 1.3 golpes por segundo (medio) · escena: Ambos artistas bailan y chocan las manos celebrando al ritmo del estribillo en tonos azules y púrpuras.",
       "sigue": "el pulso del compás",
-      "color": "#2762ff",
-      "color2": "#ffc840",
+      "color": "#3a5aeb",
+      "color2": "#8338ec",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -627,10 +642,10 @@
       "inicio": 267.3,
       "fin": 277.8,
       "seccion": "verso",
-      "evidencia": "graves ×1.4, agudos ×1.4, energía ×1.2 y 1.2 golpes por segundo (medio)",
+      "evidencia": "graves ×1.4, agudos ×1.4, energía ×1.2 y 1.2 golpes por segundo (medio) · escena: Clímax final con RM y Wale rapeando con máxima energía mientras la nave se inunda de luz azul y roja.",
       "sigue": "el pulso del compás",
-      "color": "#ff0637",
-      "color2": "#ff1f51",
+      "color": "#ff0844",
+      "color2": "#1e3dff",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -648,9 +663,9 @@
       "inicio": 277.8,
       "fin": 289,
       "seccion": "final",
-      "evidencia": "graves ×0.1, agudos ×0.3, energía ×0.2 y 0.1 golpes por segundo (final)",
+      "evidencia": "graves ×0.1, agudos ×0.3, energía ×0.2 y 0.1 golpes por segundo (final) · escena: Clímax final con RM y Wale rapeando con máxima energía mientras la nave se inunda de luz azul y roja.",
       "sigue": "el pulso del compás",
-      "color": "#225aff",
+      "color": "#1e3dff",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

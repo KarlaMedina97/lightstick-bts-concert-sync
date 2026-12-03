@@ -7,7 +7,7 @@
   "primerTiempo": 0.62,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: Nostalgia cálida y contemplativa con estética vintage y espíritu viajero",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,79 +15,59 @@
   },
   "paleta": [
     {
-      "nombre": "#4b1a8a",
-      "hex": "#4b1a8a",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ffd549",
-      "hex": "#ffd549",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ffd542",
-      "hex": "#ffd542",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#981b26",
+      "hex": "#981b26",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#c68953",
+      "hex": "#c68953",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffd000",
       "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffd348",
-      "hex": "#ffd348",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#7d8856",
+      "hex": "#7d8856",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffe556",
-      "hex": "#ffe556",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff8c46",
-      "hex": "#ff8c46",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#8a2be2",
-      "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#d7a762",
+      "hex": "#d7a762",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffc840",
       "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffd451",
-      "hex": "#ffd451",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#878a52",
+      "hex": "#878a52",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff7438",
-      "hex": "#ff7438",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e2c98f",
+      "hex": "#e2c98f",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#c78a4a",
+      "hex": "#c78a4a",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -95,10 +75,10 @@
       "inicio": 0,
       "fin": 11.7,
       "seccion": "intro",
-      "evidencia": "graves ×0.3, agudos ×2.3, energía ×0.5 y 0.1 golpes por segundo (intro)",
+      "evidencia": "graves ×0.3, agudos ×2.3, energía ×0.5 y 0.1 golpes por segundo (intro) · escena: Aves en cielo nublado y V tomando fotos desde la ventana del auto con gorra roja",
       "sigue": "el pulso del compás",
-      "color": "#4b1a8a",
-      "color2": "#ffd549",
+      "color": "#ffffff",
+      "color2": "#981b26",
       "brillo": 0.25,
       "brilloFin": 0.45,
       "transicion": "fundido",
@@ -113,10 +93,10 @@
       "inicio": 11.7,
       "fin": 37.6,
       "seccion": "verso",
-      "evidencia": "graves ×1.6, agudos ×0.8, energía ×0.8 y 1.2 golpes por segundo (medio)",
+      "evidencia": "graves ×1.6, agudos ×0.8, energía ×0.8 y 1.2 golpes por segundo (medio) · escena: Destellos de atardecer en carretera y calles mojadas por la lluvia al anochecer",
       "sigue": "el pulso del compás",
-      "color": "#ffd542",
-      "color2": "#ff1f51",
+      "color": "#c68953",
+      "color2": "#ffffff",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -136,9 +116,9 @@
       "inicio": 37.6,
       "fin": 52.4,
       "seccion": "coro",
-      "evidencia": "graves ×1, agudos ×3.2, energía ×1.4 y 0.7 golpes por segundo (brillo)",
+      "evidencia": "graves ×1, agudos ×3.2, energía ×1.4 y 0.7 golpes por segundo (brillo) · escena: Viaje en carretera entre colinas con molinos de viento y gaviotas junto al agua",
       "sigue": "el pulso del compás",
-      "color": "#ffd542",
+      "color": "#ffffff",
       "color2": "#ffffff",
       "brillo": 1,
       "brilloFin": 1,
@@ -174,10 +154,10 @@
       "inicio": 70.9,
       "fin": 85.7,
       "seccion": "coro 2",
-      "evidencia": "graves ×2, agudos ×3.2, energía ×1.8 y 1.6 golpes por segundo (brillo)",
+      "evidencia": "graves ×2, agudos ×3.2, energía ×1.8 y 1.6 golpes por segundo (brillo) · escena: Luz diurna suave, flores en primer plano y V fotografiando árboles con su teléfono",
       "sigue": "el pulso del compás",
-      "color": "#ffd348",
-      "color2": "#ff1f51",
+      "color": "#7d8856",
+      "color2": "#ffffff",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -214,9 +194,9 @@
       "inicio": 104.2,
       "fin": 122.7,
       "seccion": "verso",
-      "evidencia": "graves ×2.1, agudos ×2.8, energía ×1.7 y 1.4 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.1, agudos ×2.8, energía ×1.7 y 1.4 golpes por segundo (pesado) · escena: Paseo nocturno en calle residencial bajo farolas de luz cálida",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
+      "color": "#d7a762",
       "color2": "#ffffff",
       "brillo": 0.75,
       "brilloFin": 0.85,
@@ -239,10 +219,10 @@
       "inicio": 122.7,
       "fin": 137.5,
       "seccion": "coro",
-      "evidencia": "graves ×1.8, agudos ×3, energía ×1.6 y 1.4 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.8, agudos ×3, energía ×1.6 y 1.4 golpes por segundo (brillo) · escena: Paisajes campestres, colinas con neblina, jugando con un perrito y gansos en el prado",
       "sigue": "el pulso del compás",
-      "color": "#ffe556",
-      "color2": "#ff7a00",
+      "color": "#ffffff",
+      "color2": "#ffffff",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -260,9 +240,9 @@
       "inicio": 137.5,
       "fin": 144.8,
       "seccion": "coro",
-      "evidencia": "graves ×2, agudos ×3.2, energía ×1.6 y 1.9 golpes por segundo (brillo)",
+      "evidencia": "graves ×2, agudos ×3.2, energía ×1.6 y 1.9 golpes por segundo (brillo) · escena: Paisajes campestres, colinas con neblina, jugando con un perrito y gansos en el prado",
       "sigue": "el pulso del compás",
-      "color": "#ffe556",
+      "color": "#ffc840",
       "color2": "#ffffff",
       "brillo": 1,
       "brilloFin": 1,
@@ -278,10 +258,10 @@
       "inicio": 144.8,
       "fin": 152.2,
       "seccion": "verso",
-      "evidencia": "graves ×1.9, agudos ×2.1, energía ×1.5 y 1.2 golpes por segundo (medio)",
+      "evidencia": "graves ×1.9, agudos ×2.1, energía ×1.5 y 1.2 golpes por segundo (medio) · escena: Destellos dorados del sol entre las copas de los árboles y cisnes en el lago",
       "sigue": "el pulso del compás",
-      "color": "#ff8c46",
-      "color2": "#8a2be2",
+      "color": "#878a52",
+      "color2": "#e2c98f",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -298,10 +278,10 @@
       "inicio": 152.2,
       "fin": 159.6,
       "seccion": "verso",
-      "evidencia": "graves ×2.1, agudos ×2.5, energía ×1.5 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.1, agudos ×2.5, energía ×1.5 y 2 golpes por segundo (pesado) · escena: Destellos dorados del sol entre las copas de los árboles y cisnes en el lago",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#e2c98f",
+      "color2": "#878a52",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -320,10 +300,10 @@
       "inicio": 159.6,
       "fin": 181.8,
       "seccion": "coro final",
-      "evidencia": "graves ×1.7, agudos ×2.8, energía ×1.2 y 1.4 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.7, agudos ×2.8, energía ×1.2 y 1.4 golpes por segundo (brillo) · escena: Caminata nocturna por la acera con luces desenfocadas de la ciudad de fondo",
       "sigue": "el pulso del compás",
-      "color": "#ffd451",
-      "color2": "#ff1f51",
+      "color": "#ffffff",
+      "color2": "#c78a4a",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -343,10 +323,10 @@
       "inicio": 181.8,
       "fin": 189.4,
       "seccion": "verso",
-      "evidencia": "graves ×0.5, agudos ×0.6, energía ×0.3 y 0.4 golpes por segundo (suave)",
+      "evidencia": "graves ×0.5, agudos ×0.6, energía ×0.3 y 0.4 golpes por segundo (suave) · escena: Caminata nocturna por la acera con luces desenfocadas de la ciudad de fondo",
       "sigue": "el pulso del compás",
-      "color": "#8a2be2",
-      "color2": "#ff7438",
+      "color": "#c78a4a",
+      "color2": "#ffffff",
       "brillo": 0.35,
       "brilloFin": 0.5,
       "transicion": "fundido",
@@ -379,9 +359,9 @@
       "inicio": 190.1,
       "fin": 211.3,
       "seccion": "final",
-      "evidencia": "graves ×0.5, agudos ×0.4, energía ×0.4 y 0 golpes por segundo (final)",
+      "evidencia": "graves ×0.5, agudos ×0.4, energía ×0.4 y 0 golpes por segundo (final) · escena: V caminando en solitario a través de un parque arbolado con el título Winter Bear",
       "sigue": "el pulso del compás",
-      "color": "#ff7438",
+      "color": "#ffffff",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

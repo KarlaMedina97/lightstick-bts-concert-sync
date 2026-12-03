@@ -1,0 +1,175 @@
+{
+  "song": "chicken-noodle-soup",
+  "yt": "i23NEQEFpgQ",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-30",
+  "duracion": 269,
+  "aura": "energía callejera, danza urbana vibrante y celebración multicultural llena de ritmo",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 12,
+      "escena": "Bailarines de hip-hop calentando frente a una pared blanca bajo la luz del día y título gráfico gigante.",
+      "ambiente": "alegria",
+      "colores": [
+        "#E86016",
+        "#FFFFFF",
+        "#7AA2C8"
+      ]
+    },
+    {
+      "inicio": 12,
+      "fin": 27,
+      "escena": "J-Hope camina por la calle industrial con chaqueta estampada mientras un auto negro hace derrapes y humo.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#CCDF35",
+        "#1B1C20",
+        "#C8B99D"
+      ]
+    },
+    {
+      "inicio": 27,
+      "fin": 47,
+      "escena": "J-Hope rapea caminando con paso firme en la calzada soleada con puente ferroviario de fondo.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#E64227",
+        "#C9DA32",
+        "#84A8C8"
+      ]
+    },
+    {
+      "inicio": 47,
+      "fin": 57,
+      "escena": "J-Hope bailando y saltando con agilidad sobre el capó de un auto clásico rojo.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#E52B28",
+        "#E6DF3B",
+        "#1E1E22"
+      ]
+    },
+    {
+      "inicio": 57,
+      "fin": 67,
+      "escena": "Coreografía grupal enérgica de J-Hope y sus cuatro bailarines frente a dos coches rojos.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#E72E25",
+        "#F2EB38",
+        "#648750"
+      ]
+    },
+    {
+      "inicio": 67,
+      "fin": 86,
+      "escena": "Becky G baja del auto clásico rojo con gafas oscuras cantando bajo el sol radiante.",
+      "ambiente": "alegria",
+      "colores": [
+        "#E0262C",
+        "#C387B4",
+        "#77A6D1"
+      ]
+    },
+    {
+      "inicio": 86,
+      "fin": 106,
+      "escena": "Estribillo principal con el icónico paso del pollo frente al edificio comercial y monster trucks.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#D43224",
+        "#F4CF36",
+        "#2B6BB1"
+      ]
+    },
+    {
+      "inicio": 106,
+      "fin": 127,
+      "escena": "Verso en español de Becky G bailando junto a J-Hope y el elenco frente al mercado.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#F3D03B",
+        "#C03531",
+        "#94639B"
+      ]
+    },
+    {
+      "inicio": 127,
+      "fin": 150,
+      "escena": "Plano del zepelín 'GO J-HOPE!' y Becky G liderando a las bailarinas frente al taxi amarillo con pollo gigante.",
+      "ambiente": "alegria",
+      "colores": [
+        "#F7DF37",
+        "#EE5436",
+        "#3B4D8D"
+      ]
+    },
+    {
+      "inicio": 150,
+      "fin": 170,
+      "escena": "Becky G bailando en solitario con lowriders saltando en suspensión hidráulica a su espalda.",
+      "ambiente": "alegria",
+      "colores": [
+        "#F8E03F",
+        "#489D52",
+        "#DE3C3A"
+      ]
+    },
+    {
+      "inicio": 170,
+      "fin": 180,
+      "escena": "Línea de bailarines de espaldas y auto derrapando en círculos con humo alrededor de J-Hope.",
+      "ambiente": "tension",
+      "colores": [
+        "#D93626",
+        "#ECECEE",
+        "#2B2D31"
+      ]
+    },
+    {
+      "inicio": 180,
+      "fin": 200,
+      "escena": "Solo de baile electrizante de J-Hope en camiseta blanca entre nubes de humo y derrapes a plena luz.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#DB3029",
+        "#3E4148"
+      ]
+    },
+    {
+      "inicio": 200,
+      "fin": 220,
+      "escena": "Transición a la noche con niebla densa, focos intensos y multitud bailando el clímax de la coreografía.",
+      "ambiente": "climax",
+      "colores": [
+        "#4F88B7",
+        "#FFB426",
+        "#141C24"
+      ]
+    },
+    {
+      "inicio": 220,
+      "fin": 249,
+      "escena": "Fiesta nocturna de baile con créditos en pantalla y exhibición de freestyles individuales de los bailarines.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFA126",
+        "#4481A7",
+        "#E4432F"
+      ]
+    },
+    {
+      "inicio": 249,
+      "fin": 269,
+      "escena": "Ronda comunitaria estilo cypher filmada en marco retro donde todos cantan, bailan y ríen juntos.",
+      "ambiente": "alegria",
+      "colores": [
+        "#F5C439",
+        "#3F7BAA",
+        "#E84433"
+      ]
+    }
+  ]
+}

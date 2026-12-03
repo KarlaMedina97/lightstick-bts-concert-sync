@@ -1,0 +1,211 @@
+{
+  "song": "dionysus-dance-practice",
+  "yt": "QmgcyLozkbQ",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-25",
+  "ajustes": [
+    "tiempos escalados ×0.61 (terminaba en 408 s, el video dura 248 s)"
+  ],
+  "duracion": 248.8,
+  "aura": "frenesí mitológico y potencia implacable con coreografía teatral",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 6.4,
+      "escena": "Bailarines de apoyo en formación inicial sobre escenario oscuro con atrezo central",
+      "ambiente": "tension",
+      "colores": [
+        "#111111",
+        "#ffffff",
+        "#2a2a2a"
+      ]
+    },
+    {
+      "inicio": 6.4,
+      "fin": 13.4,
+      "escena": "Apertura coral revelando a BTS sentados a lo largo de la mesa blanca imperial",
+      "ambiente": "fuerza",
+      "colores": [
+        "#1a1a1a",
+        "#e6e6e6",
+        "#8c7b70"
+      ]
+    },
+    {
+      "inicio": 13.4,
+      "fin": 26.4,
+      "escena": "RM rapea sobre la mesa portando el tirso mientras los miembros bailan a su alrededor",
+      "ambiente": "fuerza",
+      "colores": [
+        "#222222",
+        "#f5f5f5",
+        "#554433"
+      ]
+    },
+    {
+      "inicio": 26.4,
+      "fin": 32.8,
+      "escena": "Separación de la mesa y versos de rap dinámicos de J-Hope y Suga",
+      "ambiente": "tension",
+      "colores": [
+        "#1f1f1f",
+        "#e0e0e0",
+        "#c86446"
+      ]
+    },
+    {
+      "inicio": 32.8,
+      "fin": 62.9,
+      "escena": "Línea melódica del preestribillo con Jin y Jimin alineando las sillas en fila",
+      "ambiente": "emocion",
+      "colores": [
+        "#1b1b1b",
+        "#f0f0f0",
+        "#404040"
+      ]
+    },
+    {
+      "inicio": 62.9,
+      "fin": 76.3,
+      "escena": "Primer estribillo multitudinario y contundente con sillas y elenco completo",
+      "ambiente": "fiesta",
+      "colores": [
+        "#141414",
+        "#ffffff",
+        "#8c8c8c"
+      ]
+    },
+    {
+      "inicio": 76.3,
+      "fin": 83,
+      "escena": "Post-estribillo con enérgicos pasos de baile sobre las sillas blancas",
+      "ambiente": "fuerza",
+      "colores": [
+        "#181818",
+        "#ededed",
+        "#3b3b3b"
+      ]
+    },
+    {
+      "inicio": 83,
+      "fin": 90.6,
+      "escena": "Suga y RM en el podio interpretando el segundo verso con movimientos sincronizados",
+      "ambiente": "calma",
+      "colores": [
+        "#111111",
+        "#e3e3e3",
+        "#6d6155"
+      ]
+    },
+    {
+      "inicio": 90.6,
+      "fin": 121.6,
+      "escena": "J-Hope toma el centro elevado del podio con respaldo rítmico del grupo",
+      "ambiente": "fuerza",
+      "colores": [
+        "#1a1a1a",
+        "#f7f7f7",
+        "#d9622b"
+      ]
+    },
+    {
+      "inicio": 121.6,
+      "fin": 128.3,
+      "escena": "Preestribillo con transiciones suaves y pasos expresivos de Jimin y V",
+      "ambiente": "emocion",
+      "colores": [
+        "#1d1d1d",
+        "#eaeaea",
+        "#7d8491"
+      ]
+    },
+    {
+      "inicio": 128.3,
+      "fin": 134,
+      "escena": "Caída sincronizada de espaldas hacia el suelo antes de la explosión musical",
+      "ambiente": "drama",
+      "colores": [
+        "#151515",
+        "#f5f5f5",
+        "#2f2f2f"
+      ]
+    },
+    {
+      "inicio": 134,
+      "fin": 146.8,
+      "escena": "Segundo estribillo dinámico a pleno escenario sin accesorios estáticos",
+      "ambiente": "fiesta",
+      "colores": [
+        "#101010",
+        "#ffffff",
+        "#666666"
+      ]
+    },
+    {
+      "inicio": 146.8,
+      "fin": 186,
+      "escena": "Puente vocal donde Jungkook desciende las escaleras formadas por bailarines",
+      "ambiente": "drama",
+      "colores": [
+        "#161616",
+        "#fafafa",
+        "#4a4a4a"
+      ]
+    },
+    {
+      "inicio": 186,
+      "fin": 191.8,
+      "escena": "Grito de Jin y orden imperial de RM desde la cúspide mientras reposicionan la mesa",
+      "ambiente": "tension",
+      "colores": [
+        "#1a1a1a",
+        "#efefef",
+        "#333333"
+      ]
+    },
+    {
+      "inicio": 191.8,
+      "fin": 204.8,
+      "escena": "Frenesí coreográfico culminante con todo el elenco bailando al unísono",
+      "ambiente": "climax",
+      "colores": [
+        "#0f0f0f",
+        "#ffffff",
+        "#505050"
+      ]
+    },
+    {
+      "inicio": 204.8,
+      "fin": 209.7,
+      "escena": "Reunión sobre la mesa inclinados hacia adelante como en un banquete reverencial",
+      "ambiente": "tension",
+      "colores": [
+        "#181818",
+        "#f0f0f0",
+        "#2b2b2b"
+      ]
+    },
+    {
+      "inicio": 209.7,
+      "fin": 243.1,
+      "escena": "Remate final enérgico con saltos sobre la mesa y despliegue de fuerza",
+      "ambiente": "climax",
+      "colores": [
+        "#121212",
+        "#ffffff",
+        "#888888"
+      ]
+    },
+    {
+      "inicio": 243.1,
+      "fin": 248,
+      "escena": "Pose final sentados exhaustos en los tronos de la mesa bajo penumbra",
+      "ambiente": "calma",
+      "colores": [
+        "#111111",
+        "#ececec",
+        "#444444"
+      ]
+    }
+  ]
+}

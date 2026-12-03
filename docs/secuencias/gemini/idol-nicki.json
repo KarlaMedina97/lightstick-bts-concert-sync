@@ -1,0 +1,211 @@
+{
+  "song": "idol-nicki",
+  "yt": "K1scjjbfNsk",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-19",
+  "ajustes": [
+    "1 tramo(s) sin duración quitados",
+    "tiempos escalados ×0.84 (terminaba en 351 s, el video dura 294 s)"
+  ],
+  "duracion": 294.5,
+  "aura": "explosión cultural festiva, ritmo afro-pop enérgico y celebración de amor propio",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 6.7,
+      "escena": "Logo animado de Big Hit Entertainment sobre fondo blanco minimalista",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#cccccc"
+      ]
+    },
+    {
+      "inicio": 6.7,
+      "fin": 19.7,
+      "escena": "Mesa ceremonial frente a un gran atardecer africano y coreografía inicial en patio con arquería blanca",
+      "ambiente": "alegria",
+      "colores": [
+        "#ff7700",
+        "#ffd27f",
+        "#fafafa"
+      ]
+    },
+    {
+      "inicio": 19.7,
+      "fin": 38.5,
+      "escena": "RM rapea con trajes estampados frente a nubes psicodélicas y letras 3D gigantes",
+      "ambiente": "fuerza",
+      "colores": [
+        "#99cc00",
+        "#ff0099",
+        "#33ccff"
+      ]
+    },
+    {
+      "inicio": 38.5,
+      "fin": 45.6,
+      "escena": "Fondo textil multicolor con maniquíes tradicionales y primer plano de V",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ff3366",
+        "#0066cc",
+        "#ffcc00"
+      ]
+    },
+    {
+      "inicio": 45.6,
+      "fin": 91.7,
+      "escena": "J-Hope, Suga y Jimin frente a marcos de animación infantil marina y baile enérgico en el patio",
+      "ambiente": "alegria",
+      "colores": [
+        "#0080ff",
+        "#ffdd00",
+        "#f5deb3"
+      ]
+    },
+    {
+      "inicio": 91.7,
+      "fin": 104.7,
+      "escena": "Estribillo principal en pabellón tradicional coreano amarillo flotante con trajes negros y hanbok estilizados",
+      "ambiente": "climax",
+      "colores": [
+        "#ffd700",
+        "#0099ff",
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 104.7,
+      "fin": 117.3,
+      "escena": "Sala saturada de fiesta kitsch con serpentinas y coreografía grupal sincronizada",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ff007f",
+        "#33ffcc",
+        "#ffff00"
+      ]
+    },
+    {
+      "inicio": 117.3,
+      "fin": 127.3,
+      "escena": "J-Hope baila junto a muñecos inflables amarillos sobre fondo de oropel brillante",
+      "ambiente": "alegria",
+      "colores": [
+        "#ffff33",
+        "#66ffff",
+        "#ff66b2"
+      ]
+    },
+    {
+      "inicio": 127.3,
+      "fin": 168.8,
+      "escena": "Jungkook y RM en estructura tubular con luces de neón verde brillante",
+      "ambiente": "fuerza",
+      "colores": [
+        "#00ff66",
+        "#003311",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 168.8,
+      "fin": 176.7,
+      "escena": "V rodeado de una multitud de fiesta colorida y tomas dinámicas de baile",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ff3399",
+        "#ff9933",
+        "#00e5ff"
+      ]
+    },
+    {
+      "inicio": 176.7,
+      "fin": 189.3,
+      "escena": "Jin canta frente a luna dorada con conejo sobre fondo rojo oriental y cortinas de cintas multicolores",
+      "ambiente": "emocion",
+      "colores": [
+        "#cc0000",
+        "#ffaa00",
+        "#00ccff"
+      ]
+    },
+    {
+      "inicio": 189.3,
+      "fin": 201.9,
+      "escena": "Cubo de cristal submarino con tiburón gigante acechando mientras ejecutan el coro con trajes estampados",
+      "ambiente": "climax",
+      "colores": [
+        "#0044cc",
+        "#00e5ff",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 201.9,
+      "fin": 214.8,
+      "escena": "Plataforma roja iluminada por potentes haces de luz blanca estilo concierto nocturno",
+      "ambiente": "fuerza",
+      "colores": [
+        "#cc0000",
+        "#ffffff",
+        "#111111"
+      ]
+    },
+    {
+      "inicio": 214.8,
+      "fin": 227,
+      "escena": "Jimin avanza con abanico de plumas doradas en pabellón sereno y selfie grupal en el banco",
+      "ambiente": "calma",
+      "colores": [
+        "#ffd700",
+        "#3399ff",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 227,
+      "fin": 253,
+      "escena": "Nicki Minaj en sofá barroco con estilismo llamativo, fondo fucsia y subtítulos coreanos animados",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ff0099",
+        "#ccff00",
+        "#33cccc"
+      ]
+    },
+    {
+      "inicio": 253,
+      "fin": 258.8,
+      "escena": "Tigre blanco en CGI cruzando el pabellón tradicional amarillo bajo cielo azul",
+      "ambiente": "tension",
+      "colores": [
+        "#ffd700",
+        "#3399ff",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 258.8,
+      "fin": 286,
+      "escena": "Carnaval final apoteósico con docenas de bailarines, danzas tradicionales del león y confeti",
+      "ambiente": "climax",
+      "colores": [
+        "#ff6600",
+        "#ffd700",
+        "#9900ff"
+      ]
+    },
+    {
+      "inicio": 286,
+      "fin": 294,
+      "escena": "Los siete integrantes sentados mirando a cámara frente al atardecer en pose triunfal",
+      "ambiente": "alegria",
+      "colores": [
+        "#ff6600",
+        "#ffcc00",
+        "#ffffff"
+      ]
+    }
+  ]
+}

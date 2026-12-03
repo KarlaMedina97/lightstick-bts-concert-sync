@@ -1,0 +1,157 @@
+{
+  "song": "airplane-pt2-practice-record",
+  "yt": "U2cgZLs-3Ag",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-20",
+  "ajustes": [
+    "1 tramo(s) sin duración quitados",
+    "tiempos escalados ×0.66 (terminaba en 331.5 s, el video dura 219 s)"
+  ],
+  "duracion": 219,
+  "aura": "ritmo latino elegante, coreografía envolvente con micrófono y energía cautivadora",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 9.8,
+      "escena": "Sala de práctica vacía con soporte de micrófono y silla solitaria mientras suena la introducción instrumental",
+      "ambiente": "calma",
+      "colores": [
+        "#E8E8E8",
+        "#8A7463",
+        "#222222"
+      ]
+    },
+    {
+      "inicio": 9.8,
+      "fin": 20.1,
+      "escena": "Jungkook entra a la sala, toma el micrófono apoyado e inicia cantando sentado en la silla",
+      "ambiente": "emocion",
+      "colores": [
+        "#252326",
+        "#8F7B6B",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 20.1,
+      "fin": 29.9,
+      "escena": "Jimin releva el micrófono con movimientos gráciles de pie, seguido por la entrada de Jin",
+      "ambiente": "tension",
+      "colores": [
+        "#2C3038",
+        "#6E7B8B",
+        "#F0EDE8"
+      ]
+    },
+    {
+      "inicio": 29.9,
+      "fin": 37.3,
+      "escena": "RM y Suga se alternan el micrófono con un flujo dinámico de rap en el centro",
+      "ambiente": "fuerza",
+      "colores": [
+        "#B5C99A",
+        "#1F2326",
+        "#735D4D"
+      ]
+    },
+    {
+      "inicio": 37.3,
+      "fin": 69.9,
+      "escena": "RM sube a la silla para su estrofa mientras los demás miembros bailan intensamente a su alrededor",
+      "ambiente": "fuerza",
+      "colores": [
+        "#B5C99A",
+        "#53687E",
+        "#2B282A"
+      ]
+    },
+    {
+      "inicio": 69.9,
+      "fin": 82.8,
+      "escena": "Jimin lidera la formación central y todos ejecutan la coreografía fluida del pre-estribillo",
+      "ambiente": "emocion",
+      "colores": [
+        "#363942",
+        "#8497A9",
+        "#E5DCCE"
+      ]
+    },
+    {
+      "inicio": 82.8,
+      "fin": 97.2,
+      "escena": "Primer estribillo grupal al unísono con enérgicos pasos de baile estilo mariachi",
+      "ambiente": "fiesta",
+      "colores": [
+        "#212227",
+        "#8D7866",
+        "#FAF7F2"
+      ]
+    },
+    {
+      "inicio": 97.2,
+      "fin": 135.5,
+      "escena": "J-Hope protagoniza el centro jugando rítmicamente con los micrófonos de pie junto a Suga y Jimin",
+      "ambiente": "alegria",
+      "colores": [
+        "#E8F1F5",
+        "#948070",
+        "#4A3B32"
+      ]
+    },
+    {
+      "inicio": 135.5,
+      "fin": 146.7,
+      "escena": "V y J-Hope bailan ágilmente en el centro mientras los demás se sincronizan en los costados",
+      "ambiente": "fiesta",
+      "colores": [
+        "#75899D",
+        "#D8E3E8",
+        "#2B2A2F"
+      ]
+    },
+    {
+      "inicio": 146.7,
+      "fin": 160.1,
+      "escena": "Suga y Jimin en el suelo con los micrófonos cruzados en formación dramática, seguido por el verso de rap de Suga",
+      "ambiente": "drama",
+      "colores": [
+        "#8C262C",
+        "#EDEAE1",
+        "#202124"
+      ]
+    },
+    {
+      "inicio": 160.1,
+      "fin": 199,
+      "escena": "V toma el mando central con estilo suave antes de que todo el grupo explote en el segundo estribillo",
+      "ambiente": "fiesta",
+      "colores": [
+        "#5A6F82",
+        "#2B292F",
+        "#F2EBE1"
+      ]
+    },
+    {
+      "inicio": 199,
+      "fin": 212.5,
+      "escena": "Clímax de la canción con Jin y Jungkook liderando la coreografía potente y enérgica",
+      "ambiente": "climax",
+      "colores": [
+        "#1C1E24",
+        "#9B8876",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 212.5,
+      "fin": 219,
+      "escena": "Los siete miembros se agrupan en torno a Jungkook sentado en la silla para la pose final",
+      "ambiente": "calma",
+      "colores": [
+        "#202022",
+        "#E9E3DA",
+        "#776356"
+      ]
+    }
+  ]
+}

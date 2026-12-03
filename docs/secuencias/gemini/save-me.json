@@ -1,0 +1,178 @@
+{
+  "song": "save-me",
+  "yt": "GZjt_sA2eso",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-14",
+  "ajustes": [
+    "1 tramo(s) sin duración quitados",
+    "tiempos escalados ×0.84 (terminaba en 257 s, el video dura 217 s)"
+  ],
+  "duracion": 217,
+  "aura": "melancolía electro-pop con anhelo desesperado y coreografía intensa bajo un cielo nublado",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 6.8,
+      "escena": "Animación del logotipo de Big Hit Entertainment en fondo blanco",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#CCCCCC"
+      ]
+    },
+    {
+      "inicio": 6.8,
+      "fin": 17.7,
+      "escena": "Plano bajo en movimiento sobre terreno húmedo y ventoso hacia Jimin solitario en el horizonte",
+      "ambiente": "melancolia",
+      "colores": [
+        "#2C3E50",
+        "#4A6572",
+        "#3E4E42"
+      ]
+    },
+    {
+      "inicio": 17.7,
+      "fin": 28.7,
+      "escena": "Jimin cantando y gesticulando con angustia bajo el cielo gris encapotado",
+      "ambiente": "melancolia",
+      "colores": [
+        "#5C768D",
+        "#8E9AAF",
+        "#2B3A42"
+      ]
+    },
+    {
+      "inicio": 28.7,
+      "fin": 40.5,
+      "escena": "Jungkook con camiseta blanca interpretando su estrofa con pasos dinámicos",
+      "ambiente": "emocion",
+      "colores": [
+        "#E0E6ED",
+        "#5A738E",
+        "#334149"
+      ]
+    },
+    {
+      "inicio": 40.5,
+      "fin": 86.1,
+      "escena": "V con cabello rojo vibrante y Jin sumándose al canto con mirada desafiante",
+      "ambiente": "tension",
+      "colores": [
+        "#C62828",
+        "#1E272C",
+        "#607D8B"
+      ]
+    },
+    {
+      "inicio": 86.1,
+      "fin": 97.9,
+      "escena": "Estribillo vocal con los miembros uniéndose al centro de la planicie",
+      "ambiente": "emocion",
+      "colores": [
+        "#C62828",
+        "#E6ECF0",
+        "#263238"
+      ]
+    },
+    {
+      "inicio": 97.9,
+      "fin": 119.9,
+      "escena": "Quiebre electrónico y coreografía enérgica grupal al unísono",
+      "ambiente": "climax",
+      "colores": [
+        "#37474F",
+        "#78909C",
+        "#CFD8DC"
+      ]
+    },
+    {
+      "inicio": 119.9,
+      "fin": 132.6,
+      "escena": "Suga entra al frente rapeando con actitud sobria rodeado por el grupo",
+      "ambiente": "fuerza",
+      "colores": [
+        "#1A1A1D",
+        "#6C7A89",
+        "#D2D7D9"
+      ]
+    },
+    {
+      "inicio": 132.6,
+      "fin": 144.4,
+      "escena": "J-Hope toma el protagonismo rapeando con saltos y movimientos expresivos",
+      "ambiente": "fuerza",
+      "colores": [
+        "#5D6D7E",
+        "#2C3E50",
+        "#BDC3C7"
+      ]
+    },
+    {
+      "inicio": 144.4,
+      "fin": 155.4,
+      "escena": "Jungkook y Jimin retomando el puente melódico con sentimiento",
+      "ambiente": "emocion",
+      "colores": [
+        "#7F8C8D",
+        "#ECEFF1",
+        "#34495E"
+      ]
+    },
+    {
+      "inicio": 155.4,
+      "fin": 166.3,
+      "escena": "Segundo estribillo con V y Jin liderando la formación",
+      "ambiente": "emocion",
+      "colores": [
+        "#D32F2F",
+        "#37474F",
+        "#ECEFF1"
+      ]
+    },
+    {
+      "inicio": 166.3,
+      "fin": 179,
+      "escena": "Segundo drop instrumental con baile sincronizado y enérgico de todos",
+      "ambiente": "climax",
+      "colores": [
+        "#2C3E50",
+        "#607D8B",
+        "#CFD8DC"
+      ]
+    },
+    {
+      "inicio": 179,
+      "fin": 192.5,
+      "escena": "RM rapeando hacia la cámara mientras camina y concluye con una sonrisa agradecida",
+      "ambiente": "fuerza",
+      "colores": [
+        "#1C2833",
+        "#566573",
+        "#A6ACAF"
+      ]
+    },
+    {
+      "inicio": 192.5,
+      "fin": 205.2,
+      "escena": "Jungkook y el grupo avanzando hacia el clímax final del tema",
+      "ambiente": "emocion",
+      "colores": [
+        "#455A64",
+        "#ECEFF1",
+        "#C62828"
+      ]
+    },
+    {
+      "inicio": 205.2,
+      "fin": 217,
+      "escena": "Los siete miembros se arrodillan de espaldas y cabizbajos en la tierra baldía",
+      "ambiente": "drama",
+      "colores": [
+        "#263238",
+        "#455A64",
+        "#78909C"
+      ]
+    }
+  ]
+}

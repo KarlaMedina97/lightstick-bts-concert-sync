@@ -1,0 +1,174 @@
+{
+  "song": "dna",
+  "yt": "MBdVXkSdhwU",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "duracion": 255,
+  "aura": "Pop electrónico vibrante, coreografía enérgica y explosión de colores psicodélicos",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Introducción corporativa de Big Hit Entertainment en fondo blanco minimalista.",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#E0E0E0"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 27.5,
+      "escena": "Nebulosa espacial multicolor que se adentra en el ojo de Jungkook con fórmulas moleculares sobre fondo azul.",
+      "ambiente": "tension",
+      "colores": [
+        "#0033FF",
+        "#FF3366",
+        "#FFCC00"
+      ]
+    },
+    {
+      "inicio": 27.5,
+      "fin": 43.5,
+      "escena": "BTS bailando al ritmo del silbido en una pista exterior con estructura metálica amarilla bajo el cielo azul.",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFCC00",
+        "#00BFFF",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 43.5,
+      "fin": 64.5,
+      "escena": "V y J-Hope cantando en un pasillo psicodélico de salpicaduras de pintura colorida y corte a la pista amarilla.",
+      "ambiente": "alegria",
+      "colores": [
+        "#FF69B4",
+        "#33CCFF",
+        "#FFA500"
+      ]
+    },
+    {
+      "inicio": 64.5,
+      "fin": 73,
+      "escena": "RM rapeando en un cuarto azul oscuro iluminado con lámparas circulares magenta y violeta.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#1A1A80",
+        "#FF007F",
+        "#4169E1"
+      ]
+    },
+    {
+      "inicio": 73,
+      "fin": 87.5,
+      "escena": "Jungkook y V sobre suelo de patrones geométricos y paisaje cósmico surrealista.",
+      "ambiente": "emocion",
+      "colores": [
+        "#6A0DAD",
+        "#FF1493",
+        "#00FFCC"
+      ]
+    },
+    {
+      "inicio": 87.5,
+      "fin": 119.5,
+      "escena": "Primer estribillo con coreografía grupal llena de energía en el set amarillo y cuarto de remolinos de pintura.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFD700",
+        "#FF1493",
+        "#00CCFF"
+      ]
+    },
+    {
+      "inicio": 119.5,
+      "fin": 134.5,
+      "escena": "Verso de Suga con pelo turquesa y RM en set con franjas verticales de tonos pastel.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#00CED1",
+        "#FF4500",
+        "#FFFF66"
+      ]
+    },
+    {
+      "inicio": 134.5,
+      "fin": 148.5,
+      "escena": "Los miembros cantan y juegan reunidos en un sofá colorido y luego bailan sincronizados.",
+      "ambiente": "alegria",
+      "colores": [
+        "#FF3300",
+        "#1E90FF",
+        "#FFCC00"
+      ]
+    },
+    {
+      "inicio": 148.5,
+      "fin": 163,
+      "escena": "Jin frente a una nebulosa cósmica vibrante y explosión de polvo de colores holi.",
+      "ambiente": "emocion",
+      "colores": [
+        "#FF0055",
+        "#0099FF",
+        "#FFCC00"
+      ]
+    },
+    {
+      "inicio": 163,
+      "fin": 177,
+      "escena": "Segundo estribillo con baile grupal en sala blanca con fondo azul brillante y vestuario en rojo y negro.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#0033CC",
+        "#FF0000",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 177,
+      "fin": 193,
+      "escena": "Potente quiebre de baile de noche en la estructura metálica iluminada con luz cálida ámbar.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FF8C00",
+        "#111111",
+        "#FF3300"
+      ]
+    },
+    {
+      "inicio": 193,
+      "fin": 215.5,
+      "escena": "Puente melódico suave con V en una cuadrícula sobre la galaxia y Jimin con gráficos científicos.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#330066",
+        "#FF69B4",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 215.5,
+      "fin": 237.5,
+      "escena": "Clímax de baile con una enorme luna llena proyectada al fondo de una sala blanca enrejada.",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#1A1A1A",
+        "#CC0000"
+      ]
+    },
+    {
+      "inicio": 237.5,
+      "fin": 255,
+      "escena": "Outro con siluetas bailando sobre fondos neón verde y fucsia, finalizando con V caminando hacia el cosmos.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#39FF14",
+        "#FF007F",
+        "#000000"
+      ]
+    }
+  ]
+}

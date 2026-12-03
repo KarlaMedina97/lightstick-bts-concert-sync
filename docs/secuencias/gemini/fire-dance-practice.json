@@ -1,0 +1,142 @@
+{
+  "song": "fire-dance-practice",
+  "yt": "sWuYspuN6U8",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "duracion": 212,
+  "aura": "energía explosiva, coreografía milimétrica y actitud rebelde de hip-hop",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 10,
+      "escena": "Sala de ensayo blanca e iluminada, los miembros están agachados esperando el inicio hasta que Suga se pone de pie.",
+      "ambiente": "tension",
+      "colores": [
+        "#FFFFFF",
+        "#1A1A1A",
+        "#C8232B"
+      ]
+    },
+    {
+      "inicio": 10,
+      "fin": 28,
+      "escena": "Inicio enérgico con saltos coordinados y coreografía rápida al soltarse la base instrumental.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#1E1E1E",
+        "#D22027"
+      ]
+    },
+    {
+      "inicio": 28,
+      "fin": 49.5,
+      "escena": "Primer verso de rap con transiciones dinámicas de posición y juego de pies ágil.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#222222",
+        "#D4A373"
+      ]
+    },
+    {
+      "inicio": 49.5,
+      "fin": 66.5,
+      "escena": "Pre-estribillo vocal en el que los miembros se agrupan y marcan pasos fluidos al compás creciente.",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#2B2B2B",
+        "#C72C35"
+      ]
+    },
+    {
+      "inicio": 66.5,
+      "fin": 87,
+      "escena": "Estribillo principal con saltos vigorosos y movimientos de brazos sincronizados en la sala diáfana.",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#1A1A1A",
+        "#E63946"
+      ]
+    },
+    {
+      "inicio": 87,
+      "fin": 105,
+      "escena": "Segundo verso con pasos de deslizamiento shuffle y formación abierta en el centro.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#262626",
+        "#E0A96D"
+      ]
+    },
+    {
+      "inicio": 105,
+      "fin": 124,
+      "escena": "Segundo pre-estribillo con coreografía rítmica y aumento progresivo de velocidad corporal.",
+      "ambiente": "tension",
+      "colores": [
+        "#FFFFFF",
+        "#202020",
+        "#D90429"
+      ]
+    },
+    {
+      "inicio": 124,
+      "fin": 144.5,
+      "escena": "Segundo estribillo cargado de saltos y pasos rápidos al unísono.",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#1F1F1F",
+        "#C1121F"
+      ]
+    },
+    {
+      "inicio": 144.5,
+      "fin": 163.5,
+      "escena": "Puente de la canción con ritmo más pausado y movimientos estilizados al centro del plano.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#2A2A2A",
+        "#F4A261"
+      ]
+    },
+    {
+      "inicio": 163.5,
+      "fin": 179,
+      "escena": "Sección de cuenta regresiva previa al break final, culminando con V acercándose a la cámara.",
+      "ambiente": "tension",
+      "colores": [
+        "#FFFFFF",
+        "#1A1A1A",
+        "#D62828"
+      ]
+    },
+    {
+      "inicio": 179,
+      "fin": 202.5,
+      "escena": "Dance break masivo donde decenas de bailarines vestidos de negro irrumpen llenando el estudio con coreografía potente.",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#0A0A0A",
+        "#B7094C"
+      ]
+    },
+    {
+      "inicio": 202.5,
+      "fin": 212,
+      "escena": "Conclusión de la coreografía, los miembros y bailarines rompen formación y caminan exhaustos.",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#111111",
+        "#8D99AE"
+      ]
+    }
+  ]
+}

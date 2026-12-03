@@ -1,0 +1,175 @@
+{
+  "song": "spring-day-dance-practice-lovely",
+  "yt": "8ZbPyzh3pio",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "duracion": 273,
+  "aura": "añoranza tierna, calidez y alegría juguetona en sala blanca de ensayo",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 19,
+      "escena": "Sala de ensayo blanca, los miembros agrupados en el suelo floreciendo hacia afuera",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#D2C5B4",
+        "#4A6B82"
+      ]
+    },
+    {
+      "inicio": 19,
+      "fin": 36,
+      "escena": "J-Hope en el centro cantando con sonrisas y gestos dulces mientras los demás interactúan",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#EFC849",
+        "#2B2B2B"
+      ]
+    },
+    {
+      "inicio": 36,
+      "fin": 54,
+      "escena": "RM con overol azul rapea y camina alegremente cruzándose con los integrantes",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#7B96B2",
+        "#F1C40F"
+      ]
+    },
+    {
+      "inicio": 54,
+      "fin": 68,
+      "escena": "V y Jimin dramatizan en el suelo de manera cómica y juguetona",
+      "ambiente": "drama",
+      "colores": [
+        "#FFFFFF",
+        "#E67E22",
+        "#34495E"
+      ]
+    },
+    {
+      "inicio": 68,
+      "fin": 89,
+      "escena": "Jungkook al frente liderando con energía la formación y paso rítmico",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#BDC3C7",
+        "#F39C12"
+      ]
+    },
+    {
+      "inicio": 89,
+      "fin": 110,
+      "escena": "Estribillo principal con coreografía sincronizada y dinámica de grupo",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#F1C40F",
+        "#2980B9"
+      ]
+    },
+    {
+      "inicio": 110,
+      "fin": 124,
+      "escena": "J-Hope en el centro rodeado por el grupo en abrazos juguetones y risas",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#F39C12",
+        "#7F8C8D"
+      ]
+    },
+    {
+      "inicio": 124,
+      "fin": 143,
+      "escena": "Suga sentado en el suelo con Jimin rapeando de forma tranquila y divertida",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#F4D03F",
+        "#2C3E50"
+      ]
+    },
+    {
+      "inicio": 143,
+      "fin": 160,
+      "escena": "Jin y V cantando sus líneas vocales mientras el grupo se despliega con fluidez",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#F5D76E",
+        "#5DADE2"
+      ]
+    },
+    {
+      "inicio": 160,
+      "fin": 180,
+      "escena": "Segundo estribillo con pasos intensificados y sonrisas de los integrantes",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#F39C12",
+        "#3498DB"
+      ]
+    },
+    {
+      "inicio": 180,
+      "fin": 197,
+      "escena": "Transición rítmica alegre con saltitos coordinados por la sala",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#F1C40F",
+        "#95A5A6"
+      ]
+    },
+    {
+      "inicio": 197,
+      "fin": 216,
+      "escena": "Jin y V simulan una caída y forcejeo teatralmente tierno en el suelo",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#F5B041",
+        "#2C3E50"
+      ]
+    },
+    {
+      "inicio": 216,
+      "fin": 234,
+      "escena": "El grupo salta al unísono y Jimin gira en el centro con gran expresividad",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#4A90E2",
+        "#F4D03F"
+      ]
+    },
+    {
+      "inicio": 234,
+      "fin": 250,
+      "escena": "Jungkook camina hacia la cámara con expresión dulce mientras los demás le siguen",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#BDC3C7",
+        "#F39C12"
+      ]
+    },
+    {
+      "inicio": 250,
+      "fin": 273,
+      "escena": "Outro final: Jin en el centro y V abrazando cariñosamente a Jungkook de rodillas",
+      "ambiente": "melancolia",
+      "colores": [
+        "#FFFFFF",
+        "#FAD7A0",
+        "#5D6D7E"
+      ]
+    }
+  ]
+}

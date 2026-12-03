@@ -1,0 +1,109 @@
+{
+  "song": "seoul-rm",
+  "yt": "F8wI5ZosdRA",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-25",
+  "duracion": 274,
+  "aura": "melancolía reflexiva y amor agridulce por la ciudad de Seúl a través de paseos urbanos y atardeceres",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 20,
+      "escena": "Tomas aéreas panorámicas de Seúl, tráfico denso y trenes cruzando puentes urbanos al atardecer",
+      "ambiente": "calma",
+      "colores": [
+        "#C68B59",
+        "#4A6274",
+        "#1B263B"
+      ]
+    },
+    {
+      "inicio": 20,
+      "fin": 58,
+      "escena": "Cielo azul despejado, farolas de carretera, carteles de tráfico y mosaico de edificios y calles",
+      "ambiente": "melancolia",
+      "colores": [
+        "#2B5B84",
+        "#E5A93C",
+        "#0F172A"
+      ]
+    },
+    {
+      "inicio": 58,
+      "fin": 87,
+      "escena": "Viaje por autopista bajo un sol brillante con puentes elevados y edificios recortados a contraluz",
+      "ambiente": "emocion",
+      "colores": [
+        "#D9822B",
+        "#3B6E8C",
+        "#F4C470"
+      ]
+    },
+    {
+      "inicio": 87,
+      "fin": 125,
+      "escena": "Mosaico de pantallas divididas con la vida nocturna de Seúl, luces de neón, mercados y el río Han",
+      "ambiente": "melancolia",
+      "colores": [
+        "#121B28",
+        "#E65C00",
+        "#3B82F6"
+      ]
+    },
+    {
+      "inicio": 125,
+      "fin": 144,
+      "escena": "Conducción nocturna a alta velocidad por la autopista iluminada por farolas azules y frías",
+      "ambiente": "melancolia",
+      "colores": [
+        "#0B192C",
+        "#1E3E62",
+        "#60A5FA"
+      ]
+    },
+    {
+      "inicio": 144,
+      "fin": 166,
+      "escena": "Coche adentrándose en un túnel iluminado con cálidas luces ámbar y líneas amarillas reflectantes",
+      "ambiente": "emocion",
+      "colores": [
+        "#D97706",
+        "#B45309",
+        "#FBBF24"
+      ]
+    },
+    {
+      "inicio": 166,
+      "fin": 203,
+      "escena": "Túnel caleidoscópico y simétrico a toda velocidad en tonos naranja intenso que muta a un túnel azul digital",
+      "ambiente": "climax",
+      "colores": [
+        "#F59E0B",
+        "#EA580C",
+        "#38BDF8"
+      ]
+    },
+    {
+      "inicio": 203,
+      "fin": 220,
+      "escena": "Interior sombrío de un coche detenido frente a una cabina nocturna iluminada y llamada telefónica",
+      "ambiente": "calma",
+      "colores": [
+        "#050505",
+        "#10B981",
+        "#1F2937"
+      ]
+    },
+    {
+      "inicio": 220,
+      "fin": 274,
+      "escena": "Paisaje simétrico reflejado sobre las aguas tranquilas del río Han con el skyline de Seúl al amanecer",
+      "ambiente": "calma",
+      "colores": [
+        "#E08D64",
+        "#4B799B",
+        "#D4AF37"
+      ]
+    }
+  ]
+}

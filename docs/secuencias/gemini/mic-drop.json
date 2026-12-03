@@ -1,0 +1,152 @@
+{
+  "song": "mic-drop",
+  "yt": "kTlv5_Bs8aw",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "duracion": 274,
+  "aura": "poder imparable, trap contundente y rebeldía hip-hop electrizante",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Logo intro de Big Hit en fondo blanco minimalista.",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#e0e0e0"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 31,
+      "escena": "Steve Aoki camina bajo un techo de luces azules frías hacia la mesa de mezclas, mientras BTS aguarda en la sala de interrogación rodeado de figuras encapuchadas.",
+      "ambiente": "tension",
+      "colores": [
+        "#0b1a30",
+        "#3a6ea5",
+        "#05070a"
+      ]
+    },
+    {
+      "inicio": 31,
+      "fin": 58.5,
+      "escena": "Aoki presiona reproducir; el beat arranca con BTS bailando en la sala fría y figuras con bengalas de humo entre niebla azulada.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#2e5c8a",
+        "#8cbcd8",
+        "#d6e5ef"
+      ]
+    },
+    {
+      "inicio": 58.5,
+      "fin": 81,
+      "escena": "Verso de J-Hope alternando entre la sala blanca de micrófonos y un patio carcelario con iluminación cenital cálida.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#c59b65",
+        "#c8d6e5",
+        "#1c2321"
+      ]
+    },
+    {
+      "inicio": 81,
+      "fin": 104,
+      "escena": "Verso de Suga con fondos saturados de rojo carmesí, cuerpos suspendidos flotando en el aire y la sala blanca.",
+      "ambiente": "drama",
+      "colores": [
+        "#b80d22",
+        "#1f0306",
+        "#c8d6e5"
+      ]
+    },
+    {
+      "inicio": 104,
+      "fin": 125,
+      "escena": "Pre-estribillo con V, Jungkook y Jimin en un set oscuro iluminado por potentes haces de luz y destellos de lente.",
+      "ambiente": "tension",
+      "colores": [
+        "#090d16",
+        "#4a8fe7",
+        "#f0f4f8"
+      ]
+    },
+    {
+      "inicio": 125,
+      "fin": 148.5,
+      "escena": "Estribillo enérgico con coreografía sincronizada en el pabellón penitenciario y Steve Aoki mezclando.",
+      "ambiente": "climax",
+      "colores": [
+        "#c59b65",
+        "#1b2838",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 148.5,
+      "fin": 171,
+      "escena": "Verso de RM en el asfalto nocturno frente a una ambulancia y patrullas con destellos de sirenas rojas y azules.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#c72027",
+        "#1d3557",
+        "#0a0a0a"
+      ]
+    },
+    {
+      "inicio": 171,
+      "fin": 193.5,
+      "escena": "Pre-estribillo en la sala de interrogación con cables y micrófonos bajo luz fluorescente azulada.",
+      "ambiente": "tension",
+      "colores": [
+        "#1c3144",
+        "#a2c4c9",
+        "#0b132b"
+      ]
+    },
+    {
+      "inicio": 193.5,
+      "fin": 216.5,
+      "escena": "Estribillo potente con autos en llamas explotando a los costados, lluvia de chispas ardientes y coreografía agresiva.",
+      "ambiente": "climax",
+      "colores": [
+        "#d9531e",
+        "#f39c12",
+        "#1a2530"
+      ]
+    },
+    {
+      "inicio": 216.5,
+      "fin": 250,
+      "escena": "Puente en un entorno blanco desolado y monocromático de alto contraste con chatarra de autos quemados humeantes.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#ffffff",
+        "#7f8c8d",
+        "#111111"
+      ]
+    },
+    {
+      "inicio": 250,
+      "fin": 263,
+      "escena": "Clímax de baile intercalando el exterior en llamas y la sala cerrada, rematando con Suga soltando el micrófono hacia la cámara.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#d35400",
+        "#34495e",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 263,
+      "fin": 274,
+      "escena": "Steve Aoki se quita los audífonos en silencio; pantalla negra final con el título MIC DROP y el logotipo de BTS.",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#1c3144",
+        "#c0392b"
+      ]
+    }
+  ]
+}

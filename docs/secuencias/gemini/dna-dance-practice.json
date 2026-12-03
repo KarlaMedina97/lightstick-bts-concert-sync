@@ -1,0 +1,164 @@
+{
+  "song": "dna-dance-practice",
+  "yt": "GEIU_7v40Dw",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "duracion": 225,
+  "aura": "Pop electrónico brillante con coreografía milimétrica, energía juvenil y ritmo contagioso",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 16.5,
+      "escena": "Sala de ensayo blanca iluminada con luz brillante, BTS alineados al compás del silbido introductorio.",
+      "ambiente": "alegria",
+      "colores": [
+        "#ffffff",
+        "#222222",
+        "#4a69bd"
+      ]
+    },
+    {
+      "inicio": 16.5,
+      "fin": 30.5,
+      "escena": "V en solitario en el centro de la sala blanca realizando movimientos sutiles y elegantes.",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#2c3e50",
+        "#8e44ad"
+      ]
+    },
+    {
+      "inicio": 30.5,
+      "fin": 45,
+      "escena": "J-Hope entra con paso enérgico y se suman los integrantes con ropa casual urbana.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ffffff",
+        "#c0392b",
+        "#34495e"
+      ]
+    },
+    {
+      "inicio": 45,
+      "fin": 59.5,
+      "escena": "Dúo y sincronización entre Jungkook y V frente al fondo blanco inmaculado.",
+      "ambiente": "emocion",
+      "colores": [
+        "#ffffff",
+        "#1e272e",
+        "#48dbfb"
+      ]
+    },
+    {
+      "inicio": 59.5,
+      "fin": 74,
+      "escena": "Jimin lidera el preestribillo con saltos coordinados de todo el grupo.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ffffff",
+        "#2f3640",
+        "#fbc531"
+      ]
+    },
+    {
+      "inicio": 74,
+      "fin": 92.5,
+      "escena": "Estribillo principal con juego de piernas frenético y adictivo en la sala de prácticas.",
+      "ambiente": "climax",
+      "colores": [
+        "#ffffff",
+        "#1e272e",
+        "#e74c3c"
+      ]
+    },
+    {
+      "inicio": 92.5,
+      "fin": 106,
+      "escena": "Suga toma el frente con un rap rítmico y transiciones angulares entre bailarines.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#ffffff",
+        "#2c3e50",
+        "#7f8c8d"
+      ]
+    },
+    {
+      "inicio": 106,
+      "fin": 122,
+      "escena": "Rap dinámico de RM en el centro interactuando con las formaciones grupales.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ffffff",
+        "#192a56",
+        "#dcdde1"
+      ]
+    },
+    {
+      "inicio": 122,
+      "fin": 136,
+      "escena": "Jin canta al frente con ademanes precisos mientras el grupo acompaña detrás.",
+      "ambiente": "emocion",
+      "colores": [
+        "#ffffff",
+        "#353b48",
+        "#ff9ff3"
+      ]
+    },
+    {
+      "inicio": 136,
+      "fin": 155,
+      "escena": "Segundo estribillo con despliegue coreográfico expansivo por toda la sala blanca.",
+      "ambiente": "climax",
+      "colores": [
+        "#ffffff",
+        "#222f3e",
+        "#ee5253"
+      ]
+    },
+    {
+      "inicio": 155,
+      "fin": 168,
+      "escena": "Compleja formación corporal entrelazando brazos que recrea la estructura del ADN.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#ffffff",
+        "#2d3436",
+        "#0984e3"
+      ]
+    },
+    {
+      "inicio": 168,
+      "fin": 187,
+      "escena": "Puente melódico suave con los miembros agachados en el suelo y expresiones intensas.",
+      "ambiente": "tension",
+      "colores": [
+        "#ffffff",
+        "#1e272e",
+        "#6c5ce7"
+      ]
+    },
+    {
+      "inicio": 187,
+      "fin": 216.5,
+      "escena": "Remate final apoteósico con saltos sincronizados, zapateo y máxima potencia escénica.",
+      "ambiente": "climax",
+      "colores": [
+        "#ffffff",
+        "#2f3542",
+        "#ff4757"
+      ]
+    },
+    {
+      "inicio": 216.5,
+      "fin": 225,
+      "escena": "Alineación final estática en fila india con J-Hope de espaldas y cese del movimiento.",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#1e272e",
+        "#a4b0be"
+      ]
+    }
+  ]
+}

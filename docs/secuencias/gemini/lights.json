@@ -1,0 +1,164 @@
+{
+  "song": "lights",
+  "yt": "eaUpme4jalE",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-27",
+  "duracion": 327,
+  "aura": "esperanza, calidez y conexión emocional con pop luminoso",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 18.5,
+      "escena": "Sala de cine vacía donde se apagan las luces y la pantalla proyecta el título Lights en azul brillante",
+      "ambiente": "calma",
+      "colores": [
+        "#0f1c2e",
+        "#4ea3d8",
+        "#7a1c22"
+      ]
+    },
+    {
+      "inicio": 18.5,
+      "fin": 52,
+      "escena": "Jungkook entra a la sala de cine y se sienta solo en las butacas rojas en penumbra",
+      "ambiente": "melancolia",
+      "colores": [
+        "#261619",
+        "#8a212b",
+        "#c49a82"
+      ]
+    },
+    {
+      "inicio": 52,
+      "fin": 72,
+      "escena": "V y RM en el callejón frío junto al cajero, y miembros con refrescos en el mostrador",
+      "ambiente": "calma",
+      "colores": [
+        "#3a5c68",
+        "#d4a373",
+        "#a8202b"
+      ]
+    },
+    {
+      "inicio": 72,
+      "fin": 86,
+      "escena": "Una puerta se abre emanando una luz blanca cegadora que baña a Jungkook en la sala",
+      "ambiente": "emocion",
+      "colores": [
+        "#e2f1f8",
+        "#88c8e8",
+        "#75222b"
+      ]
+    },
+    {
+      "inicio": 86,
+      "fin": 112.5,
+      "escena": "Jin camina por el pasillo rojo con boletos flotando suspendidos en el aire y los miembros en el cine",
+      "ambiente": "alegria",
+      "colores": [
+        "#b3252e",
+        "#e8a598",
+        "#59b2d3"
+      ]
+    },
+    {
+      "inicio": 112.5,
+      "fin": 132.5,
+      "escena": "J-Hope canta enérgico con suéter multicolor en el pasillo iluminado con tonos cálidos y neón",
+      "ambiente": "fuerza",
+      "colores": [
+        "#d67035",
+        "#358b88",
+        "#8f232b"
+      ]
+    },
+    {
+      "inicio": 132.5,
+      "fin": 152,
+      "escena": "Jungkook recorre el pasillo rojo y se encuentra cara a cara con V en la salida exterior",
+      "ambiente": "tension",
+      "colores": [
+        "#bd2733",
+        "#e5d3b3",
+        "#3b7b85"
+      ]
+    },
+    {
+      "inicio": 152,
+      "fin": 171,
+      "escena": "Jin canta con sentimiento, los chicos observan la pantalla y Jimin camina en la calle nocturna",
+      "ambiente": "emocion",
+      "colores": [
+        "#2e4d58",
+        "#93222d",
+        "#5cbdd4"
+      ]
+    },
+    {
+      "inicio": 171,
+      "fin": 190.5,
+      "escena": "Los miembros juegan, ríen y se abrazan en la sala de espera de tonos turquesa brillante",
+      "ambiente": "alegria",
+      "colores": [
+        "#38b2c6",
+        "#d95368",
+        "#f4e8d3"
+      ]
+    },
+    {
+      "inicio": 190.5,
+      "fin": 219,
+      "escena": "Un estallido de luz proyecta a Suga en un estacionamiento nocturno cubierto de estrellas y orbes luminosos",
+      "ambiente": "melancolia",
+      "colores": [
+        "#0a0e1a",
+        "#52a9d8",
+        "#e0f2fe"
+      ]
+    },
+    {
+      "inicio": 219,
+      "fin": 238.5,
+      "escena": "RM rapea en el vestíbulo donde el tiempo se congela y las palomitas quedan suspendidas",
+      "ambiente": "fuerza",
+      "colores": [
+        "#3c7b94",
+        "#dfa84f",
+        "#1a2332"
+      ]
+    },
+    {
+      "inicio": 238.5,
+      "fin": 258,
+      "escena": "Los chicos corren y se buscan felices por los pasillos rojos y azules del cine",
+      "ambiente": "fiesta",
+      "colores": [
+        "#b52631",
+        "#36b5cc",
+        "#f7d98c"
+      ]
+    },
+    {
+      "inicio": 258,
+      "fin": 298,
+      "escena": "Todos sentados juntos en las butacas rojas cantando, sonriendo y viendo su propia historia en la gran pantalla",
+      "ambiente": "climax",
+      "colores": [
+        "#bf2734",
+        "#f47285",
+        "#4ec5db"
+      ]
+    },
+    {
+      "inicio": 298,
+      "fin": 327,
+      "escena": "Los miembros contemplan en paz el final de la película mientras el haz azul del proyector se desvanece",
+      "ambiente": "calma",
+      "colores": [
+        "#142838",
+        "#4fa8cf",
+        "#080d14"
+      ]
+    }
+  ]
+}

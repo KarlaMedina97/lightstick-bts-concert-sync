@@ -1,0 +1,131 @@
+{
+  "song": "fake-love-dance-practice",
+  "yt": "nQySbNGu4g0",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-19",
+  "duracion": 242,
+  "aura": "melancolía dramática y sincronización coreográfica de gran intensidad",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 13,
+      "escena": "Sala de ensayo con piso de madera y paredes blancas; los miembros alineados inician el movimiento en canon.",
+      "ambiente": "tension",
+      "colores": [
+        "#F0F2F5",
+        "#7D583F",
+        "#2A2E35"
+      ]
+    },
+    {
+      "inicio": 13,
+      "fin": 25,
+      "escena": "Jungkook al frente con camisa celeste mientras los demás miembros se despliegan en el suelo de madera.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#8CA8C4",
+        "#F4F5F7",
+        "#6B4931"
+      ]
+    },
+    {
+      "inicio": 25,
+      "fin": 37,
+      "escena": "Formación central dinámica con pasos enérgicos de apertura hacia el pre-coro.",
+      "ambiente": "drama",
+      "colores": [
+        "#20232A",
+        "#65452F",
+        "#E9ECEF"
+      ]
+    },
+    {
+      "inicio": 37,
+      "fin": 50,
+      "escena": "Dúo coreográfico de RM y Jimin frente a frente realizando movimientos espejo en el estudio iluminado.",
+      "ambiente": "emocion",
+      "colores": [
+        "#8CA8C4",
+        "#7B5B44",
+        "#343A40"
+      ]
+    },
+    {
+      "inicio": 50,
+      "fin": 63,
+      "escena": "Rap de J-Hope y Suga con el grupo ejecutando transiciones precisas y desplazamientos laterales.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#3C3F46",
+        "#F2F4F7",
+        "#735139"
+      ]
+    },
+    {
+      "inicio": 63,
+      "fin": 87,
+      "escena": "Estribillo principal con saltos sincronizados y gestos de 'Fake Love' a máxima energía.",
+      "ambiente": "climax",
+      "colores": [
+        "#24292E",
+        "#9FB7CD",
+        "#6F4E37"
+      ]
+    },
+    {
+      "inicio": 87,
+      "fin": 125,
+      "escena": "Continuación del hook con movimientos de cadera y brazos en formación lineal frente a los espejos.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#5A7B9C",
+        "#2B2D33",
+        "#7A563C"
+      ]
+    },
+    {
+      "inicio": 125,
+      "fin": 149,
+      "escena": "RM y Suga lideran sus versos de rap con interacciones dinámicas de los miembros alrededor.",
+      "ambiente": "tension",
+      "colores": [
+        "#363B42",
+        "#845F44",
+        "#F1F3F5"
+      ]
+    },
+    {
+      "inicio": 149,
+      "fin": 167,
+      "escena": "Sección vocal melódica con Jimin en el centro realizando giros y caídas fluidas.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#7A869A",
+        "#6E4D35",
+        "#E8ECEF"
+      ]
+    },
+    {
+      "inicio": 167,
+      "fin": 208,
+      "escena": "Clímax explosivo de la coreografía con levantamiento de camiseta de Jungkook y sincronía total.",
+      "ambiente": "climax",
+      "colores": [
+        "#1A1D20",
+        "#89A7C5",
+        "#6B4931"
+      ]
+    },
+    {
+      "inicio": 208,
+      "fin": 242,
+      "escena": "Desaceleración rítmica del grupo agrupándose en el centro hasta la pose final de abrazo colectivo.",
+      "ambiente": "calma",
+      "colores": [
+        "#2C3038",
+        "#6D4E37",
+        "#F0F2F5"
+      ]
+    }
+  ]
+}

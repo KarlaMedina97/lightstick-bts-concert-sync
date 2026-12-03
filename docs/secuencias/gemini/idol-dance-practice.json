@@ -1,0 +1,142 @@
+{
+  "song": "idol-dance-practice",
+  "yt": "bhWXw56puNY",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-19",
+  "duracion": 223,
+  "aura": "Celebración festiva y poder cultural con ritmo frenético y coreografía atlética",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 16,
+      "escena": "Sala de prácticas iluminada con luces blancas; miembros de espaldas inician la rutina con pasos sincopados",
+      "ambiente": "tension",
+      "colores": [
+        "#ECECEC",
+        "#74523C",
+        "#212121"
+      ]
+    },
+    {
+      "inicio": 16,
+      "fin": 30.5,
+      "escena": "Verso rapeado al centro de la sala de ensayo con juego de pies enérgico",
+      "ambiente": "fuerza",
+      "colores": [
+        "#E8E8E8",
+        "#6D4C37",
+        "#B82E2E"
+      ]
+    },
+    {
+      "inicio": 30.5,
+      "fin": 45,
+      "escena": "Pre-coro con transiciones dinámicas entre los integrantes y giros fluidos",
+      "ambiente": "fiesta",
+      "colores": [
+        "#F0F0F0",
+        "#78553F",
+        "#2A2A2A"
+      ]
+    },
+    {
+      "inicio": 45,
+      "fin": 60.5,
+      "escena": "Primer coro explosivo con movimientos amplios de brazos y desplazamientos rápidos",
+      "ambiente": "fiesta",
+      "colores": [
+        "#EFEFEF",
+        "#825D45",
+        "#B52626"
+      ]
+    },
+    {
+      "inicio": 60.5,
+      "fin": 91,
+      "escena": "Drop instrumental y danza festiva con saltos sincronizados y patadas altas al unísono",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#6F4B34",
+        "#1F1F1F"
+      ]
+    },
+    {
+      "inicio": 91,
+      "fin": 106,
+      "escena": "Segundo verso con movimientos rítmicos y marcados en el centro de la tarima de madera",
+      "ambiente": "alegria",
+      "colores": [
+        "#E9E9E9",
+        "#75523A",
+        "#B92828"
+      ]
+    },
+    {
+      "inicio": 106,
+      "fin": 122,
+      "escena": "Construcción rítmica hacia el coro con cambios rápidos de posición y gestos coreografiados",
+      "ambiente": "tension",
+      "colores": [
+        "#EDEDED",
+        "#7D5840",
+        "#282828"
+      ]
+    },
+    {
+      "inicio": 122,
+      "fin": 136,
+      "escena": "Segundo estribillo con pasos de rebote y brazos extendidos con gran vigor",
+      "ambiente": "fiesta",
+      "colores": [
+        "#F3F3F3",
+        "#734F38",
+        "#BA2727"
+      ]
+    },
+    {
+      "inicio": 136,
+      "fin": 169,
+      "escena": "Segundo drop tradicional coreano con saltos atléticos y zapateo coordinado",
+      "ambiente": "climax",
+      "colores": [
+        "#F0F0F0",
+        "#694632",
+        "#1E1E1E"
+      ]
+    },
+    {
+      "inicio": 169,
+      "fin": 182,
+      "escena": "Puente melódico con tempo contenido y pasos elegantes frente al espejo",
+      "ambiente": "calma",
+      "colores": [
+        "#EBEBEB",
+        "#7C5840",
+        "#2E2E2E"
+      ]
+    },
+    {
+      "inicio": 182,
+      "fin": 214,
+      "escena": "Gran final apoteósico con saltos al aire y desenfreno rítmico colectivo",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#704C35",
+        "#BE2424"
+      ]
+    },
+    {
+      "inicio": 214,
+      "fin": 223,
+      "escena": "Cierre de la coreografía donde todos se sientan exhaustos en el suelo de madera",
+      "ambiente": "calma",
+      "colores": [
+        "#EBEBEB",
+        "#65422D",
+        "#1C1C1C"
+      ]
+    }
+  ]
+}

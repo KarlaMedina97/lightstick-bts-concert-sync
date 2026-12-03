@@ -1,0 +1,174 @@
+{
+  "song": "daydream",
+  "yt": "OK3GJ0WIQ8s",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-25",
+  "duracion": 229,
+  "aura": "fantasía pop psicodélica y vibrante entre el ensueño y la realidad",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 4.5,
+      "escena": "Fondo azul intenso con tipografía amarilla 'HOPE WORLD' y j-hope despertando en la cama.",
+      "ambiente": "alegria",
+      "colores": [
+        "#0011FF",
+        "#FFE600"
+      ]
+    },
+    {
+      "inicio": 4.5,
+      "fin": 20,
+      "escena": "Habitación minimalista en tonos verde pastel y amarillo con j-hope cantando sentado en su cama.",
+      "ambiente": "calma",
+      "colores": [
+        "#7ED957",
+        "#FFE600",
+        "#3366FF"
+      ]
+    },
+    {
+      "inicio": 20,
+      "fin": 37,
+      "escena": "Efecto acuático en la habitación con peces dorados gigantes flotando alrededor de j-hope.",
+      "ambiente": "calma",
+      "colores": [
+        "#FF7700",
+        "#33B5E5",
+        "#E91E63"
+      ]
+    },
+    {
+      "inicio": 37,
+      "fin": 52,
+      "escena": "Gran ventanal panorámico con silueta frente a majestuosas montañas doradas al atardecer.",
+      "ambiente": "emocion",
+      "colores": [
+        "#E67E22",
+        "#D35400",
+        "#1C2833"
+      ]
+    },
+    {
+      "inicio": 52,
+      "fin": 69,
+      "escena": "Gráficos pop brillantes con la palabra 'HOPE' y j-hope en chándal verde bailando con estilo retro.",
+      "ambiente": "alegria",
+      "colores": [
+        "#0044FF",
+        "#FF007F",
+        "#FFDD00"
+      ]
+    },
+    {
+      "inicio": 69,
+      "fin": 87,
+      "escena": "Estribillo sobre paisaje ilustrado psicodélico hipercolorido con aviones y cuadrículas amarillas.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FF1744",
+        "#FFEA00",
+        "#00B0FF"
+      ]
+    },
+    {
+      "inicio": 87,
+      "fin": 102,
+      "escena": "Desayuno en set amarillo estridente intercalado con cena elegante en traje rosa y empapelado azul.",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFD600",
+        "#E91E63",
+        "#1A237E"
+      ]
+    },
+    {
+      "inicio": 102,
+      "fin": 119,
+      "escena": "J-hope en traje rojo actuando frente al micrófono con foco dramático y nave espacial sobre fondo naranja.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#E53935",
+        "#00BCD4",
+        "#FF9800"
+      ]
+    },
+    {
+      "inicio": 119,
+      "fin": 135,
+      "escena": "Cama flotando en el espacio infinito sobre la Tierra iluminada y las estrellas.",
+      "ambiente": "calma",
+      "colores": [
+        "#050B14",
+        "#4FC3F7",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 135,
+      "fin": 152,
+      "escena": "Fondo amarillo y azul saturado con j-hope y múltiples clones ejecutando la coreografía.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFEB3B",
+        "#29B6F6",
+        "#689F38"
+      ]
+    },
+    {
+      "inicio": 152,
+      "fin": 170,
+      "escena": "Silueta bailando ante una pared luminosa azul cian y primeros planos contra muro desgastado multicolor.",
+      "ambiente": "emocion",
+      "colores": [
+        "#0288D1",
+        "#FFC107",
+        "#1A1A1A"
+      ]
+    },
+    {
+      "inicio": 170,
+      "fin": 186,
+      "escena": "Reflejos de esfera de espejos en penumbra y caminata solitaria en un vacío blanco minimalista.",
+      "ambiente": "calma",
+      "colores": [
+        "#AEEA00",
+        "#FFFFFF",
+        "#212121"
+      ]
+    },
+    {
+      "inicio": 186,
+      "fin": 203,
+      "escena": "Puente musical contemplativo con degradados crepusculares en la pared y estela de sombras de colores.",
+      "ambiente": "emocion",
+      "colores": [
+        "#E91E63",
+        "#FF9800",
+        "#00E5FF"
+      ]
+    },
+    {
+      "inicio": 203,
+      "fin": 219,
+      "escena": "Clímax enérgico con j-hope sobre un avión a escala y baile enérgico en fondo amarillo vibrante.",
+      "ambiente": "climax",
+      "colores": [
+        "#FFEB3B",
+        "#00E676",
+        "#0070FF"
+      ]
+    },
+    {
+      "inicio": 219,
+      "fin": 229,
+      "escena": "Susurro de 'wake up', fundido a negro y plano cenital de la habitación con la sombra de un avión pasando.",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#556B2F",
+        "#F5F5DC"
+      ]
+    }
+  ]
+}

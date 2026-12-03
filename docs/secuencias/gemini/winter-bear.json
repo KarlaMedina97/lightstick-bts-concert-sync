@@ -1,0 +1,131 @@
+{
+  "song": "winter-bear",
+  "yt": "pk7ESz6vtyA",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-28",
+  "duracion": 211,
+  "aura": "Nostalgia cálida y contemplativa con estética vintage y espíritu viajero",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 22,
+      "escena": "Aves en cielo nublado y V tomando fotos desde la ventana del auto con gorra roja",
+      "ambiente": "calma",
+      "colores": [
+        "#7A8086",
+        "#981B26",
+        "#4C5056"
+      ]
+    },
+    {
+      "inicio": 22,
+      "fin": 38,
+      "escena": "Destellos de atardecer en carretera y calles mojadas por la lluvia al anochecer",
+      "ambiente": "melancolia",
+      "colores": [
+        "#C68953",
+        "#3C393E",
+        "#22252A"
+      ]
+    },
+    {
+      "inicio": 38,
+      "fin": 56,
+      "escena": "Viaje en carretera entre colinas con molinos de viento y gaviotas junto al agua",
+      "ambiente": "calma",
+      "colores": [
+        "#A4B2BA",
+        "#737B69",
+        "#D2C4A8"
+      ]
+    },
+    {
+      "inicio": 56,
+      "fin": 73,
+      "escena": "V descansando en el hotel y paseando de noche junto a canales iluminados",
+      "ambiente": "melancolia",
+      "colores": [
+        "#3B332F",
+        "#9C897B",
+        "#1B1817"
+      ]
+    },
+    {
+      "inicio": 73,
+      "fin": 90,
+      "escena": "Luz diurna suave, flores en primer plano y V fotografiando árboles con su teléfono",
+      "ambiente": "emocion",
+      "colores": [
+        "#C55375",
+        "#7D8856",
+        "#ECE2CA"
+      ]
+    },
+    {
+      "inicio": 90,
+      "fin": 109,
+      "escena": "V desayunando y sonriendo en una terraza iluminada con estilo parisino",
+      "ambiente": "alegria",
+      "colores": [
+        "#D5B468",
+        "#2E2B2C",
+        "#F4F0E8"
+      ]
+    },
+    {
+      "inicio": 109,
+      "fin": 126,
+      "escena": "Paseo nocturno en calle residencial bajo farolas de luz cálida",
+      "ambiente": "calma",
+      "colores": [
+        "#2B292D",
+        "#D7A762",
+        "#6F6964"
+      ]
+    },
+    {
+      "inicio": 126,
+      "fin": 143,
+      "escena": "Paisajes campestres, colinas con neblina, jugando con un perrito y gansos en el prado",
+      "ambiente": "emocion",
+      "colores": [
+        "#565D46",
+        "#8B7A6A",
+        "#B0A99A"
+      ]
+    },
+    {
+      "inicio": 143,
+      "fin": 160,
+      "escena": "Destellos dorados del sol entre las copas de los árboles y cisnes en el lago",
+      "ambiente": "calma",
+      "colores": [
+        "#878A52",
+        "#E2C98F",
+        "#474F3B"
+      ]
+    },
+    {
+      "inicio": 160,
+      "fin": 195,
+      "escena": "Caminata nocturna por la acera con luces desenfocadas de la ciudad de fondo",
+      "ambiente": "melancolia",
+      "colores": [
+        "#1D1D21",
+        "#C78A4A",
+        "#777478"
+      ]
+    },
+    {
+      "inicio": 195,
+      "fin": 211,
+      "escena": "V caminando en solitario a través de un parque arbolado con el título Winter Bear",
+      "ambiente": "calma",
+      "colores": [
+        "#68736B",
+        "#8B908A",
+        "#1C1E1B"
+      ]
+    }
+  ]
+}

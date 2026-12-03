@@ -1,0 +1,166 @@
+{
+  "song": "euphoria",
+  "yt": "kX0vO4vlJuU",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-19",
+  "ajustes": [
+    "1 tramo(s) sin duración quitados",
+    "tiempos escalados ×0.63 (terminaba en 843 s, el video dura 533 s)"
+  ],
+  "duracion": 533,
+  "aura": "esperanza, calidez juvenil y euforia agridulce que contrasta el drama con la libertad",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 5.1,
+      "escena": "Logotipo de Big Hit Entertainment en fondo blanco minimalista.",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#CCCCCC"
+      ]
+    },
+    {
+      "inicio": 5.1,
+      "fin": 33.5,
+      "escena": "V saltando al mar seguido de un montaje oscuro y dramático de incidentes dolorosos de los miembros.",
+      "ambiente": "drama",
+      "colores": [
+        "#0E3A53",
+        "#151B28",
+        "#8B181B"
+      ]
+    },
+    {
+      "inicio": 33.5,
+      "fin": 80.9,
+      "escena": "Jin en una habitación oscura con pétalos blancos abre las cortinas hacia un rayo de sol.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#14171A",
+        "#FAF5DF",
+        "#7A5333"
+      ]
+    },
+    {
+      "inicio": 80.9,
+      "fin": 129.6,
+      "escena": "Jungkook con los brazos extendidos sobre la barandilla con vistas nocturnas a la ciudad.",
+      "ambiente": "tension",
+      "colores": [
+        "#132238",
+        "#244161",
+        "#DFA340"
+      ]
+    },
+    {
+      "inicio": 129.6,
+      "fin": 158.7,
+      "escena": "Los miembros corriendo y jugando por una sala soleada y escapando por los pasillos hacia la luz.",
+      "ambiente": "alegria",
+      "colores": [
+        "#E99331",
+        "#FAF0D6",
+        "#5B9EA6"
+      ]
+    },
+    {
+      "inicio": 158.7,
+      "fin": 192.8,
+      "escena": "Transición brillante a blanco y primer plano sereno de Jungkook mientras inicia la melodía de Euphoria.",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#243B5A",
+        "#D8E4EC"
+      ]
+    },
+    {
+      "inicio": 192.8,
+      "fin": 225.1,
+      "escena": "Los chicos vestidos con colores brillantes jugando, corriendo y bailando en una azotea despejada.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#F3C332",
+        "#E8453C",
+        "#4FB4BE"
+      ]
+    },
+    {
+      "inicio": 225.1,
+      "fin": 270.6,
+      "escena": "Caminata fraternal por la azotea alternada con risas en el comedor bañado por luz dorada.",
+      "ambiente": "calma",
+      "colores": [
+        "#E4983E",
+        "#5AA4C0",
+        "#F7F5EB"
+      ]
+    },
+    {
+      "inicio": 270.6,
+      "fin": 321.8,
+      "escena": "Estribillo principal con Jungkook en chaqueta amarilla abriendo los brazos bajo el viaducto con el cielo azul de fondo.",
+      "ambiente": "climax",
+      "colores": [
+        "#E8A317",
+        "#4AA0D5",
+        "#92CFF3"
+      ]
+    },
+    {
+      "inicio": 321.8,
+      "fin": 340.8,
+      "escena": "Los siete miembros vestidos de blanco sentados en el muelle junto a un mar azul turquesa.",
+      "ambiente": "alegria",
+      "colores": [
+        "#4BA4C8",
+        "#FFFFFF",
+        "#B9E2F5"
+      ]
+    },
+    {
+      "inicio": 340.8,
+      "fin": 393.3,
+      "escena": "Atardecer suave en el espigón, Jin asciende la estructura metálica observando el horizonte.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#C99C6A",
+        "#406775",
+        "#FAF2DC"
+      ]
+    },
+    {
+      "inicio": 393.3,
+      "fin": 443.9,
+      "escena": "Jin graba con su videocámara a los miembros saludando desde abajo con el océano de fondo.",
+      "ambiente": "emocion",
+      "colores": [
+        "#89B0B7",
+        "#E9D2B3",
+        "#1C445C"
+      ]
+    },
+    {
+      "inicio": 443.9,
+      "fin": 456.5,
+      "escena": "Primer plano de Jin sonriendo con nostalgia contra el cielo claro antes del fundido.",
+      "ambiente": "calma",
+      "colores": [
+        "#E7DCC5",
+        "#2B3A36",
+        "#0D1111"
+      ]
+    },
+    {
+      "inicio": 456.5,
+      "fin": 533,
+      "escena": "Créditos sobre fondo negro mientras concluye la pista de audio Euphoria.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#000000",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

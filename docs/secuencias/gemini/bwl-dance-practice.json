@@ -1,0 +1,164 @@
+{
+  "song": "bwl-dance-practice",
+  "yt": "CzvfbRbEjww",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-28",
+  "duracion": 230,
+  "aura": "Pop brillante, coreografía enérgica y alegre en sala blanca",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 15,
+      "escena": "Práctica de espaldas en sala de baile blanca con luz natural",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#212124",
+        "#BFA175"
+      ]
+    },
+    {
+      "inicio": 15,
+      "fin": 36.5,
+      "escena": "Primer verso con Jimin y Jungkook en estudio minimalista blanco",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#1E1E24",
+        "#E76F6F"
+      ]
+    },
+    {
+      "inicio": 36.5,
+      "fin": 47,
+      "escena": "Pre-coro con Jin y V guiando la alineación frontal",
+      "ambiente": "emocion",
+      "colores": [
+        "#F8F9FA",
+        "#313639",
+        "#4A6B82"
+      ]
+    },
+    {
+      "inicio": 47,
+      "fin": 62.5,
+      "escena": "Estribillo principal con pasos icónicos y sincronía total",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#E05A47",
+        "#1A1A1D"
+      ]
+    },
+    {
+      "inicio": 62.5,
+      "fin": 86,
+      "escena": "Post-coro enérgico con saltos coordinados por todo el estudio",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#3CA69B",
+        "#25282A"
+      ]
+    },
+    {
+      "inicio": 86,
+      "fin": 95,
+      "escena": "Transición rítmica con V al centro y giros dinámicos",
+      "ambiente": "alegria",
+      "colores": [
+        "#F5F5F7",
+        "#BFA175",
+        "#222222"
+      ]
+    },
+    {
+      "inicio": 95,
+      "fin": 112.5,
+      "escena": "Sección de rap de Suga con formaciones cerradas y ritmo marcado",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#2B2D42",
+        "#8D99AE"
+      ]
+    },
+    {
+      "inicio": 112.5,
+      "fin": 128,
+      "escena": "Segundo pre-coro con J-Hope y Jimin liderando el paso deslizante",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#1E2022",
+        "#E76F6F"
+      ]
+    },
+    {
+      "inicio": 128,
+      "fin": 147,
+      "escena": "Segundo coro con máxima expresividad y juego de pasos",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#3CA69B",
+        "#1C1D21"
+      ]
+    },
+    {
+      "inicio": 147,
+      "fin": 167,
+      "escena": "Post-coro alegre con saltos sincronizados de gran altura",
+      "ambiente": "alegria",
+      "colores": [
+        "#F8F9FA",
+        "#E05A47",
+        "#2B2D42"
+      ]
+    },
+    {
+      "inicio": 167,
+      "fin": 192.5,
+      "escena": "Puente y rap de RM al frente con los demás posando",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#212529",
+        "#BFA175"
+      ]
+    },
+    {
+      "inicio": 192.5,
+      "fin": 208,
+      "escena": "Clímax del coro final con precisión y brillo pop",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#E76F6F",
+        "#3CA69B"
+      ]
+    },
+    {
+      "inicio": 208,
+      "fin": 222,
+      "escena": "Outro festivo y último salto coordinado del grupo",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#1E1E24",
+        "#BFA175"
+      ]
+    },
+    {
+      "inicio": 222,
+      "fin": 230,
+      "escena": "Pose final con la mano alzada de espaldas a la cámara",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#2B2D42",
+        "#8D99AE"
+      ]
+    }
+  ]
+}

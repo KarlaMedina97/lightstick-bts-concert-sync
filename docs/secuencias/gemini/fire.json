@@ -1,0 +1,173 @@
+{
+  "song": "fire",
+  "yt": "ALj5MKjy2BU",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-14",
+  "duracion": 295,
+  "aura": "energía arrolladora, baile explosivo y actitud rebelde con fuego y ritmos contundentes",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 7.5,
+      "escena": "Animación de esferas y logotipo de Big Hit Entertainment sobre fondo blanco limpio.",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#CCCCCC"
+      ]
+    },
+    {
+      "inicio": 7.5,
+      "fin": 46,
+      "escena": "Los integrantes detrás de una reja metálica en un patio urbano mientras Suga camina hacia una figura encapuchada.",
+      "ambiente": "tension",
+      "colores": [
+        "#8599A4",
+        "#C8D0D6",
+        "#354048"
+      ]
+    },
+    {
+      "inicio": 46,
+      "fin": 55.5,
+      "escena": "Suga estrecha la mano del encapuchado, quien arde en llamas espontáneamente, antes de sonreír a la cámara.",
+      "ambiente": "tension",
+      "colores": [
+        "#E05822",
+        "#2E343E",
+        "#E3A154"
+      ]
+    },
+    {
+      "inicio": 55.5,
+      "fin": 73,
+      "escena": "Comienza la enérgica coreografía grupal alternando el patio exterior y el interior de una piscina vacía.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#D36B31",
+        "#3B6E8C",
+        "#D2C5A9"
+      ]
+    },
+    {
+      "inicio": 73,
+      "fin": 93,
+      "escena": "Versos dinámicos de rap con J-Hope y Suga junto a un coche de policía y en el patio con ropa urbana estampada.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#1C283B",
+        "#DF6227",
+        "#768698"
+      ]
+    },
+    {
+      "inicio": 93,
+      "fin": 115,
+      "escena": "Jungkook cantando sobre un contenedor junto a una bicicleta en llamas y Jimin bailando en el patio bajo el sol.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#46719E",
+        "#D85E29",
+        "#F0BA50"
+      ]
+    },
+    {
+      "inicio": 115,
+      "fin": 134.5,
+      "escena": "Segundo estribillo con pasos de baile intensos y V jugando con una consola retro en el suelo de baldosas.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#43677A",
+        "#BD5324",
+        "#ECC36C"
+      ]
+    },
+    {
+      "inicio": 134.5,
+      "fin": 153.5,
+      "escena": "RM y J-Hope bailando y rapeando en un salón iluminado con tubos fluorescentes de neón azul y fondo de fuego.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#E26B22",
+        "#36A8DD",
+        "#272E3C"
+      ]
+    },
+    {
+      "inicio": 153.5,
+      "fin": 173,
+      "escena": "Explosión de un coche, Jin cantando frente a los restos en llamas y Jimin liderando con un megáfono encendido.",
+      "ambiente": "climax",
+      "colores": [
+        "#EE6417",
+        "#1E1E22",
+        "#F6D04C"
+      ]
+    },
+    {
+      "inicio": 173,
+      "fin": 193,
+      "escena": "Los miembros celebran caóticamente frente a unos fogones encendidos y retoman la coreografía en la piscina.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#253A54",
+        "#DE6F27",
+        "#EDF0F5"
+      ]
+    },
+    {
+      "inicio": 193,
+      "fin": 212,
+      "escena": "Puente melódico con Jin frente al fuego ardiente mientras el grupo camina hacia un auditorio con reflectores rojos.",
+      "ambiente": "tension",
+      "colores": [
+        "#CE3E1D",
+        "#151727",
+        "#8D2427"
+      ]
+    },
+    {
+      "inicio": 212,
+      "fin": 243,
+      "escena": "Dance break masivo con un escuadrón de bailarines enmascarados de negro, proyectando sombras enormes en la pared.",
+      "ambiente": "climax",
+      "colores": [
+        "#16253A",
+        "#5385A2",
+        "#E1E8EE"
+      ]
+    },
+    {
+      "inicio": 243,
+      "fin": 261,
+      "escena": "Fuegos artificiales estallando sobre la nave industrial mientras V se lanza en crowd surfing sobre la multitud.",
+      "ambiente": "climax",
+      "colores": [
+        "#D56627",
+        "#345C85",
+        "#F6F7F9"
+      ]
+    },
+    {
+      "inicio": 261,
+      "fin": 286,
+      "escena": "Suga sentencia con la frase final, los chicos se retiran despreocupados y el edificio explota por completo a sus espaldas.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#E66419",
+        "#182335",
+        "#6B7685"
+      ]
+    },
+    {
+      "inicio": 286,
+      "fin": 295,
+      "escena": "Fondo negro con las palabras 'BOY MEETS WHAT' en letras blancas centrales.",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

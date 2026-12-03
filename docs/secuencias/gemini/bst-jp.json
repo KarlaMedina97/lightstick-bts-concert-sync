@@ -1,0 +1,146 @@
+{
+  "song": "bst-jp",
+  "yt": "7OX7dIRReSA",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "ajustes": [
+    "1 tramo(s) sin duración quitados",
+    "tiempos escalados ×0.72 (terminaba en 350.5 s, el video dura 253 s)"
+  ],
+  "duracion": 253,
+  "aura": "oscura tentación, dramatismo visual y energía psicodélica",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 19.9,
+      "escena": "Jungkook despierta en una cama rodeado de paredes psicodélicas y V aparece con distorsión visual",
+      "ambiente": "tension",
+      "colores": [
+        "#1a6b5a",
+        "#8e24aa",
+        "#fbc02d"
+      ]
+    },
+    {
+      "inicio": 19.9,
+      "fin": 27.6,
+      "escena": "Jin observa la pintura con prismáticos mientras la visión se tiñe de rojo sangre",
+      "ambiente": "drama",
+      "colores": [
+        "#0d0d0d",
+        "#d32f2f",
+        "#b71c1c"
+      ]
+    },
+    {
+      "inicio": 27.6,
+      "fin": 35.2,
+      "escena": "Jimin y Suga en un pasillo iluminado de rojo y frente al acuario azul oscuro",
+      "ambiente": "melancolia",
+      "colores": [
+        "#d84315",
+        "#0d47a1",
+        "#1a237e"
+      ]
+    },
+    {
+      "inicio": 35.2,
+      "fin": 78.5,
+      "escena": "RM sentado en una estancia dorada y Jungkook bebiendo en una barra frente a neones de motel",
+      "ambiente": "tension",
+      "colores": [
+        "#ffb300",
+        "#00e676",
+        "#00b0ff"
+      ]
+    },
+    {
+      "inicio": 78.5,
+      "fin": 93.7,
+      "escena": "Espiral psicodélica con camioneta y Jungkook desorientado en un baño con iluminación roja",
+      "ambiente": "drama",
+      "colores": [
+        "#ff3d00",
+        "#2979ff",
+        "#d50000"
+      ]
+    },
+    {
+      "inicio": 93.7,
+      "fin": 108.9,
+      "escena": "Estribillo dinámico con J-Hope en trono con escultura alada y habitación bañada en magenta",
+      "ambiente": "climax",
+      "colores": [
+        "#e91e63",
+        "#9c27b0",
+        "#d50000"
+      ]
+    },
+    {
+      "inicio": 108.9,
+      "fin": 152.4,
+      "escena": "Reunión del grupo con luz brillante en la mesa y confrontación violenta entre Jin y V en la cocina",
+      "ambiente": "tension",
+      "colores": [
+        "#1e88e5",
+        "#ff5722",
+        "#37474f"
+      ]
+    },
+    {
+      "inicio": 152.4,
+      "fin": 166.8,
+      "escena": "Jungkook levita ante una explosión colorida y V escapa a través de cortinas carmesí",
+      "ambiente": "emocion",
+      "colores": [
+        "#e91e63",
+        "#3f51b5",
+        "#ff9800"
+      ]
+    },
+    {
+      "inicio": 166.8,
+      "fin": 182.4,
+      "escena": "J-Hope baila con intensidad frente a paneles luminosos que alternan rojo fuego y azul cian",
+      "ambiente": "fuerza",
+      "colores": [
+        "#d50000",
+        "#00b0ff",
+        "#212121"
+      ]
+    },
+    {
+      "inicio": 182.4,
+      "fin": 226.3,
+      "escena": "Jimin recorre un corredor con luz cálida y Suga le cubre los ojos en la sala del acuario",
+      "ambiente": "melancolia",
+      "colores": [
+        "#ff6f00",
+        "#006064",
+        "#37474f"
+      ]
+    },
+    {
+      "inicio": 226.3,
+      "fin": 241.2,
+      "escena": "Montaje veloz de pinturas salpicadas, nubes verdes sobrenaturales y alas brillantes",
+      "ambiente": "climax",
+      "colores": [
+        "#00e676",
+        "#e91e63",
+        "#ffeb3b"
+      ]
+    },
+    {
+      "inicio": 241.2,
+      "fin": 253,
+      "escena": "El rostro de Jin y la realidad se fragmentan en cristales que flotan en la oscuridad",
+      "ambiente": "drama",
+      "colores": [
+        "#0a0a0a",
+        "#90caf9",
+        "#ffffff"
+      ]
+    }
+  ]
+}

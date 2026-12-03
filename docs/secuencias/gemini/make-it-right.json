@@ -1,0 +1,173 @@
+{
+  "song": "make-it-right",
+  "yt": "eXBu09fwe3I",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-28",
+  "duracion": 257,
+  "aura": "Cálida, nostálgica y reconfortante; una travesía de superación personal y amor incondicional compartido con los fans",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Logo de Big Hit Entertainment con animación minimalista en fondo blanco",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#D4D4D4"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 27,
+      "escena": "BTS en trajes blancos caminando entre bastidores hacia el escenario y público en penumbra",
+      "ambiente": "tension",
+      "colores": [
+        "#1A1A1A",
+        "#CCCCCC"
+      ]
+    },
+    {
+      "inicio": 27,
+      "fin": 36,
+      "escena": "Miembros de BTS observando el estadio bajo reflectores mientras inicia la base musical",
+      "ambiente": "calma",
+      "colores": [
+        "#182330",
+        "#8D9DAE",
+        "#F0F4F8"
+      ]
+    },
+    {
+      "inicio": 36,
+      "fin": 54,
+      "escena": "Animación del niño melancólico que conoce a la niña de azul; Jungkook mirando al cielo",
+      "ambiente": "melancolia",
+      "colores": [
+        "#7D813F",
+        "#487CB4",
+        "#CEC966"
+      ]
+    },
+    {
+      "inicio": 54,
+      "fin": 73,
+      "escena": "El niño y la niña corren por colinas verdes y descansan junto a una fogata brillante",
+      "ambiente": "alegria",
+      "colores": [
+        "#6CA136",
+        "#ECC258",
+        "#9CB6C8"
+      ]
+    },
+    {
+      "inicio": 73,
+      "fin": 89,
+      "escena": "BTS reuniéndose en círculo antes de salir; el niño despierta solo envuelto en una capa naranja",
+      "ambiente": "melancolia",
+      "colores": [
+        "#D56623",
+        "#C5CBD2",
+        "#2B343D"
+      ]
+    },
+    {
+      "inicio": 89,
+      "fin": 109,
+      "escena": "BTS cantando en concierto ante una multitud en el estadio; el niño camina por el desierto árido",
+      "ambiente": "emocion",
+      "colores": [
+        "#DC7A25",
+        "#415465",
+        "#E4E9EE"
+      ]
+    },
+    {
+      "inicio": 109,
+      "fin": 126,
+      "escena": "J-Hope interpreta su verso con energía en el escenario mientras el niño colapsa en el desierto rojo",
+      "ambiente": "fuerza",
+      "colores": [
+        "#B52B19",
+        "#E8A33A",
+        "#E6E8EC"
+      ]
+    },
+    {
+      "inicio": 126,
+      "fin": 145,
+      "escena": "RM rapea en el escenario rodeado por miles de luces titilantes; el niño solitario en la duna",
+      "ambiente": "tension",
+      "colores": [
+        "#131B26",
+        "#AD4C26",
+        "#3B5270"
+      ]
+    },
+    {
+      "inicio": 145,
+      "fin": 162,
+      "escena": "Vocalistas cantando en la pasarela del estadio bajo luces frontales; el niño prosigue su viaje",
+      "ambiente": "emocion",
+      "colores": [
+        "#CD9E56",
+        "#293440",
+        "#EAEFF4"
+      ]
+    },
+    {
+      "inicio": 162,
+      "fin": 180,
+      "escena": "El niño rodeado de sombras en el pueblo empuña una espada de luz; V y Jungkook en escena",
+      "ambiente": "drama",
+      "colores": [
+        "#6E7693",
+        "#DFD6C3",
+        "#283442"
+      ]
+    },
+    {
+      "inicio": 180,
+      "fin": 199,
+      "escena": "BTS bajo una lluvia de confeti blanco; el niño cruza glaciares nevados y entra a una cueva violeta",
+      "ambiente": "alegria",
+      "colores": [
+        "#A7DDF8",
+        "#782A89",
+        "#ECEFF3"
+      ]
+    },
+    {
+      "inicio": 199,
+      "fin": 220,
+      "escena": "Suga rapea en el escenario con sus compañeros; el niño encara a un dragón negro en lava",
+      "ambiente": "fuerza",
+      "colores": [
+        "#8C1F16",
+        "#E5B033",
+        "#232730"
+      ]
+    },
+    {
+      "inicio": 220,
+      "fin": 246,
+      "escena": "El niño derrota al dragón en un destello de luz dorada; fuegos artificiales y ovación final para BTS",
+      "ambiente": "climax",
+      "colores": [
+        "#EAA22D",
+        "#821E15",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 246,
+      "fin": 257,
+      "escena": "El niño llora desconsolado sobre su capa y su lágrima hace reaparecer a la niña en un aura suave",
+      "ambiente": "calma",
+      "colores": [
+        "#CF925E",
+        "#83B4D3",
+        "#453F36"
+      ]
+    }
+  ]
+}

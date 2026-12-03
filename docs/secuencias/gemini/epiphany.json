@@ -1,0 +1,119 @@
+{
+  "song": "epiphany",
+  "yt": "fIkZOLsnoqY",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-19",
+  "duracion": 262,
+  "aura": "balada introspectiva y emotiva de autoaceptación y redención",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Introducción animada de Big Hit Entertainment en fondo blanco minimalista.",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#CCCCCC"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 35,
+      "escena": "Jin sentado solo en la sala de estar en escala de grises mientras suena el piano.",
+      "ambiente": "calma",
+      "colores": [
+        "#1A1A1A",
+        "#808080",
+        "#EAEAEA"
+      ]
+    },
+    {
+      "inicio": 35,
+      "fin": 64,
+      "escena": "Jin canta el primer verso en el sofá, melancólico, con un jarrón de flores cerca.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#2B2B2B",
+        "#737373",
+        "#D9D9D9"
+      ]
+    },
+    {
+      "inicio": 64,
+      "fin": 104,
+      "escena": "Jin se levanta, toma un diario del mueble y observa a otra versión de sí mismo en el piso.",
+      "ambiente": "tension",
+      "colores": [
+        "#121212",
+        "#666666",
+        "#B5B5B5"
+      ]
+    },
+    {
+      "inicio": 104,
+      "fin": 143,
+      "escena": "Primer estribillo, la habitación cobra tonalidades verdes apagadas; Jin va al armario y al espejo.",
+      "ambiente": "emocion",
+      "colores": [
+        "#3B4E43",
+        "#C5B288",
+        "#222524"
+      ]
+    },
+    {
+      "inicio": 143,
+      "fin": 182,
+      "escena": "Jin camina bajo una intensa lluvia torrencial nocturna con expresión afligida.",
+      "ambiente": "drama",
+      "colores": [
+        "#0E1626",
+        "#D9A441",
+        "#5C768D"
+      ]
+    },
+    {
+      "inicio": 182,
+      "fin": 205,
+      "escena": "Plano cenital y lluvia que desafía la gravedad elevándose mientras Jin contempla el cielo.",
+      "ambiente": "climax",
+      "colores": [
+        "#080E18",
+        "#7898A8",
+        "#CBD8DF"
+      ]
+    },
+    {
+      "inicio": 205,
+      "fin": 223,
+      "escena": "Jin reingresa a la habitación en un bucle temporal y pasa junto a su otro yo sentado en el sofá.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#2D3C36",
+        "#DDD1A9",
+        "#1E1E1E"
+      ]
+    },
+    {
+      "inicio": 223,
+      "fin": 254,
+      "escena": "Clímax vocal frente a la ventana donde abre las cortinas hacia la luz, volviendo al blanco y negro.",
+      "ambiente": "climax",
+      "colores": [
+        "#DCA344",
+        "#30433C",
+        "#EAEAEA"
+      ]
+    },
+    {
+      "inicio": 254,
+      "fin": 262,
+      "escena": "Destello blanco hacia la orilla del mar con la camioneta, donde aparecen los siete miembros reunidos.",
+      "ambiente": "emocion",
+      "colores": [
+        "#4F758B",
+        "#D2B48C",
+        "#E8EEF5"
+      ]
+    }
+  ]
+}

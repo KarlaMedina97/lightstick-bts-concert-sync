@@ -1,0 +1,146 @@
+{
+  "song": "forever-rain",
+  "yt": "Cvb76hBX_Oc",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-28",
+  "ajustes": [
+    "1 tramo(s) sin duración quitados",
+    "tiempos escalados ×0.65 (terminaba en 415 s, el video dura 268 s)"
+  ],
+  "duracion": 268,
+  "aura": "Introspección melancólica, hip-hop reflexivo y poética visual en blanco y negro",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 24.5,
+      "escena": "Gotas de tinta y lluvia dibujadas a mano cayendo sobre charcos y asfalto en animación monocromática.",
+      "ambiente": "calma",
+      "colores": [
+        "#0a0a0a",
+        "#7a7a7a",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 24.5,
+      "fin": 42.6,
+      "escena": "RM caminando con abrigo y gorra entre una multitud de figuras anónimas con paraguas.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#111111",
+        "#888888",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 42.6,
+      "fin": 68.5,
+      "escena": "Retratos expresionistas con tramas de lápiz y figuras que se deforman bajo la lluvia.",
+      "ambiente": "tension",
+      "colores": [
+        "#1a1a1a",
+        "#808080",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 68.5,
+      "fin": 85.2,
+      "escena": "Silueta solitaria sobre un fondo negro profundo mientras sus sombras se multiplican en estrella.",
+      "ambiente": "drama",
+      "colores": [
+        "#000000",
+        "#505050",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 85.2,
+      "fin": 103.3,
+      "escena": "Estribillo con trazos veloces de lluvia en la oscuridad y aparición de un gran sol negro.",
+      "ambiente": "emocion",
+      "colores": [
+        "#050505",
+        "#707070",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 103.3,
+      "fin": 129.8,
+      "escena": "Perspectiva cenital y frontal de transeúntes flotando frente a un inmenso eclipse circular.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#0d0d0d",
+        "#858585",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 129.8,
+      "fin": 138.8,
+      "escena": "Fondo negro con salpicaduras de gotas blancas y ondas concéntricas en la superficie.",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#383838",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 138.8,
+      "fin": 157.6,
+      "escena": "La gorra se desprende y el protagonista camina sobre un suelo blanco agrietado por la lluvia.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#101010",
+        "#787878",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 157.6,
+      "fin": 196.3,
+      "escena": "Una gota de tinta se transforma en un ave blanca que aletea y se disuelve en el vacío negro.",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#4a4a4a",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 196.3,
+      "fin": 210.5,
+      "escena": "Hombre solitario reflejado en un charco oscuro con textura punteada y la gorra flotando.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#121212",
+        "#808080",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 210.5,
+      "fin": 222.8,
+      "escena": "RM alza la mirada al cielo recibiendo la lluvia con gotas que se estrellan en su rostro.",
+      "ambiente": "emocion",
+      "colores": [
+        "#0a0a0a",
+        "#6c6c6c",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 222.8,
+      "fin": 268,
+      "escena": "Tormenta torrencial con tramas intensas y torbellino de gotas hacia el orbe negro central.",
+      "ambiente": "climax",
+      "colores": [
+        "#000000",
+        "#8f8f8f",
+        "#ffffff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "song": "dionysus-mma-intro-dance-practice",
+  "yt": "GYs4bRYZxIA",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-28",
+  "duracion": 539,
+  "aura": "fuerza teatral, precisión milimétrica y grandeza mitológica",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 27,
+      "escena": "Sala de práctica blanca con bailarines en fila haciendo una reverencia en silencio",
+      "ambiente": "tension",
+      "colores": [
+        "#ffffff",
+        "#1a1a1a"
+      ]
+    },
+    {
+      "inicio": 27,
+      "fin": 60,
+      "escena": "Bailarines marchan al ritmo inicial de No More Dream y V sube a la plataforma",
+      "ambiente": "fuerza",
+      "colores": [
+        "#ffffff",
+        "#262626",
+        "#bfa280"
+      ]
+    },
+    {
+      "inicio": 60,
+      "fin": 93,
+      "escena": "V realiza un solo enérgico e imponente sobre la plataforma central",
+      "ambiente": "climax",
+      "colores": [
+        "#ffffff",
+        "#bfa280",
+        "#181818"
+      ]
+    },
+    {
+      "inicio": 93,
+      "fin": 131,
+      "escena": "Transición hacia Jin sentado en una silla sobre la tarima con bailarines a su alrededor",
+      "ambiente": "tension",
+      "colores": [
+        "#ffffff",
+        "#2b2b2b"
+      ]
+    },
+    {
+      "inicio": 131,
+      "fin": 171,
+      "escena": "Coreografía de Danger con Jin en el centro y movimientos sincronizados de los bailarines",
+      "ambiente": "fuerza",
+      "colores": [
+        "#ffffff",
+        "#1f1f1f"
+      ]
+    },
+    {
+      "inicio": 171,
+      "fin": 196,
+      "escena": "Bailarines corriendo extienden una inmensa sábana blanca flotando por el aire",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#e3e3e3",
+        "#1a1a1a"
+      ]
+    },
+    {
+      "inicio": 196,
+      "fin": 221,
+      "escena": "Jimin emerge arrodillado sosteniendo la tela al comenzar el arreglo orquestal de I Need U",
+      "ambiente": "melancolia",
+      "colores": [
+        "#ffffff",
+        "#d0d0d0",
+        "#212121"
+      ]
+    },
+    {
+      "inicio": 221,
+      "fin": 249,
+      "escena": "Solo de danza contemporánea de Jimin con saltos acrobáticos y caída al suelo",
+      "ambiente": "emocion",
+      "colores": [
+        "#ffffff",
+        "#1e1e1e"
+      ]
+    },
+    {
+      "inicio": 249,
+      "fin": 282,
+      "escena": "Suga sentado inmóvil sobre gradas metálicas mientras resuenan los cantos de Fire",
+      "ambiente": "tension",
+      "colores": [
+        "#ffffff",
+        "#6e1d24",
+        "#1b1b1b"
+      ]
+    },
+    {
+      "inicio": 282,
+      "fin": 322,
+      "escena": "Suga baja de las gradas y ejecuta su coreografía con estilo relajado y seguro",
+      "ambiente": "fuerza",
+      "colores": [
+        "#ffffff",
+        "#6e1d24",
+        "#242424"
+      ]
+    },
+    {
+      "inicio": 322,
+      "fin": 342,
+      "escena": "Suga sube nuevamente a las gradas y contempla el fondo de espaldas",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#6e1d24",
+        "#191919"
+      ]
+    },
+    {
+      "inicio": 342,
+      "fin": 404,
+      "escena": "J-Hope realiza un solo en el suelo con movimientos robóticos y expresivos",
+      "ambiente": "drama",
+      "colores": [
+        "#ffffff",
+        "#3b5266",
+        "#202020"
+      ]
+    },
+    {
+      "inicio": 404,
+      "fin": 471,
+      "escena": "Coreografía grupal intensa y acelerada de J-Hope junto al cuerpo de baile",
+      "ambiente": "climax",
+      "colores": [
+        "#ffffff",
+        "#3b5266",
+        "#171717"
+      ]
+    },
+    {
+      "inicio": 471,
+      "fin": 500,
+      "escena": "El tirso dorado de Dioniso se erige solitario en el centro bajo cánticos épicos",
+      "ambiente": "tension",
+      "colores": [
+        "#ffffff",
+        "#c59f5f",
+        "#111111"
+      ]
+    },
+    {
+      "inicio": 500,
+      "fin": 532,
+      "escena": "RM camina con determinación, toma el tirso con ambas manos y adopta la pose final",
+      "ambiente": "fuerza",
+      "colores": [
+        "#ffffff",
+        "#c59f5f",
+        "#737e8c"
+      ]
+    },
+    {
+      "inicio": 532,
+      "fin": 539,
+      "escena": "Pantalla negra final con el logo de Big Hit",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#ffffff"
+      ]
+    }
+  ]
+}

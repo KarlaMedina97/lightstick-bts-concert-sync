@@ -1,0 +1,197 @@
+{
+  "song": "on-mama-dance-practice",
+  "yt": "81sNq45I48s",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-01",
+  "duracion": 367,
+  "aura": "fuerza colosal, marcha marcial y espíritu de batalla indomable",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 32,
+      "escena": "Banda de marcha en uniforme negro con penachos blancos en formación dentro del pabellón deportivo.",
+      "ambiente": "tension",
+      "colores": [
+        "#1F2937",
+        "#FFFFFF",
+        "#2563EB"
+      ]
+    },
+    {
+      "inicio": 32,
+      "fin": 51.5,
+      "escena": "Entrada enérgica de los bailarines vestidos de negro empuñando baquetas al ritmo de redobles marciales.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#111827",
+        "#3B82F6",
+        "#E5E7EB"
+      ]
+    },
+    {
+      "inicio": 51.5,
+      "fin": 68.5,
+      "escena": "Jimin y V inician las estrofas vocales rodeados por figuras circulares de bailarines de negro.",
+      "ambiente": "drama",
+      "colores": [
+        "#F3F4F6",
+        "#1F2937",
+        "#3B82F6"
+      ]
+    },
+    {
+      "inicio": 68.5,
+      "fin": 87,
+      "escena": "RM rapea al frente con chaqueta vaquera mientras una fila de bailarines marca el compás de espaldas.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#4B5563",
+        "#1E40AF",
+        "#111827"
+      ]
+    },
+    {
+      "inicio": 87,
+      "fin": 105,
+      "escena": "Precoro melódico y creciente con Jimin y Jungkook al frente liderando la formación hacia la cámara.",
+      "ambiente": "emocion",
+      "colores": [
+        "#F9FAFB",
+        "#1F2937",
+        "#2563EB"
+      ]
+    },
+    {
+      "inicio": 105,
+      "fin": 124,
+      "escena": "Primer estribillo explosivo con los miembros bailando la enérgica coreografía principal al unísono.",
+      "ambiente": "climax",
+      "colores": [
+        "#111827",
+        "#FFFFFF",
+        "#1D4ED8"
+      ]
+    },
+    {
+      "inicio": 124,
+      "fin": 140,
+      "escena": "J-Hope toma el centro con un rap dinámico y rítmico mientras la banda de marcha desfila de fondo.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#374151",
+        "#FFFFFF",
+        "#2563EB"
+      ]
+    },
+    {
+      "inicio": 140,
+      "fin": 160,
+      "escena": "Percusionistas marchan con tambores y los integrantes tocan baquetas en el suelo sincronizados.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#1F2937",
+        "#E5E7EB",
+        "#2563EB"
+      ]
+    },
+    {
+      "inicio": 160,
+      "fin": 178,
+      "escena": "Segundo precoro con Jimin ejecutando giros dramáticos y movimientos contemporáneos en solitario.",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#1E3A8A",
+        "#4B5563"
+      ]
+    },
+    {
+      "inicio": 178,
+      "fin": 197,
+      "escena": "Segundo coro multitudinario con pasos sincronizados de BTS y un gran bloque de bailarines.",
+      "ambiente": "climax",
+      "colores": [
+        "#111827",
+        "#3B82F6",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 197,
+      "fin": 218,
+      "escena": "Puente emotivo donde Jungkook avanza en solitario a través de un pasillo de baquetas cruzadas.",
+      "ambiente": "drama",
+      "colores": [
+        "#F3F4F6",
+        "#1F2937",
+        "#1E40AF"
+      ]
+    },
+    {
+      "inicio": 218,
+      "fin": 237,
+      "escena": "Crescendo de percusión y voces; los bailarines y músicos se reorganizan anunciando el dance break.",
+      "ambiente": "tension",
+      "colores": [
+        "#111827",
+        "#F9FAFB",
+        "#2563EB"
+      ]
+    },
+    {
+      "inicio": 237,
+      "fin": 256,
+      "escena": "Apertura del dance break de MAMA con la banda de marcha tocando trompetas y cajas en perfecta sincronía.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#111827",
+        "#1D4ED8"
+      ]
+    },
+    {
+      "inicio": 256,
+      "fin": 280,
+      "escena": "Jungkook y bailarines ejecutan acrobacias frente a una torre de bombos con el emblema de BTS.",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#111827",
+        "#2563EB"
+      ]
+    },
+    {
+      "inicio": 280,
+      "fin": 313,
+      "escena": "Coreografía grupal monumental con saltos sincronizados y despliegue de fuerza entre BTS y bailarines.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#1F2937",
+        "#F3F4F6",
+        "#3B82F6"
+      ]
+    },
+    {
+      "inicio": 313,
+      "fin": 353,
+      "escena": "Coro final triunfal con la banda entera marchando en círculo alrededor de BTS en una celebración multitudinaria.",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#1E3A8A",
+        "#111827"
+      ]
+    },
+    {
+      "inicio": 353,
+      "fin": 367,
+      "escena": "Pose final con los miembros abrazados en el centro mientras la banda de marcha permanece en formación circular.",
+      "ambiente": "calma",
+      "colores": [
+        "#1F2937",
+        "#FFFFFF",
+        "#1E3A8A"
+      ]
+    }
+  ]
+}

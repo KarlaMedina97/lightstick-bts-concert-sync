@@ -1,0 +1,164 @@
+{
+  "song": "not-today",
+  "yt": "9DwzBICPhdM",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-14",
+  "duracion": 290,
+  "aura": "poder revolucionario, intensidad marcial y coreografía explosiva de rebelión",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 12,
+      "escena": "Logotipo de Big Hit sobre fondo blanco y transición a pantalla oscura",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#CCCCCC",
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 12,
+      "fin": 30,
+      "escena": "Vista aérea de cantera rocosa, multitud encapuchada corriendo, primer plano de Jungkook y estallido con título",
+      "ambiente": "tension",
+      "colores": [
+        "#9B6A87",
+        "#3B2635",
+        "#E87A38"
+      ]
+    },
+    {
+      "inicio": 30,
+      "fin": 56.7,
+      "escena": "RM camina solitario por un estacionamiento subterráneo oscuro hacia un potente halo azul",
+      "ambiente": "tension",
+      "colores": [
+        "#111728",
+        "#1C3D6A",
+        "#536B82"
+      ]
+    },
+    {
+      "inicio": 56.7,
+      "fin": 73,
+      "escena": "Discurso inicial de RM frente a decenas de figuras arrodilladas vestidas de negro bajo vigas industriales",
+      "ambiente": "fuerza",
+      "colores": [
+        "#D18A2C",
+        "#182333",
+        "#0E1015"
+      ]
+    },
+    {
+      "inicio": 73,
+      "fin": 91,
+      "escena": "Suga con chaqueta roja lidera el baile inicial y el rap en el estacionamiento industrial",
+      "ambiente": "fuerza",
+      "colores": [
+        "#E0272B",
+        "#D3923C",
+        "#151A22"
+      ]
+    },
+    {
+      "inicio": 91,
+      "fin": 108.5,
+      "escena": "RM rapea enérgicamente mientras el grupo avanza entre bailarines en formación dentro del almacén",
+      "ambiente": "fuerza",
+      "colores": [
+        "#C27C2B",
+        "#253447",
+        "#12171F"
+      ]
+    },
+    {
+      "inicio": 108.5,
+      "fin": 126,
+      "escena": "Jungkook, Jimin y V bailan sobre una azotea abierta bajo un vívido cielo crepuscular rosado",
+      "ambiente": "emocion",
+      "colores": [
+        "#F48082",
+        "#B9536F",
+        "#2A1D2D"
+      ]
+    },
+    {
+      "inicio": 126,
+      "fin": 160,
+      "escena": "Estribillo explosivo en la azotea al atardecer, bailarines lanzan prendas y coreografía sincronizada",
+      "ambiente": "climax",
+      "colores": [
+        "#FB7B79",
+        "#8D3450",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 160,
+      "fin": 178,
+      "escena": "Sección de rap de RM y J-Hope bajo intensa iluminación azul fría a contraluz con siluetas",
+      "ambiente": "fuerza",
+      "colores": [
+        "#144ABF",
+        "#0A1C4D",
+        "#080C14"
+      ]
+    },
+    {
+      "inicio": 178,
+      "fin": 196,
+      "escena": "Los miembros corren desesperadamente por la cantera desértica perseguidos por la multitud negra",
+      "ambiente": "drama",
+      "colores": [
+        "#D293A9",
+        "#5672A8",
+        "#47323D"
+      ]
+    },
+    {
+      "inicio": 196,
+      "fin": 230,
+      "escena": "Segundo coro multitudinario sobre plataforma reflectante circular en la cantera al atardecer",
+      "ambiente": "climax",
+      "colores": [
+        "#DCA0B8",
+        "#A45579",
+        "#E33238"
+      ]
+    },
+    {
+      "inicio": 230,
+      "fin": 247,
+      "escena": "Disparos en cámara lenta, miembros caen abatidos y Jungkook voltea aterrorizado",
+      "ambiente": "drama",
+      "colores": [
+        "#AA778B",
+        "#483A4A",
+        "#120D15"
+      ]
+    },
+    {
+      "inicio": 247,
+      "fin": 283,
+      "escena": "Dance break final épico sobre la plataforma reflectante al anochecer con formación masiva",
+      "ambiente": "climax",
+      "colores": [
+        "#31395E",
+        "#8C5574",
+        "#121320"
+      ]
+    },
+    {
+      "inicio": 283,
+      "fin": 290,
+      "escena": "Destello ígneo cegador y cierre con pantalla blanca y logotipo Not Today",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFF5D0",
+        "#E25E27",
+        "#000000"
+      ]
+    }
+  ]
+}

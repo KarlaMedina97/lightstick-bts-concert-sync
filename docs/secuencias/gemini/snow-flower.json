@@ -1,0 +1,109 @@
+{
+  "song": "snow-flower",
+  "yt": "2nY0spA5UL4",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-30",
+  "duracion": 229,
+  "aura": "Cálida balada navideña con toques de jazz y lo-fi, acogedora y reconfortante en medio del frío invierno",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 15.2,
+      "escena": "Introducción animada con acordes de piano jazz, nieve cayendo sobre el personaje con paraguas rojo protegiendo una flor morada",
+      "ambiente": "calma",
+      "colores": [
+        "#7c98b3",
+        "#d43c44",
+        "#eef3f7"
+      ]
+    },
+    {
+      "inicio": 15.2,
+      "fin": 44.3,
+      "escena": "V entra cantando con voz suave y profunda sobre la ilustración invernal",
+      "ambiente": "melancolia",
+      "colores": [
+        "#7c98b3",
+        "#f5e589",
+        "#eef3f7"
+      ]
+    },
+    {
+      "inicio": 44.3,
+      "fin": 58.5,
+      "escena": "Entra el ritmo de percusión suave y el bajo, aportando calidez a la escena nevada",
+      "ambiente": "calma",
+      "colores": [
+        "#7c98b3",
+        "#d43c44",
+        "#7b5ea7"
+      ]
+    },
+    {
+      "inicio": 58.5,
+      "fin": 74.2,
+      "escena": "Pre-coro con versos románticos y voz emotiva preparando la llegada de la navidad",
+      "ambiente": "emocion",
+      "colores": [
+        "#d43c44",
+        "#f5e589",
+        "#eef3f7"
+      ]
+    },
+    {
+      "inicio": 74.2,
+      "fin": 104.5,
+      "escena": "Estribillo principal con armonías ricas mientras cae la nieve sobre el paisaje invernal",
+      "ambiente": "alegria",
+      "colores": [
+        "#7c98b3",
+        "#d43c44",
+        "#7b5ea7"
+      ]
+    },
+    {
+      "inicio": 104.5,
+      "fin": 136.5,
+      "escena": "Verso de Peakboy con ritmo fluido y animado que le da un toque relajado y festivo",
+      "ambiente": "fiesta",
+      "colores": [
+        "#7c98b3",
+        "#f5e589",
+        "#d43c44"
+      ]
+    },
+    {
+      "inicio": 136.5,
+      "fin": 164,
+      "escena": "Puente a dúo con armonías entrelazadas sobre la constante nevada",
+      "ambiente": "emocion",
+      "colores": [
+        "#7c98b3",
+        "#7b5ea7",
+        "#eef3f7"
+      ]
+    },
+    {
+      "inicio": 164,
+      "fin": 196.2,
+      "escena": "Segundo estribillo con gran calidez melódica y plenitud instrumental",
+      "ambiente": "climax",
+      "colores": [
+        "#d43c44",
+        "#f5e589",
+        "#7b5ea7"
+      ]
+    },
+    {
+      "inicio": 196.2,
+      "fin": 229,
+      "escena": "Outro instrumental con solos de viento y piano desvaneciéndose en el silencio invernal",
+      "ambiente": "calma",
+      "colores": [
+        "#7c98b3",
+        "#eef3f7",
+        "#7b5ea7"
+      ]
+    }
+  ]
+}

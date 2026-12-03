@@ -1,0 +1,131 @@
+{
+  "song": "airplane-pt2-jp",
+  "yt": "CxnJf0tWu48",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-19",
+  "duracion": 228,
+  "aura": "Ritmo latino y sofisticación retro con elegancia nocturna y groove envolvente",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 20,
+      "escena": "V entra al salón de un bar antiguo con vitrales y cálida luz dorada matinal",
+      "ambiente": "calma",
+      "colores": [
+        "#C59A45",
+        "#2B524E",
+        "#72261E"
+      ]
+    },
+    {
+      "inicio": 20,
+      "fin": 48,
+      "escena": "Jungkook y Jimin cantan con el pie de micrófono frente a la barra de madera",
+      "ambiente": "emocion",
+      "colores": [
+        "#E8A943",
+        "#285652",
+        "#9C2424"
+      ]
+    },
+    {
+      "inicio": 48,
+      "fin": 62,
+      "escena": "RM y Jin en una tarima circular oscura bajo un foco cenital",
+      "ambiente": "tension",
+      "colores": [
+        "#992A2A",
+        "#FFFFFF",
+        "#111111"
+      ]
+    },
+    {
+      "inicio": 62,
+      "fin": 74.5,
+      "escena": "RM rapea en la barra mientras los demás miembros bailan de fondo",
+      "ambiente": "fuerza",
+      "colores": [
+        "#E0A84D",
+        "#2F5C56",
+        "#1C1C1C"
+      ]
+    },
+    {
+      "inicio": 74.5,
+      "fin": 105,
+      "escena": "Coreografía grupal en el salón iluminado por intensos haces de sol",
+      "ambiente": "fiesta",
+      "colores": [
+        "#F5B942",
+        "#E8D8B0",
+        "#2D5852"
+      ]
+    },
+    {
+      "inicio": 105,
+      "fin": 116.5,
+      "escena": "Siluetas a contraluz en los ventanales y Jin enciende un mechero en penumbra",
+      "ambiente": "tension",
+      "colores": [
+        "#E69B3A",
+        "#0E242B",
+        "#6E2214"
+      ]
+    },
+    {
+      "inicio": 116.5,
+      "fin": 144,
+      "escena": "J-Hope baila y rapea sobre la barra con estantes de licor iluminados en rosa y ámbar",
+      "ambiente": "fiesta",
+      "colores": [
+        "#E84855",
+        "#F79D3A",
+        "#1F4E46"
+      ]
+    },
+    {
+      "inicio": 144,
+      "fin": 170,
+      "escena": "Suga rapea en el pasillo amarillo estilo hacienda con arcos y plantas exóticas",
+      "ambiente": "fuerza",
+      "colores": [
+        "#E8A82A",
+        "#65763A",
+        "#F2D070"
+      ]
+    },
+    {
+      "inicio": 170,
+      "fin": 197.5,
+      "escena": "Baile coral en el patio exterior amarillo bajo el cielo crepuscular",
+      "ambiente": "fiesta",
+      "colores": [
+        "#F3AD2B",
+        "#4878A4",
+        "#C6582B"
+      ]
+    },
+    {
+      "inicio": 197.5,
+      "fin": 208,
+      "escena": "Jungkook lidera la coreografía enérgica en el patio soleado",
+      "ambiente": "climax",
+      "colores": [
+        "#F3AD2B",
+        "#4A82B0",
+        "#EBE2C8"
+      ]
+    },
+    {
+      "inicio": 208,
+      "fin": 228,
+      "escena": "V camina hacia la barra reuniéndose con el grupo y la puerta del bar se cierra",
+      "ambiente": "calma",
+      "colores": [
+        "#C59840",
+        "#264843",
+        "#121212"
+      ]
+    }
+  ]
+}

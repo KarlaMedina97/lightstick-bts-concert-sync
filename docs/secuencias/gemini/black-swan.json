@@ -1,0 +1,190 @@
+{
+  "song": "black-swan",
+  "yt": "0lapF4DQPKQ",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-30",
+  "duracion": 218,
+  "aura": "melancolía dramática y fuerza artística teatral",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Logo de Big Hit sobre fondo blanco minimalista",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#cccccc"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 22,
+      "escena": "Jimin y el grupo en trajes blancos en escenario oscuro bajo un foco puntual",
+      "ambiente": "melancolia",
+      "colores": [
+        "#0a0a0a",
+        "#ffffff",
+        "#3a3a3a"
+      ]
+    },
+    {
+      "inicio": 22,
+      "fin": 35,
+      "escena": "Entrada del ritmo con coreografía enérgica en trajes blancos sobre madera oscura",
+      "ambiente": "fuerza",
+      "colores": [
+        "#0f0f0f",
+        "#f0f0f0"
+      ]
+    },
+    {
+      "inicio": 35,
+      "fin": 48,
+      "escena": "Suga rapea frente al telón barroco mientras su sombra cobra vida propia",
+      "ambiente": "tension",
+      "colores": [
+        "#2b180a",
+        "#c4923e",
+        "#0f0f0f"
+      ]
+    },
+    {
+      "inicio": 48,
+      "fin": 58,
+      "escena": "RM rapea en el vestíbulo opulento con lámparas doradas y cortes al escenario",
+      "ambiente": "fuerza",
+      "colores": [
+        "#1b1c1e",
+        "#a68846"
+      ]
+    },
+    {
+      "inicio": 58,
+      "fin": 74,
+      "escena": "V canta bajo la gran araña de cristal y Jimin baila solo bajo la luz cenital",
+      "ambiente": "emocion",
+      "colores": [
+        "#c59b27",
+        "#101010",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 74,
+      "fin": 85,
+      "escena": "Estribillo con coreografía grupal en trajes negros en el salón dorado",
+      "ambiente": "climax",
+      "colores": [
+        "#0d0d0d",
+        "#cca643",
+        "#3d2e14"
+      ]
+    },
+    {
+      "inicio": 85,
+      "fin": 100,
+      "escena": "Post-estribillo con danza intensa alternando trajes blancos y negros",
+      "ambiente": "fuerza",
+      "colores": [
+        "#000000",
+        "#e8e8e8",
+        "#bfa15f"
+      ]
+    },
+    {
+      "inicio": 100,
+      "fin": 113,
+      "escena": "Grupo reunido en la escalinata imperial y Jimin desplegando alas oscuras de sombra",
+      "ambiente": "drama",
+      "colores": [
+        "#181512",
+        "#b8903c",
+        "#0a0a0a"
+      ]
+    },
+    {
+      "inicio": 113,
+      "fin": 125,
+      "escena": "J-Hope rapea intensamente en la escalinata con sombras expresivas",
+      "ambiente": "tension",
+      "colores": [
+        "#141311",
+        "#967530"
+      ]
+    },
+    {
+      "inicio": 125,
+      "fin": 138,
+      "escena": "Suga rapea en el salón y baila con su sombra en el escenario histórico",
+      "ambiente": "drama",
+      "colores": [
+        "#1f1810",
+        "#8e6e33",
+        "#080808"
+      ]
+    },
+    {
+      "inicio": 138,
+      "fin": 152,
+      "escena": "Jungkook en el palco del teatro y Jin en la sala de espejos con bombillas",
+      "ambiente": "melancolia",
+      "colores": [
+        "#1a1715",
+        "#cba864",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 152,
+      "fin": 165,
+      "escena": "Segundo estribillo con coreografía potente en trajes oscuros",
+      "ambiente": "fuerza",
+      "colores": [
+        "#0a0a0a",
+        "#b58d3d"
+      ]
+    },
+    {
+      "inicio": 165,
+      "fin": 179,
+      "escena": "Jimin danza contemporánea en el suelo bajo haz de reflector y Jin frente a su reflejo",
+      "ambiente": "emocion",
+      "colores": [
+        "#ffffff",
+        "#0c0c0c",
+        "#d4af37"
+      ]
+    },
+    {
+      "inicio": 179,
+      "fin": 192,
+      "escena": "Clímax final con danza enérgica a contraluz proyectando largas sombras",
+      "ambiente": "climax",
+      "colores": [
+        "#000000",
+        "#f5eedc",
+        "#876f3b"
+      ]
+    },
+    {
+      "inicio": 192,
+      "fin": 207,
+      "escena": "Pose final del grupo en silueta bajo el reflector central del teatro",
+      "ambiente": "drama",
+      "colores": [
+        "#0a0a0a",
+        "#e6dac3"
+      ]
+    },
+    {
+      "inicio": 207,
+      "fin": 218,
+      "escena": "Silueta solitaria alejándose hacia la penumbra del palco del teatro",
+      "ambiente": "melancolia",
+      "colores": [
+        "#080808",
+        "#6e5323"
+      ]
+    }
+  ]
+}

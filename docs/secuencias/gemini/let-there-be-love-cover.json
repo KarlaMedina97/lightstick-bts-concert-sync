@@ -1,0 +1,153 @@
+{
+  "song": "let-there-be-love-cover",
+  "yt": "2davNWu3mr4",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-16",
+  "duracion": 186,
+  "aura": "Cálida y emotiva interpretación acústica que crece hacia un clímax reconfortante y lleno de esperanza",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 2.5,
+      "escena": "Cortinilla animada de BBC Radio 1",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#4a90e2",
+        "#f5a623"
+      ]
+    },
+    {
+      "inicio": 2.5,
+      "fin": 17.5,
+      "escena": "Tecladista iniciando la melodía en el estudio Live Lounge con luces de neón rojas y Jungkook al fondo",
+      "ambiente": "calma",
+      "colores": [
+        "#e60028",
+        "#1c1b2b",
+        "#3b5998"
+      ]
+    },
+    {
+      "inicio": 17.5,
+      "fin": 31,
+      "escena": "Primer plano de Jungkook cantando suavemente frente al micrófono con pantalla roja de fondo",
+      "ambiente": "melancolia",
+      "colores": [
+        "#d91b42",
+        "#221d28",
+        "#e0b088"
+      ]
+    },
+    {
+      "inicio": 31,
+      "fin": 43,
+      "escena": "Plano medio de Jungkook entonando el estribillo con luces de neón rojas y azules del Live Lounge",
+      "ambiente": "emocion",
+      "colores": [
+        "#ff0033",
+        "#0c1b40",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 43,
+      "fin": 59.8,
+      "escena": "Planos detalle de la guitarra acústica, la tecladista y el batería en atmósfera íntima",
+      "ambiente": "calma",
+      "colores": [
+        "#d4883b",
+        "#e02443",
+        "#1e1424"
+      ]
+    },
+    {
+      "inicio": 59.8,
+      "fin": 84,
+      "escena": "Primer plano de Jungkook cantando con gran emotividad y delicadeza",
+      "ambiente": "emocion",
+      "colores": [
+        "#d61f3d",
+        "#25212b",
+        "#dcb295"
+      ]
+    },
+    {
+      "inicio": 84,
+      "fin": 105,
+      "escena": "Jungkook interpretando el coro con guitarra acústica y sutil iluminación azul y roja",
+      "ambiente": "melancolia",
+      "colores": [
+        "#e51c38",
+        "#233366",
+        "#e8c4a2"
+      ]
+    },
+    {
+      "inicio": 105,
+      "fin": 123,
+      "escena": "Transición al piano y Jungkook cantando en un tono dulce y recogido",
+      "ambiente": "calma",
+      "colores": [
+        "#e60033",
+        "#1b2854",
+        "#201c24"
+      ]
+    },
+    {
+      "inicio": 123,
+      "fin": 138,
+      "escena": "Jungkook cantando mientras la banda prepara la entrada rítmica completa",
+      "ambiente": "tension",
+      "colores": [
+        "#e80037",
+        "#151e3d",
+        "#d1a88b"
+      ]
+    },
+    {
+      "inicio": 138,
+      "fin": 154,
+      "escena": "La batería arranca con fuerza y la banda completa interpreta el coro con gran energía",
+      "ambiente": "climax",
+      "colores": [
+        "#ff0040",
+        "#ffbf00",
+        "#181828"
+      ]
+    },
+    {
+      "inicio": 154,
+      "fin": 167,
+      "escena": "Jungkook entregando su voz en el clímax musical bajo luces de foco cálido",
+      "ambiente": "fuerza",
+      "colores": [
+        "#f5a623",
+        "#e60039",
+        "#201a2c"
+      ]
+    },
+    {
+      "inicio": 167,
+      "fin": 174,
+      "escena": "Acordes finales de piano, Jungkook sonríe al micrófono y saluda con la mano",
+      "ambiente": "alegria",
+      "colores": [
+        "#e60039",
+        "#3b5998",
+        "#ffeedd"
+      ]
+    },
+    {
+      "inicio": 174,
+      "fin": 186,
+      "escena": "Pantalla final con logo de BBC Radio 1 y enlaces de suscripción",
+      "ambiente": "calma",
+      "colores": [
+        "#181a1f",
+        "#ffffff",
+        "#d61f3d"
+      ]
+    }
+  ]
+}

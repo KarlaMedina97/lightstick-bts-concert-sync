@@ -1,0 +1,109 @@
+{
+  "song": "blue-side",
+  "yt": "OZD_EU_hMUQ",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-25",
+  "duracion": 199,
+  "aura": "melancolía etérea, introspección serena y un anhelo azul profundo",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 15.4,
+      "escena": "Portada gráfica azul con doodles intrincados mientras suenan campanas de viento y guitarra acústica",
+      "ambiente": "calma",
+      "colores": [
+        "#18698f",
+        "#4ea1c4",
+        "#e8f4f8"
+      ]
+    },
+    {
+      "inicio": 15.4,
+      "fin": 38.8,
+      "escena": "Ilustración artística fija mientras comienza la melodía vocal suave y nostálgica",
+      "ambiente": "melancolia",
+      "colores": [
+        "#155e82",
+        "#4293b5",
+        "#d6ecf5"
+      ]
+    },
+    {
+      "inicio": 38.8,
+      "fin": 63.2,
+      "escena": "Ilustración de portada mientras entra el ritmo envolvente y se repite el mantra Blue Side",
+      "ambiente": "emocion",
+      "colores": [
+        "#18698f",
+        "#55a7cb",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 63.2,
+      "fin": 86.5,
+      "escena": "Portada azul estática mientras se entonan versos reflexivos y contemplativos",
+      "ambiente": "melancolia",
+      "colores": [
+        "#125475",
+        "#3c8aa9",
+        "#cee6f2"
+      ]
+    },
+    {
+      "inicio": 86.5,
+      "fin": 110.5,
+      "escena": "Ilustración fija durante el verso rapeado de tono grave y ritmo acentuado",
+      "ambiente": "tension",
+      "colores": [
+        "#0e445f",
+        "#2b7496",
+        "#b9dcfa"
+      ]
+    },
+    {
+      "inicio": 110.5,
+      "fin": 135.2,
+      "escena": "Portada azul mientras regresa el coro con armonías vocales profundas y expansivas",
+      "ambiente": "emocion",
+      "colores": [
+        "#18698f",
+        "#52a3c6",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 135.2,
+      "fin": 146.5,
+      "escena": "Ilustración en un puente instrumental con acordes suspendidos que preparan el estallido",
+      "ambiente": "calma",
+      "colores": [
+        "#165f83",
+        "#4897ba",
+        "#deeff7"
+      ]
+    },
+    {
+      "inicio": 146.5,
+      "fin": 172,
+      "escena": "Portada artística durante el clímax con solo de guitarra eléctrica distorsionada y percusión intensa",
+      "ambiente": "climax",
+      "colores": [
+        "#0c3d56",
+        "#2f7b9f",
+        "#e6f5fb"
+      ]
+    },
+    {
+      "inicio": 172,
+      "fin": 199,
+      "escena": "Ilustración artística disolviéndose en el silencio con ecos vocales distantes y carillón final",
+      "ambiente": "calma",
+      "colores": [
+        "#18698f",
+        "#4494b7",
+        "#cde4ef"
+      ]
+    }
+  ]
+}

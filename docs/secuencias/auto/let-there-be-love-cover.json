@@ -7,7 +7,7 @@
   "primerTiempo": 0.48,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: Cálida y emotiva interpretación acústica que crece hacia un clímax reconfortante y lleno de esperanza",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,69 +15,109 @@
   },
   "paleta": [
     {
-      "nombre": "#ffd000",
-      "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#3b5998",
+      "hex": "#3b5998",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffffff",
-      "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e60028",
+      "hex": "#e60028",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e0b088",
+      "hex": "#e0b088",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#d91b42",
+      "hex": "#d91b42",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff134f",
-      "hex": "#ff134f",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e02443",
+      "hex": "#e02443",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff6e2e",
-      "hex": "#ff6e2e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#d4883b",
+      "hex": "#d4883b",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#dcb295",
+      "hex": "#dcb295",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d61f3d",
+      "hex": "#d61f3d",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#0025ff",
-      "hex": "#0025ff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffd000",
+      "hex": "#ffd000",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#8a2be2",
-      "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e51c38",
+      "hex": "#e51c38",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1b4f",
-      "hex": "#ff1b4f",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e8c4a2",
+      "hex": "#e8c4a2",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff25c8",
-      "hex": "#ff25c8",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#1b2854",
+      "hex": "#1b2854",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff2965",
-      "hex": "#ff2965",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e60033",
+      "hex": "#e60033",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1953",
-      "hex": "#ff1953",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e80037",
+      "hex": "#e80037",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d1a88b",
+      "hex": "#d1a88b",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffbf00",
+      "hex": "#ffbf00",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ff0040",
+      "hex": "#ff0040",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#e60039",
+      "hex": "#e60039",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#f5a623",
+      "hex": "#f5a623",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffffff",
+      "hex": "#ffffff",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -103,10 +143,10 @@
       "inicio": 2.7,
       "fin": 7.1,
       "seccion": "coro",
-      "evidencia": "graves ×1.3, agudos ×4.1, energía ×3.8 y 0.7 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.3, agudos ×4.1, energía ×3.8 y 0.7 golpes por segundo (brillo) · escena: Tecladista iniciando la melodía en el estudio Live Lounge con luces de neón rojas y Jungkook al fondo",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#3b5998",
+      "color2": "#e60028",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -121,10 +161,10 @@
       "inicio": 7.1,
       "fin": 16.9,
       "seccion": "coro 2",
-      "evidencia": "graves ×1.3, agudos ×4.6, energía ×3.6 y 0.9 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.3, agudos ×4.6, energía ×3.6 y 0.9 golpes por segundo (brillo) · escena: Tecladista iniciando la melodía en el estudio Live Lounge con luces de neón rojas y Jungkook al fondo",
       "sigue": "el pulso del compás",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#e60028",
+      "color2": "#3b5998",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -142,10 +182,10 @@
       "inicio": 16.9,
       "fin": 30,
       "seccion": "verso",
-      "evidencia": "graves ×0.5, agudos ×2.2, energía ×1.7 y 0.3 golpes por segundo (medio)",
+      "evidencia": "graves ×0.5, agudos ×2.2, energía ×1.7 y 0.3 golpes por segundo (medio) · escena: Primer plano de Jungkook cantando suavemente frente al micrófono con pantalla roja de fondo",
       "sigue": "el pulso del compás",
-      "color": "#ff134f",
-      "color2": "#ff1f51",
+      "color": "#e0b088",
+      "color2": "#d91b42",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -178,10 +218,10 @@
       "inicio": 30.7,
       "fin": 59.7,
       "seccion": "verso",
-      "evidencia": "graves ×2.9, agudos ×1.8, energía ×1.6 y 1.3 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.9, agudos ×1.8, energía ×1.6 y 1.3 golpes por segundo (pesado) · escena: Planos detalle de la guitarra acústica, la tecladista y el batería en atmósfera íntima",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff134f",
-      "color2": "#ffffff",
+      "color": "#e02443",
+      "color2": "#d4883b",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -205,10 +245,10 @@
       "inicio": 59.7,
       "fin": 69.6,
       "seccion": "verso",
-      "evidencia": "graves ×10.7, agudos ×4, energía ×4.3 y 2.3 golpes por segundo (pesado)",
+      "evidencia": "graves ×10.7, agudos ×4, energía ×4.3 y 2.3 golpes por segundo (pesado) · escena: Primer plano de Jungkook cantando con gran emotividad y delicadeza",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff6e2e",
-      "color2": "#ffc840",
+      "color": "#dcb295",
+      "color2": "#d61f3d",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -246,10 +286,10 @@
       "inicio": 82.8,
       "fin": 95.9,
       "seccion": "coro",
-      "evidencia": "graves ×1.7, agudos ×3.8, energía ×2.2 y 1.2 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.7, agudos ×3.8, energía ×2.2 y 1.2 golpes por segundo (brillo) · escena: Jungkook interpretando el coro con guitarra acústica y sutil iluminación azul y roja",
       "sigue": "el pulso del compás",
-      "color": "#ffffff",
-      "color2": "#ff7a00",
+      "color": "#e51c38",
+      "color2": "#e8c4a2",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -264,10 +304,10 @@
       "inicio": 95.9,
       "fin": 121.7,
       "seccion": "verso",
-      "evidencia": "graves ×0.7, agudos ×1.3, energía ×0.9 y 0.2 golpes por segundo (medio)",
+      "evidencia": "graves ×0.7, agudos ×1.3, energía ×0.9 y 0.2 golpes por segundo (medio) · escena: Transición al piano y Jungkook cantando en un tono dulce y recogido",
       "sigue": "el pulso del compás",
-      "color": "#0025ff",
-      "color2": "#8a2be2",
+      "color": "#1b2854",
+      "color2": "#e60033",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -300,10 +340,10 @@
       "inicio": 124.3,
       "fin": 135.4,
       "seccion": "verso",
-      "evidencia": "graves ×4.5, agudos ×2.8, energía ×2.9 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×4.5, agudos ×2.8, energía ×2.9 y 1.9 golpes por segundo (pesado) · escena: Jungkook cantando mientras la banda prepara la entrada rítmica completa",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1b4f",
-      "color2": "#ffd000",
+      "color": "#e80037",
+      "color2": "#d1a88b",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -322,10 +362,10 @@
       "inicio": 135.4,
       "fin": 151.9,
       "seccion": "verso",
-      "evidencia": "graves ×12.1, agudos ×6.5, energía ×4.9 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×12.1, agudos ×6.5, energía ×4.9 y 2.1 golpes por segundo (pesado) · escena: La batería arranca con fuerza y la banda completa interpreta el coro con gran energía",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#ffbf00",
+      "color2": "#ff0040",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -346,10 +386,10 @@
       "inicio": 151.9,
       "fin": 161.8,
       "seccion": "coro final",
-      "evidencia": "graves ×1.9, agudos ×2.6, energía ×1.5 y 2 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.9, agudos ×2.6, energía ×1.5 y 2 golpes por segundo (brillo) · escena: Jungkook entregando su voz en el clímax musical bajo luces de foco cálido",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#e60039",
+      "color2": "#f5a623",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -366,10 +406,10 @@
       "inicio": 161.8,
       "fin": 166.7,
       "seccion": "verso",
-      "evidencia": "graves ×3.7, agudos ×1.2, energía ×1.1 y 0.6 golpes por segundo (medio)",
+      "evidencia": "graves ×3.7, agudos ×1.2, energía ×1.1 y 0.6 golpes por segundo (medio) · escena: Jungkook entregando su voz en el clímax musical bajo luces de foco cálido",
       "sigue": "el pulso del compás",
-      "color": "#ff25c8",
-      "color2": "#ffc840",
+      "color": "#f5a623",
+      "color2": "#e60039",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -402,10 +442,10 @@
       "inicio": 167.3,
       "fin": 171.6,
       "seccion": "verso",
-      "evidencia": "graves ×13.6, agudos ×2.7, energía ×2.4 y 2.3 golpes por segundo (pesado)",
+      "evidencia": "graves ×13.6, agudos ×2.7, energía ×2.4 y 2.3 golpes por segundo (pesado) · escena: Acordes finales de piano, Jungkook sonríe al micrófono y saluda con la mano",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff2965",
-      "color2": "#ffc840",
+      "color": "#e60039",
+      "color2": "#3b5998",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -423,9 +463,9 @@
       "inicio": 171.6,
       "fin": 185.3,
       "seccion": "final",
-      "evidencia": "graves ×0.4, agudos ×0, energía ×0 y 0.2 golpes por segundo (final)",
+      "evidencia": "graves ×0.4, agudos ×0, energía ×0 y 0.2 golpes por segundo (final) · escena: Pantalla final con logo de BBC Radio 1 y enlaces de suscripción",
       "sigue": "el pulso del compás",
-      "color": "#ff1953",
+      "color": "#ffffff",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

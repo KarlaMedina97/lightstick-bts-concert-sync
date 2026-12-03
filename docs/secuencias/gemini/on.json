@@ -1,0 +1,229 @@
+{
+  "song": "on",
+  "yt": "mPVDGOVjRQ0",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-30",
+  "duracion": 354,
+  "aura": "fuerza épica, redención cinematográfica y espíritu de lucha",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Logo de Big Hit sobre fondo blanco minimalista",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#CCCCCC"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 43.5,
+      "escena": "Campo de batalla devastado, Jin camina entre banderas y encuentra una paloma herida",
+      "ambiente": "drama",
+      "colores": [
+        "#2C4824",
+        "#6C7A68",
+        "#B0BEB3"
+      ]
+    },
+    {
+      "inicio": 43.5,
+      "fin": 53,
+      "escena": "Jungkook huye a toda velocidad con las manos atadas por la colina verde",
+      "ambiente": "tension",
+      "colores": [
+        "#6F8641",
+        "#84A3B4",
+        "#EDE7DA"
+      ]
+    },
+    {
+      "inicio": 53,
+      "fin": 71.5,
+      "escena": "Jimin junto a camión y tambores; V tendido en el suelo junto a niña con venda",
+      "ambiente": "melancolia",
+      "colores": [
+        "#71864A",
+        "#344837",
+        "#C6B38E"
+      ]
+    },
+    {
+      "inicio": 71.5,
+      "fin": 90,
+      "escena": "RM rapea frente a un barco varado con animales bajo cielo azul",
+      "ambiente": "fuerza",
+      "colores": [
+        "#4D8EB7",
+        "#CBB488",
+        "#556B2F"
+      ]
+    },
+    {
+      "inicio": 90,
+      "fin": 107,
+      "escena": "Jin en habitación rústica iluminada por luz natural entre jaulas de aves",
+      "ambiente": "melancolia",
+      "colores": [
+        "#8C6430",
+        "#D8AE66",
+        "#2E2012"
+      ]
+    },
+    {
+      "inicio": 107,
+      "fin": 126,
+      "escena": "Primer estribillo: Jungkook corre exhausto por el bosque hasta colapsar",
+      "ambiente": "drama",
+      "colores": [
+        "#33461E",
+        "#697843",
+        "#D5DDD5"
+      ]
+    },
+    {
+      "inicio": 126,
+      "fin": 143,
+      "escena": "J-Hope canta y baila entre árboles secos retorcidos en la pradera soleada",
+      "ambiente": "fuerza",
+      "colores": [
+        "#607B41",
+        "#8A7255",
+        "#C6CEB5"
+      ]
+    },
+    {
+      "inicio": 143,
+      "fin": 162,
+      "escena": "Suga rapea en templo oscuro con velas cálidas, estandartes rojos y coro encapuchado",
+      "ambiente": "tension",
+      "colores": [
+        "#A52414",
+        "#E98A28",
+        "#1E0F0A"
+      ]
+    },
+    {
+      "inicio": 162,
+      "fin": 180,
+      "escena": "V frente a la niña con los ojos vendados ante el imponente muro cerrado",
+      "ambiente": "calma",
+      "colores": [
+        "#879A93",
+        "#6B7B4B",
+        "#C2BAA6"
+      ]
+    },
+    {
+      "inicio": 180,
+      "fin": 198,
+      "escena": "Segundo estribillo: V le retira la venda a la niña y las puertas del muro se abren",
+      "ambiente": "emocion",
+      "colores": [
+        "#7D9371",
+        "#B79C7A",
+        "#3F5234"
+      ]
+    },
+    {
+      "inicio": 198,
+      "fin": 221,
+      "escena": "Jungkook camina hacia el lago y se sumerge con las muñecas rodeadas de espinas",
+      "ambiente": "calma",
+      "colores": [
+        "#3D4D2C",
+        "#778B55",
+        "#C4BA9D"
+      ]
+    },
+    {
+      "inicio": 221,
+      "fin": 245,
+      "escena": "El grupo y una multitud avanzan hacia el muro abierto; Jin libera una paloma blanca",
+      "ambiente": "emocion",
+      "colores": [
+        "#8D7754",
+        "#73885C",
+        "#C3BCB0"
+      ]
+    },
+    {
+      "inicio": 245,
+      "fin": 258,
+      "escena": "Jungkook rescata una caracola del agua y la hace sonar como llamado",
+      "ambiente": "calma",
+      "colores": [
+        "#485B3F",
+        "#A48E69",
+        "#C4BDAC"
+      ]
+    },
+    {
+      "inicio": 258,
+      "fin": 266,
+      "escena": "Cielo amenazante cubierto de nubarrones oscuros y volcán entrando en erupción",
+      "ambiente": "tension",
+      "colores": [
+        "#1B2735",
+        "#A2421A",
+        "#0C1217"
+      ]
+    },
+    {
+      "inicio": 266,
+      "fin": 296,
+      "escena": "Dance break nocturno masivo rodeado de fogatas, antorchas y vestuarios oscuros",
+      "ambiente": "climax",
+      "colores": [
+        "#E86616",
+        "#16243A",
+        "#080D14"
+      ]
+    },
+    {
+      "inicio": 296,
+      "fin": 302,
+      "escena": "Lluvia de meteoritos de fuego que estallan en una cegadora explosión naranja",
+      "ambiente": "climax",
+      "colores": [
+        "#EB5B14",
+        "#FDC748",
+        "#180905"
+      ]
+    },
+    {
+      "inicio": 302,
+      "fin": 321,
+      "escena": "El valle florece en verde y la multitud avanza decidida a través del portal",
+      "ambiente": "emocion",
+      "colores": [
+        "#65724B",
+        "#A28D6F",
+        "#7E979F"
+      ]
+    },
+    {
+      "inicio": 321,
+      "fin": 343,
+      "escena": "Los integrantes escalan la imponente formación rocosa hacia la cima al atardecer",
+      "ambiente": "fuerza",
+      "colores": [
+        "#C77C60",
+        "#958B79",
+        "#47545E"
+      ]
+    },
+    {
+      "inicio": 343,
+      "fin": 354,
+      "escena": "Vista lejana de la cumbre en la niebla mientras el texto cambia a DREAM",
+      "ambiente": "calma",
+      "colores": [
+        "#6A5C4E",
+        "#AA8F68",
+        "#282420"
+      ]
+    }
+  ]
+}

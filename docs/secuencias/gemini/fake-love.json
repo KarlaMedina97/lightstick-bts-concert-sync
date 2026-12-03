@@ -1,0 +1,199 @@
+{
+  "song": "fake-love",
+  "yt": "7C2z4GqqS5E",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-16",
+  "ajustes": [
+    "tiempos escalados ×0.61 (terminaba en 519 s, el video dura 319 s)"
+  ],
+  "duracion": 319,
+  "aura": "melancolía oscura y pasión desgarradora con coreografía dramática e intensa",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 4.9,
+      "escena": "Logotipo animado de Big Hit Entertainment en fondo blanco minimalista.",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#e0e0e0"
+      ]
+    },
+    {
+      "inicio": 4.9,
+      "fin": 11.7,
+      "escena": "Jin en una habitación señorial en penumbra observando una flor protegida bajo un farol de cristal.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#8b5a2b",
+        "#1f1a14",
+        "#d4a76a"
+      ]
+    },
+    {
+      "inicio": 11.7,
+      "fin": 26.4,
+      "escena": "Coreografía inicial en siluetas oscuras recortadas contra un fondo escultórico blanco de manos entrelazadas.",
+      "ambiente": "drama",
+      "colores": [
+        "#111111",
+        "#e8e8e8",
+        "#5a5a5a"
+      ]
+    },
+    {
+      "inicio": 26.4,
+      "fin": 34.4,
+      "escena": "Primer estribillo 'Fake Love': la habitación de Jin estalla en escombros mientras él protege la flor, alternando con baile dinámico.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#c79248",
+        "#24180d",
+        "#dcdcdc"
+      ]
+    },
+    {
+      "inicio": 34.4,
+      "fin": 65.8,
+      "escena": "RM rapea caminando en un estrecho pasillo industrial de contenedores metálicos oxidados con luces de neón.",
+      "ambiente": "tension",
+      "colores": [
+        "#1b3b4b",
+        "#b8532f",
+        "#445d65"
+      ]
+    },
+    {
+      "inicio": 65.8,
+      "fin": 74.7,
+      "escena": "J-Hope en una sombría sala llena de restos de juegos de feria y atracciones infantiles abandonadas.",
+      "ambiente": "drama",
+      "colores": [
+        "#253d36",
+        "#8f302b",
+        "#d19a3b"
+      ]
+    },
+    {
+      "inicio": 74.7,
+      "fin": 89.1,
+      "escena": "Pre-coro con Jimin en un baño derruido manchado de pintura y Jin contemplando la flor marchita.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#366575",
+        "#9c7c4b",
+        "#182329"
+      ]
+    },
+    {
+      "inicio": 89.1,
+      "fin": 129.1,
+      "escena": "Estribillo potente: Jungkook corre por un pasillo que colapsa tras él mientras V queda rodeado por cientos de teléfonos móviles encendidos.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#681b24",
+        "#151515",
+        "#8c7657"
+      ]
+    },
+    {
+      "inicio": 129.1,
+      "fin": 137.4,
+      "escena": "Post-estribillo con coreografía grupal enérgica en un amplio pabellón acristalado de tonos celestes y arena.",
+      "ambiente": "emocion",
+      "colores": [
+        "#5a97af",
+        "#e2cfb4",
+        "#3e6479"
+      ]
+    },
+    {
+      "inicio": 137.4,
+      "fin": 144.4,
+      "escena": "RM frente al espejo en el contenedor oxidado y baile frontal en el atrio vidriado.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#204e67",
+        "#cb4f2f",
+        "#d5dfdf"
+      ]
+    },
+    {
+      "inicio": 144.4,
+      "fin": 152.4,
+      "escena": "Suga sentado junto a un piano vertical en un salón destartalado iluminado por franjas de luz natural.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#3d5c6f",
+        "#a5895c",
+        "#1c242c"
+      ]
+    },
+    {
+      "inicio": 152.4,
+      "fin": 184.4,
+      "escena": "J-Hope recostado sobre una montaña de barritas de caramelo y Jungkook asomándose por las tablas del suelo.",
+      "ambiente": "tension",
+      "colores": [
+        "#a8791c",
+        "#322315",
+        "#48665f"
+      ]
+    },
+    {
+      "inicio": 184.4,
+      "fin": 194.2,
+      "escena": "Puente musical con coreografía sincronizada en el invernadero de cristal bajo una luz etérea.",
+      "ambiente": "emocion",
+      "colores": [
+        "#6ea2be",
+        "#dbd9d4",
+        "#a17e5a"
+      ]
+    },
+    {
+      "inicio": 194.2,
+      "fin": 209,
+      "escena": "Pausa contemplativa: Jungkook ante una pared de cascadas gemelas recoge arena que cae entre sus dedos.",
+      "ambiente": "calma",
+      "colores": [
+        "#2c3e50",
+        "#95a5a6",
+        "#14191f"
+      ]
+    },
+    {
+      "inicio": 209,
+      "fin": 252.6,
+      "escena": "Explosión elemental: llamaradas colosales estallan detrás de Suga mientras torrentes de agua inundan la sala de Jimin.",
+      "ambiente": "drama",
+      "colores": [
+        "#ff7700",
+        "#45b7e8",
+        "#222222"
+      ]
+    },
+    {
+      "inicio": 252.6,
+      "fin": 275.4,
+      "escena": "Clímax explosivo de la coreografía combinando cortes rápidos de fuego, agua y la formación en el atrio vidriado.",
+      "ambiente": "climax",
+      "colores": [
+        "#e67e22",
+        "#4ba3e3",
+        "#1f2a36"
+      ]
+    },
+    {
+      "inicio": 275.4,
+      "fin": 319,
+      "escena": "Epílogo misterioso: V frente a la pared 'Save ME' y Jungkook adentrándose hacia una figura oscura con máscara veneciana.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#121214",
+        "#8a9597",
+        "#5c2a38"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "song": "we-dont-talk-anymore-cover",
+  "yt": "RbctNBlXBJc",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "duracion": 222,
+  "aura": "nostalgia agridulce y melancolía pop en una íntima armonía vocal a dos voces",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 23.5,
+      "escena": "Portada estática con una ventana de marco blanco frente a un fondo azulado en penumbra, intro con Jungkook",
+      "ambiente": "calma",
+      "colores": [
+        "#3b4e68",
+        "#7a8ba3",
+        "#ccd5e0"
+      ]
+    },
+    {
+      "inicio": 23.5,
+      "fin": 43,
+      "escena": "Primer verso cantado por Jungkook con sutiles sintetizadores y guitarra rítmica de fondo",
+      "ambiente": "melancolia",
+      "colores": [
+        "#34445c",
+        "#6c7d96",
+        "#b8c3d3"
+      ]
+    },
+    {
+      "inicio": 43,
+      "fin": 62.5,
+      "escena": "Precoro emotivo de Jungkook con creciente expresividad en la voz",
+      "ambiente": "emocion",
+      "colores": [
+        "#3d516d",
+        "#7c8ea8",
+        "#c8d3e2"
+      ]
+    },
+    {
+      "inicio": 62.5,
+      "fin": 81.5,
+      "escena": "Estribillo principal con base rítmica pop bailable pero teñida de nostalgia",
+      "ambiente": "melancolia",
+      "colores": [
+        "#445876",
+        "#8799b3",
+        "#d0d9e6"
+      ]
+    },
+    {
+      "inicio": 81.5,
+      "fin": 101.5,
+      "escena": "Segundo verso interpretado por Jimin con un tono vocal dulce y aireado",
+      "ambiente": "melancolia",
+      "colores": [
+        "#384860",
+        "#73849e",
+        "#bcc7d8"
+      ]
+    },
+    {
+      "inicio": 101.5,
+      "fin": 120,
+      "escena": "Precoro en la voz aguda y sentida de Jimin sobre el fondo minimalista",
+      "ambiente": "emocion",
+      "colores": [
+        "#405572",
+        "#8295b0",
+        "#c6d2e1"
+      ]
+    },
+    {
+      "inicio": 120,
+      "fin": 139.5,
+      "escena": "Estribillo armonizado a dúo por Jimin y Jungkook sumando calidez sonora",
+      "ambiente": "emocion",
+      "colores": [
+        "#475c7b",
+        "#8ca0bb",
+        "#d4dee9"
+      ]
+    },
+    {
+      "inicio": 139.5,
+      "fin": 158,
+      "escena": "Puente rítmico con juegos de percusión acústica y cortes vocales juguetones",
+      "ambiente": "calma",
+      "colores": [
+        "#3f536f",
+        "#7e91ac",
+        "#c2cee0"
+      ]
+    },
+    {
+      "inicio": 158,
+      "fin": 177,
+      "escena": "Precoro conjunto anticipando el desenlace melódico de la canción",
+      "ambiente": "tension",
+      "colores": [
+        "#394a64",
+        "#7687a2",
+        "#bcc7d7"
+      ]
+    },
+    {
+      "inicio": 177,
+      "fin": 197,
+      "escena": "Estribillo cumbre con notas altas, improvisaciones y rica polifonía vocal",
+      "ambiente": "climax",
+      "colores": [
+        "#4d6485",
+        "#94a9c6",
+        "#dce5f1"
+      ]
+    },
+    {
+      "inicio": 197,
+      "fin": 222,
+      "escena": "Cierre vocal suave y despedida instrumental que se desvanece en silencio",
+      "ambiente": "calma",
+      "colores": [
+        "#2d3b4e",
+        "#5f7088",
+        "#a6b4c6"
+      ]
+    }
+  ]
+}

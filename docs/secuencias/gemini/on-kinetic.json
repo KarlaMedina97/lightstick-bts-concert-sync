@@ -1,0 +1,174 @@
+{
+  "song": "on-kinetic",
+  "yt": "gwMa6gpoE9I",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-30",
+  "duracion": 298,
+  "aura": "Poder marcial y resiliencia imponente con banda de marcha, rap enérgico y danza monumental al aire libre.",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Introducción con el logotipo minimalista de Big Hit Entertainment en fondo blanco.",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#cccccc"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 27.5,
+      "escena": "Presa de hormigón al aire libre bajo cielo azul; cuerpo de baile vestido de negro marcha y marca el ritmo con baquetas.",
+      "ambiente": "tension",
+      "colores": [
+        "#3898b3",
+        "#d0d9cd",
+        "#1a1a1a"
+      ]
+    },
+    {
+      "inicio": 27.5,
+      "fin": 46,
+      "escena": "Jimin y V vestidos de blanco cantan y bailan al centro rodeados por la formación de bailarines en negro.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#3ca5c8",
+        "#ffffff",
+        "#1e1e1e"
+      ]
+    },
+    {
+      "inicio": 46,
+      "fin": 64,
+      "escena": "RM rapea al frente de una línea unida de bailarines bajo el cielo despejado.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#389abf",
+        "#111111",
+        "#d5dfdd"
+      ]
+    },
+    {
+      "inicio": 64,
+      "fin": 82,
+      "escena": "Precoro con Jin, Jimin y Jungkook; coreografía dinámica que acumula energía hacia el estribillo.",
+      "ambiente": "emocion",
+      "colores": [
+        "#45a9ce",
+        "#ffffff",
+        "#212121"
+      ]
+    },
+    {
+      "inicio": 82,
+      "fin": 100.5,
+      "escena": "Primer estribillo con Jungkook al frente y el grupo ejecutando pasos potentes y coordinados.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#44add5",
+        "#1c1c1c",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 100.5,
+      "fin": 118.5,
+      "escena": "J-Hope lidera la coreografía con rap ágil y enérgico acompañado por tamborileros.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#3ea0c6",
+        "#1c1c1c",
+        "#dbe6e4"
+      ]
+    },
+    {
+      "inicio": 118.5,
+      "fin": 136.5,
+      "escena": "Suga rapea con agresividad mientras bailarines sentados en el suelo tocan cajas de marcha.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#40a5cb",
+        "#181818",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 136.5,
+      "fin": 154.5,
+      "escena": "Segundo precoro con V y Jimin en el centro de un gran círculo de bailarines en movimiento.",
+      "ambiente": "emocion",
+      "colores": [
+        "#3da6cb",
+        "#ffffff",
+        "#222222"
+      ]
+    },
+    {
+      "inicio": 154.5,
+      "fin": 173.5,
+      "escena": "Segundo estribillo masivo con movimientos contundentes de BTS y todo el elenco.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#42a9ce",
+        "#191919",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 173.5,
+      "fin": 195.5,
+      "escena": "Puente cantado por Jungkook mientras camina entre un pasillo de bailarines con baquetas en alto.",
+      "ambiente": "drama",
+      "colores": [
+        "#3ca1c7",
+        "#171717",
+        "#d3ddd8"
+      ]
+    },
+    {
+      "inicio": 195.5,
+      "fin": 215.5,
+      "escena": "Nota alta culminante de Jungkook mirando al cielo con el ensamble bailando intensamente detrás.",
+      "ambiente": "emocion",
+      "colores": [
+        "#3fa6cc",
+        "#ffffff",
+        "#1e1e1e"
+      ]
+    },
+    {
+      "inicio": 215.5,
+      "fin": 257,
+      "escena": "Dance break masivo con batería marcial, movimientos acrobáticos y sincronización milimétrica.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#43abcf",
+        "#ffffff",
+        "#151515"
+      ]
+    },
+    {
+      "inicio": 257,
+      "fin": 293,
+      "escena": "Estribillo final con sección de viento metal y percusión sumadas a la formación en plena euforia.",
+      "ambiente": "climax",
+      "colores": [
+        "#4bb3d8",
+        "#ffffff",
+        "#1c1c1c"
+      ]
+    },
+    {
+      "inicio": 293,
+      "fin": 298,
+      "escena": "Plano general de espaldas contemplando la presa con el título 'ON Kinetic Manifesto Film' en pantalla.",
+      "ambiente": "calma",
+      "colores": [
+        "#3fa2c6",
+        "#d5dfda",
+        "#1b1b1b"
+      ]
+    }
+  ]
+}

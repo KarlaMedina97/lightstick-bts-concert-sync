@@ -176,6 +176,12 @@ export function recolor(seq, tl, look = null) {
     const role = (t.evidencia.split(" · escena:")[0].match(/\((\w+)\)$/) ?? [])[1];
     if (!role || ["pausa", "subida"].includes(role)) return t; // apagones y bombillo naranja→amarillo se quedan
     const g = at((t.inicio + t.fin) / 2);
+    // Público con ARMY Bombs de un mismo color en el video: las luces copian ese color (aunque parpadeen, siguen en él).
+    const ab = /^#[0-9a-fA-F]{6}$/.test(g.armybomb_color ?? "") ? usable(g.armybomb_color.toLowerCase()) : null;
+    if (ab) {
+      prev = ab;
+      return { ...t, color: ab, color2: t.efecto === "fadeout" ? null : ab, evidencia: `${t.evidencia.split(" · escena:")[0]} · escena: ${g.escena} · ARMY Bombs ${g.armybomb_parpadea ? "parpadeando" : "fijos"}`.slice(0, 300) };
+    }
     const cols = [...new Set((g.colores ?? []).filter((c) => /^#[0-9a-fA-F]{6}$/.test(c)).map((c) => usable(c.toLowerCase())).filter(Boolean))];
     if (!cols.length) return t;
     const by = (fn) => [...cols].sort((a, b) => fn(b) - fn(a));

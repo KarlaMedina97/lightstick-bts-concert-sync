@@ -1,0 +1,213 @@
+{
+  "song": "heartbeat",
+  "yt": "aKSxbt-O6TA",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-29",
+  "ajustes": [
+    "tiempos escalados ×0.62 (terminaba en 417 s, el video dura 257 s)"
+  ],
+  "duracion": 257,
+  "aura": "Balada pop orquestal épica y emotiva con un viaje cinematográfico y cósmico de destino",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 2.5,
+      "escena": "Logo de BTS en el espacio y vista del estadio repleto de un océano azul de lightsticks",
+      "ambiente": "emocion",
+      "colores": [
+        "#0a1128",
+        "#00b4d8",
+        "#ffffff"
+      ],
+      "armybomb_color": "#00b4d8",
+      "armybomb_parpadea": false
+    },
+    {
+      "inicio": 2.5,
+      "fin": 9.2,
+      "escena": "Los integrantes preparándose en backstage y transición por un túnel cósmico hacia el logo",
+      "ambiente": "emocion",
+      "colores": [
+        "#1c1a27",
+        "#8a5fb5",
+        "#2a6f97"
+      ]
+    },
+    {
+      "inicio": 9.2,
+      "fin": 16,
+      "escena": "V con sombrero de paja en el campo entre flores blancas y prados rurales",
+      "ambiente": "calma",
+      "colores": [
+        "#f8f9fa",
+        "#588157",
+        "#8ecae6"
+      ]
+    },
+    {
+      "inicio": 16,
+      "fin": 22.8,
+      "escena": "Jungkook con uniforme de taekwondo en un dojo solitario y en la calle con máscara",
+      "ambiente": "melancolia",
+      "colores": [
+        "#141414",
+        "#d4a373",
+        "#f8f9fa"
+      ]
+    },
+    {
+      "inicio": 22.8,
+      "fin": 28.4,
+      "escena": "Jimin cocinando y luego bailando intensamente en un salón de ensayo",
+      "ambiente": "drama",
+      "colores": [
+        "#2b2d42",
+        "#e07a5f",
+        "#f4f1de"
+      ]
+    },
+    {
+      "inicio": 28.4,
+      "fin": 36.4,
+      "escena": "Olas rompiendo en el mar y Jin vestido de botones formal en un hotel elegante",
+      "ambiente": "calma",
+      "colores": [
+        "#0077b6",
+        "#e9ecef",
+        "#1d3557"
+      ]
+    },
+    {
+      "inicio": 36.4,
+      "fin": 67.8,
+      "escena": "RM corriendo por pasillos desolados y en la calle de noche ante luces de patrullas",
+      "ambiente": "tension",
+      "colores": [
+        "#101820",
+        "#00509d",
+        "#d90429"
+      ]
+    },
+    {
+      "inicio": 67.8,
+      "fin": 74.6,
+      "escena": "J-Hope como veterinario atendiendo a un perro y caminando bajo la lluvia con paraguas",
+      "ambiente": "calma",
+      "colores": [
+        "#f1faee",
+        "#a8dadc",
+        "#457b9d"
+      ]
+    },
+    {
+      "inicio": 74.6,
+      "fin": 82,
+      "escena": "Suga tocando un piano de cola negro en un gran salón ante público elegante",
+      "ambiente": "melancolia",
+      "colores": [
+        "#0d1b2a",
+        "#fdf0d5",
+        "#c1121f"
+      ]
+    },
+    {
+      "inicio": 82,
+      "fin": 94.9,
+      "escena": "Rap dinámico de RM con tipografía cinética, escaleras infinitas y fractales naturales",
+      "ambiente": "fuerza",
+      "colores": [
+        "#0b090a",
+        "#48cae4",
+        "#7209b7"
+      ]
+    },
+    {
+      "inicio": 94.9,
+      "fin": 134.4,
+      "escena": "BTS en una plataforma suspendida en la galaxia, rodeados de estrellas y ballenas cósmicas",
+      "ambiente": "emocion",
+      "colores": [
+        "#10002b",
+        "#7b2cbf",
+        "#ff9e00"
+      ]
+    },
+    {
+      "inicio": 134.4,
+      "fin": 141.8,
+      "escena": "Jin corriendo en la playa al borde del agua mientras el cielo cambia a la noche estrellada",
+      "ambiente": "drama",
+      "colores": [
+        "#f4a261",
+        "#264653",
+        "#2a9d8f"
+      ]
+    },
+    {
+      "inicio": 141.8,
+      "fin": 148.5,
+      "escena": "Focos en el escenario y V en primer plano acostado y paseando por la pradera",
+      "ambiente": "melancolia",
+      "colores": [
+        "#0077b6",
+        "#e9d8a6",
+        "#3d5a80"
+      ]
+    },
+    {
+      "inicio": 148.5,
+      "fin": 186.7,
+      "escena": "Vidas paralelas entrelazadas de los miembros: Suga y RM cruzándose, Jimin y amigos",
+      "ambiente": "emocion",
+      "colores": [
+        "#ced4da",
+        "#3a86ff",
+        "#f3722c"
+      ]
+    },
+    {
+      "inicio": 186.7,
+      "fin": 200.9,
+      "escena": "Colisión planetaria en el espacio culminando en una potente explosión de supernova luminosa",
+      "ambiente": "climax",
+      "colores": [
+        "#ffffff",
+        "#9d4edd",
+        "#ffaa00"
+      ]
+    },
+    {
+      "inicio": 200.9,
+      "fin": 214.5,
+      "escena": "BTS dándolo todo en el escenario de concierto intercalado con sus pasiones y baile",
+      "ambiente": "fuerza",
+      "colores": [
+        "#4361ee",
+        "#f72585",
+        "#03045e"
+      ]
+    },
+    {
+      "inicio": 214.5,
+      "fin": 247.8,
+      "escena": "Cierre de concierto con confeti cayendo y retratos serenos y emotivos de los siete miembros",
+      "ambiente": "emocion",
+      "colores": [
+        "#3a0ca3",
+        "#f8f9fa",
+        "#ffb703"
+      ]
+    },
+    {
+      "inicio": 247.8,
+      "fin": 257,
+      "escena": "Planeta con anillos cósmicos, mensaje de destino en el universo y logotipo de BTS World",
+      "ambiente": "calma",
+      "colores": [
+        "#10002b",
+        "#c77dff",
+        "#5c677d"
+      ]
+    }
+  ]
+}

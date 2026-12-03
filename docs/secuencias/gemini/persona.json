@@ -1,0 +1,122 @@
+{
+  "song": "persona",
+  "yt": "M9Uy0opVF3s",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-25",
+  "ajustes": [
+    "tiempos escalados ×0.69 (terminaba en 258 s, el video dura 178 s)"
+  ],
+  "duracion": 178,
+  "aura": "rap introspectivo y contundente de autodescubrimiento con estética hip-hop noventera y simbolismo teatral",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 5.9,
+      "escena": "Logo de Big Hit Entertainment en fondo blanco minimalista",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#d1d5db"
+      ]
+    },
+    {
+      "inicio": 5.9,
+      "fin": 13.1,
+      "escena": "Animaciones 2D de cómic, calavera y grabados sobre pizarra al compás del ritmo inicial",
+      "ambiente": "tension",
+      "colores": [
+        "#111827",
+        "#1d4ed8",
+        "#ef4444"
+      ]
+    },
+    {
+      "inicio": 13.1,
+      "fin": 29.3,
+      "escena": "RM rapeando en un aula vacía con chaqueta beige y una gran pizarra de fondo",
+      "ambiente": "fuerza",
+      "colores": [
+        "#d4c5a9",
+        "#f3f4f6",
+        "#1f2937"
+      ]
+    },
+    {
+      "inicio": 29.3,
+      "fin": 37.3,
+      "escena": "RM con bata bordada oriental alternando entre llamas animadas y fondos púrpura",
+      "ambiente": "tension",
+      "colores": [
+        "#000000",
+        "#f97316",
+        "#8b5cf6"
+      ]
+    },
+    {
+      "inicio": 37.3,
+      "fin": 72.4,
+      "escena": "RM rapeando en sala de espejos con tono ámbar y planos con fondo degradado morado",
+      "ambiente": "calma",
+      "colores": [
+        "#ea580c",
+        "#7c3aed",
+        "#fef3c7"
+      ]
+    },
+    {
+      "inicio": 72.4,
+      "fin": 92.8,
+      "escena": "Aula oscura repleta de graffitis, lente ojo de pez y luces de neón rojas y cianes",
+      "ambiente": "fuerza",
+      "colores": [
+        "#dc2626",
+        "#0284c7",
+        "#18181b"
+      ]
+    },
+    {
+      "inicio": 92.8,
+      "fin": 103.5,
+      "escena": "Montaje rápido entre el patio escolar con cielo azul y el aula oscura con graffitis",
+      "ambiente": "tension",
+      "colores": [
+        "#2563eb",
+        "#dc2626",
+        "#f3f4f6"
+      ]
+    },
+    {
+      "inicio": 103.5,
+      "fin": 138,
+      "escena": "RM vestido de blanco frente a cortinas durazno y la aparición de un avatar gigante CGI",
+      "ambiente": "calma",
+      "colores": [
+        "#fb923c",
+        "#ffffff",
+        "#fed7aa"
+      ]
+    },
+    {
+      "inicio": 138,
+      "fin": 161.4,
+      "escena": "RM de traje escolar rodeado de maniquíes idénticos de rostro plateado",
+      "ambiente": "fuerza",
+      "colores": [
+        "#1f2937",
+        "#9ca3af",
+        "#fb923c"
+      ]
+    },
+    {
+      "inicio": 161.4,
+      "fin": 178,
+      "escena": "RM sobre un podio blanco frente a una multitud de clones y maniquíes anatómicos",
+      "ambiente": "climax",
+      "colores": [
+        "#000000",
+        "#f97316",
+        "#ffffff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "song": "waste-it-on-me",
+  "yt": "G7UWsXZbUkQ",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-21",
+  "duracion": 201,
+  "aura": "Electro-pop vibrante y cómico, desamor narrado con energía bailable, humor y luces de neón",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 10,
+      "escena": "Paparazzis con flashes fotografían a celebridades y a Steve Aoki entrando a un club nocturno exclusivo.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#0B0C10",
+        "#FFFFFF",
+        "#C70039"
+      ]
+    },
+    {
+      "inicio": 10,
+      "fin": 30,
+      "escena": "Cocina de un restaurante, Ken Jeong trabaja como camarero melancólico observando a las parejas del club.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#2B3A42",
+        "#E0A96D",
+        "#1A252C"
+      ]
+    },
+    {
+      "inicio": 30,
+      "fin": 49,
+      "escena": "Ken Jeong observa retratos en el pasillo y canta con anhelo hacia el techo mientras la pareja comparte en el club.",
+      "ambiente": "drama",
+      "colores": [
+        "#4A154B",
+        "#2D132C",
+        "#EE4540"
+      ]
+    },
+    {
+      "inicio": 49,
+      "fin": 68,
+      "escena": "Primer drop con Ken Jeong y cantantes al micrófono frente a un muro de altavoces con neones rojos.",
+      "ambiente": "climax",
+      "colores": [
+        "#FF0033",
+        "#1A0005",
+        "#FFA07A"
+      ]
+    },
+    {
+      "inicio": 68,
+      "fin": 90,
+      "escena": "Ken Jeong atiende la mesa VIP de su amor platónico y su acompañante, regresando frustrado a la cocina.",
+      "ambiente": "tension",
+      "colores": [
+        "#1F4068",
+        "#E43F5A",
+        "#162447"
+      ]
+    },
+    {
+      "inicio": 90,
+      "fin": 109,
+      "escena": "Ken Jeong se desahoga cantando con emoción en el pasillo y rodeado de flashes de cámaras.",
+      "ambiente": "emocion",
+      "colores": [
+        "#00ADB5",
+        "#393E46",
+        "#F8F8F8"
+      ]
+    },
+    {
+      "inicio": 109,
+      "fin": 128,
+      "escena": "Estribillo con diversas celebridades cantando enérgicamente frente a la pared roja retroiluminada.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#E50914",
+        "#FF4B5C",
+        "#0D0D0D"
+      ]
+    },
+    {
+      "inicio": 128,
+      "fin": 150,
+      "escena": "Sección de rap con Ken Jeong confrontando en un intenso duelo de actitud y karaoke a su rival en la pista.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#8B0000",
+        "#1C1C1C",
+        "#FF7844"
+      ]
+    },
+    {
+      "inicio": 150,
+      "fin": 169,
+      "escena": "Ken Jeong y los camareros inician una divertida coreografía en la cocina mientras Steve Aoki anima el club.",
+      "ambiente": "alegria",
+      "colores": [
+        "#5C258D",
+        "#4389A2",
+        "#E6AF2E"
+      ]
+    },
+    {
+      "inicio": 169,
+      "fin": 188,
+      "escena": "Clímax de celebración con Ken Jeong en la cabina de DJ junto a Steve Aoki e invitados bailando eufóricos.",
+      "ambiente": "climax",
+      "colores": [
+        "#D90429",
+        "#EF233C",
+        "#2B2D42"
+      ]
+    },
+    {
+      "inicio": 188,
+      "fin": 194,
+      "escena": "Pose y remate coreográfico de los camareros en la cocina apuntando fijamente a la cámara.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#2B3A42",
+        "#4F8A8B",
+        "#FBD46D"
+      ]
+    },
+    {
+      "inicio": 194,
+      "fin": 201,
+      "escena": "Pantalla negra con créditos finales del videoclip.",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#333333"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "song": "christmas-song-cover",
+  "yt": "fjTvhaDsRDg",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-11-15",
+  "duracion": 139,
+  "aura": "Cálida serenata navideña de jazz clásico con vista nocturna a la ciudad",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 5.5,
+      "escena": "Fundido de entrada mostrando la panorámica nocturna de Seúl con la torre Namsan iluminada",
+      "ambiente": "calma",
+      "colores": [
+        "#161c28",
+        "#2a3447",
+        "#e2bb7b"
+      ]
+    },
+    {
+      "inicio": 5.5,
+      "fin": 32,
+      "escena": "Vista nocturna de las luces parpadeantes de la ciudad bajo el cielo azul oscuro",
+      "ambiente": "calma",
+      "colores": [
+        "#20293a",
+        "#384556",
+        "#e0b573"
+      ]
+    },
+    {
+      "inicio": 32,
+      "fin": 46.5,
+      "escena": "Panorámica urbana de Seúl de noche con tonos cálidos en los hogares y la silueta del monte Namsan",
+      "ambiente": "emocion",
+      "colores": [
+        "#1e2738",
+        "#334053",
+        "#d9a962"
+      ]
+    },
+    {
+      "inicio": 46.5,
+      "fin": 65,
+      "escena": "Cálido paisaje nocturno de la ciudad con destellos dorados en las calles y edificios",
+      "ambiente": "calma",
+      "colores": [
+        "#222c3c",
+        "#3a475a",
+        "#e8be7c"
+      ]
+    },
+    {
+      "inicio": 65,
+      "fin": 90,
+      "escena": "Vista general de Seúl de noche mientras el arreglo orquestal y la voz de jazz se profundizan",
+      "ambiente": "emocion",
+      "colores": [
+        "#1a2333",
+        "#2e3b4d",
+        "#f0c684"
+      ]
+    },
+    {
+      "inicio": 90,
+      "fin": 104,
+      "escena": "Constelación de luces de la metrópoli en una serena y fría noche de invierno",
+      "ambiente": "calma",
+      "colores": [
+        "#202939",
+        "#354254",
+        "#d6a766"
+      ]
+    },
+    {
+      "inicio": 104,
+      "fin": 128,
+      "escena": "Momento culminante de la felicitación navideña sobre la radiante vista de la ciudad",
+      "ambiente": "climax",
+      "colores": [
+        "#242d3e",
+        "#3d4b60",
+        "#f2c785"
+      ]
+    },
+    {
+      "inicio": 128,
+      "fin": 134.5,
+      "escena": "Acordes finales sobre el paisaje urbano nocturno en calma",
+      "ambiente": "calma",
+      "colores": [
+        "#1c2534",
+        "#2e3a4b",
+        "#d9ab6a"
+      ]
+    },
+    {
+      "inicio": 134.5,
+      "fin": 139,
+      "escena": "Fundido a negro tras el cierre del tema",
+      "ambiente": "calma",
+      "colores": [
+        "#0b0e14",
+        "#000000"
+      ]
+    }
+  ]
+}

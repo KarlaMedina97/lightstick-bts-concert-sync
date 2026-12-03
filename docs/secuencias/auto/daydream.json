@@ -7,7 +7,7 @@
   "primerTiempo": 0.48,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: fantasía pop psicodélica y vibrante entre el ensueño y la realidad",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,64 +15,119 @@
   },
   "paleta": [
     {
-      "nombre": "#ffd000",
-      "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffe600",
+      "hex": "#ffe600",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffffff",
-      "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#0011ff",
+      "hex": "#0011ff",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#7ed957",
+      "hex": "#7ed957",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff185d",
-      "hex": "#ff185d",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ff7700",
+      "hex": "#ff7700",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#e91e63",
+      "hex": "#e91e63",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffc840",
       "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffac19",
-      "hex": "#ffac19",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e67e22",
+      "hex": "#e67e22",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#8a2be2",
-      "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ff007f",
+      "hex": "#ff007f",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffdd00",
+      "hex": "#ffdd00",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffea00",
+      "hex": "#ffea00",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ff1744",
+      "hex": "#ff1744",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1750",
-      "hex": "#ff1750",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffd000",
+      "hex": "#ffd000",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#1c6bff",
-      "hex": "#1c6bff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ff9800",
+      "hex": "#ff9800",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff4e03",
-      "hex": "#ff4e03",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e53935",
+      "hex": "#e53935",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff4f0a",
-      "hex": "#ff4f0a",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#8a2be2",
+      "hex": "#8a2be2",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffffff",
+      "hex": "#ffffff",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffeb3b",
+      "hex": "#ffeb3b",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#689f38",
+      "hex": "#689f38",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffc107",
+      "hex": "#ffc107",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#aeea00",
+      "hex": "#aeea00",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#00e676",
+      "hex": "#00e676",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#556b2f",
+      "hex": "#556b2f",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -80,10 +135,10 @@
       "inicio": 0,
       "fin": 6.8,
       "seccion": "coro",
-      "evidencia": "graves ×2.5, agudos ×2.9, energía ×1.9 y 0.9 golpes por segundo (brillo)",
+      "evidencia": "graves ×2.5, agudos ×2.9, energía ×1.9 y 0.9 golpes por segundo (brillo) · escena: Fondo azul intenso con tipografía amarilla 'HOPE WORLD' y j-hope despertando en la cama.",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#ffe600",
+      "color2": "#0011ff",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -102,10 +157,10 @@
       "inicio": 6.8,
       "fin": 23.5,
       "seccion": "verso",
-      "evidencia": "graves ×3.1, agudos ×1.5, energía ×1.3 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.1, agudos ×1.5, energía ×1.3 y 1.9 golpes por segundo (pesado) · escena: Habitación minimalista en tonos verde pastel y amarillo con j-hope cantando sentado en su cama.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#7ed957",
+      "color2": "#ffe600",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -136,10 +191,10 @@
       "inicio": 23.5,
       "fin": 36.1,
       "seccion": "verso",
-      "evidencia": "graves ×3.1, agudos ×1.1, energía ×1 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.1, agudos ×1.1, energía ×1 y 2 golpes por segundo (pesado) · escena: Efecto acuático en la habitación con peces dorados gigantes flotando alrededor de j-hope.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff185d",
-      "color2": "#ffc840",
+      "color": "#ff7700",
+      "color2": "#e91e63",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -171,10 +226,10 @@
       "inicio": 36.1,
       "fin": 44.5,
       "seccion": "coro 2",
-      "evidencia": "graves ×2.8, agudos ×1.6, energía ×1.1 y 2 golpes por segundo (brillo)",
+      "evidencia": "graves ×2.8, agudos ×1.6, energía ×1.1 y 2 golpes por segundo (brillo) · escena: Gran ventanal panorámico con silueta frente a majestuosas montañas doradas al atardecer.",
       "sigue": "el pulso del compás",
-      "color": "#ffac19",
-      "color2": "#ff1f51",
+      "color": "#ffc840",
+      "color2": "#e67e22",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -199,10 +254,10 @@
       "inicio": 44.5,
       "fin": 80.1,
       "seccion": "verso",
-      "evidencia": "graves ×2.6, agudos ×1.2, energía ×1 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.6, agudos ×1.2, energía ×1 y 2.1 golpes por segundo (pesado) · escena: Gráficos pop brillantes con la palabra 'HOPE' y j-hope en chándal verde bailando con estilo retro.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#ff007f",
+      "color2": "#ffdd00",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -258,10 +313,10 @@
       "inicio": 80.1,
       "fin": 89.4,
       "seccion": "verso",
-      "evidencia": "graves ×1.7, agudos ×1.2, energía ×0.9 y 1.4 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.7, agudos ×1.2, energía ×0.9 y 1.4 golpes por segundo (pesado) · escena: Estribillo sobre paisaje ilustrado psicodélico hipercolorido con aviones y cuadrículas amarillas.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#ffea00",
+      "color2": "#ff1744",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -319,10 +374,10 @@
       "inicio": 101.1,
       "fin": 109.5,
       "seccion": "verso",
-      "evidencia": "graves ×3.5, agudos ×2.4, energía ×1.8 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.5, agudos ×2.4, energía ×1.8 y 1.8 golpes por segundo (pesado) · escena: J-hope en traje rojo actuando frente al micrófono con foco dramático y nave espacial sobre fondo naranja.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1750",
-      "color2": "#ffc840",
+      "color": "#ff9800",
+      "color2": "#e53935",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -349,10 +404,10 @@
       "inicio": 109.5,
       "fin": 126.2,
       "seccion": "verso",
-      "evidencia": "graves ×3.8, agudos ×1.6, energía ×1.3 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.8, agudos ×1.6, energía ×1.3 y 2 golpes por segundo (pesado) · escena: J-hope en traje rojo actuando frente al micrófono con foco dramático y nave espacial sobre fondo naranja.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1750",
-      "color2": "#ffd000",
+      "color": "#e53935",
+      "color2": "#ff9800",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -391,9 +446,9 @@
       "inicio": 126.2,
       "fin": 134.6,
       "seccion": "verso",
-      "evidencia": "graves ×2.7, agudos ×1, energía ×0.9 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.7, agudos ×1, energía ×0.9 y 2 golpes por segundo (pesado) · escena: Cama flotando en el espacio infinito sobre la Tierra iluminada y las estrellas.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
+      "color": "#8a2be2",
       "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
@@ -419,10 +474,10 @@
       "inicio": 134.6,
       "fin": 153.5,
       "seccion": "verso",
-      "evidencia": "graves ×2.2, agudos ×1.3, energía ×1 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.2, agudos ×1.3, energía ×1 y 1.7 golpes por segundo (pesado) · escena: Fondo amarillo y azul saturado con j-hope y múltiples clones ejecutando la coreografía.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#ffeb3b",
+      "color2": "#689f38",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -453,10 +508,10 @@
       "inicio": 153.5,
       "fin": 168.2,
       "seccion": "verso",
-      "evidencia": "graves ×2.9, agudos ×1.5, energía ×1.2 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.9, agudos ×1.5, energía ×1.2 y 2 golpes por segundo (pesado) · escena: Silueta bailando ante una pared luminosa azul cian y primeros planos contra muro desgastado multicolor.",
       "sigue": "golpes de bombo y retumbones de bajo",
       "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color2": "#ffc107",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -491,10 +546,10 @@
       "inicio": 168.2,
       "fin": 182.8,
       "seccion": "verso",
-      "evidencia": "graves ×1.3, agudos ×1.1, energía ×0.8 y 0.7 golpes por segundo (medio)",
+      "evidencia": "graves ×1.3, agudos ×1.1, energía ×0.8 y 0.7 golpes por segundo (medio) · escena: Reflejos de esfera de espejos en penumbra y caminata solitaria en un vacío blanco minimalista.",
       "sigue": "el pulso del compás",
-      "color": "#1c6bff",
-      "color2": "#ff1f51",
+      "color": "#aeea00",
+      "color2": "#ffffff",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -516,10 +571,10 @@
       "inicio": 182.8,
       "fin": 205.9,
       "seccion": "verso",
-      "evidencia": "graves ×2.7, agudos ×1.3, energía ×1.1 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.7, agudos ×1.3, energía ×1.1 y 1.8 golpes por segundo (pesado) · escena: Puente musical contemplativo con degradados crepusculares en la pared y estela de sombras de colores.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff4e03",
-      "color2": "#ffffff",
+      "color": "#ff9800",
+      "color2": "#e91e63",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -558,10 +613,10 @@
       "inicio": 205.9,
       "fin": 218.5,
       "seccion": "verso",
-      "evidencia": "graves ×2.5, agudos ×1.3, energía ×1 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.5, agudos ×1.3, energía ×1 y 2 golpes por segundo (pesado) · escena: Clímax enérgico con j-hope sobre un avión a escala y baile enérgico en fondo amarillo vibrante.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff4e03",
-      "color2": "#ffc840",
+      "color": "#ffeb3b",
+      "color2": "#00e676",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -587,10 +642,10 @@
       "inicio": 218.5,
       "fin": 223.7,
       "seccion": "verso",
-      "evidencia": "graves ×0.3, agudos ×0.2, energía ×0.2 y 0.2 golpes por segundo (suave)",
+      "evidencia": "graves ×0.3, agudos ×0.2, energía ×0.2 y 0.2 golpes por segundo (suave) · escena: Susurro de 'wake up', fundido a negro y plano cenital de la habitación con la sombra de un avión pasando.",
       "sigue": "el pulso del compás",
-      "color": "#8a2be2",
-      "color2": "#ff4f0a",
+      "color": "#ffffff",
+      "color2": "#556b2f",
       "brillo": 0.35,
       "brilloFin": 0.5,
       "transicion": "fundido",
@@ -623,9 +678,9 @@
       "inicio": 224.3,
       "fin": 228.6,
       "seccion": "final",
-      "evidencia": "graves ×0, agudos ×0.4, energía ×0.2 y 0 golpes por segundo (final)",
+      "evidencia": "graves ×0, agudos ×0.4, energía ×0.2 y 0 golpes por segundo (final) · escena: Susurro de 'wake up', fundido a negro y plano cenital de la habitación con la sombra de un avión pasando.",
       "sigue": "el pulso del compás",
-      "color": "#ff4f0a",
+      "color": "#556b2f",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,
