@@ -1,0 +1,164 @@
+{
+  "song": "dynamite-dance-practice-original",
+  "yt": "CN4fffh7gmk",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 205,
+  "aura": "energía disco-pop brillante, desenfado juvenil y precisión coreográfica",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 9,
+      "escena": "Sala de prácticas iluminada con paneles de madera, miembros esperando y Jungkook dándose la vuelta",
+      "ambiente": "calma",
+      "colores": [
+        "#d4b996",
+        "#3a3d40",
+        "#f5f5f5"
+      ]
+    },
+    {
+      "inicio": 9,
+      "fin": 25.5,
+      "escena": "Jungkook baila solo en el centro con ropa deportiva holgada ejecutando pasos retro",
+      "ambiente": "alegria",
+      "colores": [
+        "#d4b996",
+        "#686d76",
+        "#1e2022"
+      ]
+    },
+    {
+      "inicio": 25.5,
+      "fin": 41.5,
+      "escena": "RM y J-Hope entran al centro liderando el ritmo con pasos de hip hop funk",
+      "ambiente": "fiesta",
+      "colores": [
+        "#a8e6cf",
+        "#d4b996",
+        "#2d3436"
+      ]
+    },
+    {
+      "inicio": 41.5,
+      "fin": 63.5,
+      "escena": "Primer estribillo con los siete miembros sincronizados en formación central",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ffffff",
+        "#d4b996",
+        "#708090"
+      ]
+    },
+    {
+      "inicio": 63.5,
+      "fin": 73,
+      "escena": "V lidera la coreografía en primer plano con actitud relajada y movimientos de hombros",
+      "ambiente": "alegria",
+      "colores": [
+        "#d4b996",
+        "#4a4e69",
+        "#f7f7f7"
+      ]
+    },
+    {
+      "inicio": 73,
+      "fin": 81.5,
+      "escena": "Suga pasa al frente con pasos rápidos y ágiles junto a sus compañeros",
+      "ambiente": "fuerza",
+      "colores": [
+        "#d4b996",
+        "#22223b",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 81.5,
+      "fin": 92.5,
+      "escena": "J-Hope toma el frente con enérgicos desplazamientos hacia la cámara",
+      "ambiente": "fiesta",
+      "colores": [
+        "#d4b996",
+        "#c9ada7",
+        "#2b2d42"
+      ]
+    },
+    {
+      "inicio": 92.5,
+      "fin": 110,
+      "escena": "Segundo coro grupal ejecutando el paso insignia de Dynamite con sincronía perfecta",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ffffff",
+        "#d4b996",
+        "#333333"
+      ]
+    },
+    {
+      "inicio": 110,
+      "fin": 127,
+      "escena": "Sección de patadas altas y giros coordinados en línea horizontal",
+      "ambiente": "fuerza",
+      "colores": [
+        "#d4b996",
+        "#5c677d",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 127,
+      "fin": 144,
+      "escena": "Puente relajado donde bromean e interactúan con estilo libre y sonrisas",
+      "ambiente": "alegria",
+      "colores": [
+        "#d4b996",
+        "#e9ecef",
+        "#343a40"
+      ]
+    },
+    {
+      "inicio": 144,
+      "fin": 160,
+      "escena": "Transición rítmica hacia el frente aumentando la tensión previa a la modulación",
+      "ambiente": "emocion",
+      "colores": [
+        "#d4b996",
+        "#6c757d",
+        "#f8f9fa"
+      ]
+    },
+    {
+      "inicio": 160,
+      "fin": 177,
+      "escena": "Clímax con cambio de tono y explosión de movimientos dinámicos en grupo",
+      "ambiente": "climax",
+      "colores": [
+        "#ffffff",
+        "#d4b996",
+        "#ffd166"
+      ]
+    },
+    {
+      "inicio": 177,
+      "fin": 196.5,
+      "escena": "Coreografía final celebratoria y dispersión rítmica de los siete miembros",
+      "ambiente": "fiesta",
+      "colores": [
+        "#d4b996",
+        "#495057",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 196.5,
+      "fin": 205,
+      "escena": "Pose final fija y cierre con corte a negro y logotipo de Big Hit Entertainment",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#d4b996",
+        "#ffffff"
+      ]
+    }
+  ]
+}

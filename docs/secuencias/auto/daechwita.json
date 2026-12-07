@@ -7,7 +7,7 @@
   "primerTiempo": 0.45,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: poder regio, hip-hop tradicional coreano agresivo y confrontación épica",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,59 +15,99 @@
   },
   "paleta": [
     {
-      "nombre": "#4b1a8a",
-      "hex": "#4b1a8a",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#51f1ff",
-      "hex": "#51f1ff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
       "nombre": "#8a2be2",
       "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d4af37",
+      "hex": "#d4af37",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#284b3f",
+      "hex": "#284b3f",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#cbb682",
+      "hex": "#cbb682",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffd000",
       "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#7c6a53",
+      "hex": "#7c6a53",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e5b73b",
+      "hex": "#e5b73b",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffc840",
       "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#4dffe7",
-      "hex": "#4dffe7",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#b28d28",
+      "hex": "#b28d28",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#23caff",
-      "hex": "#23caff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#8e3a2b",
+      "hex": "#8e3a2b",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d1a843",
+      "hex": "#d1a843",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d8c596",
+      "hex": "#d8c596",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#cf9d31",
+      "hex": "#cf9d31",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#e65c00",
+      "hex": "#e65c00",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffbe3b",
+      "hex": "#ffbe3b",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#e05315",
+      "hex": "#e05315",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ff8800",
+      "hex": "#ff8800",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -75,10 +115,10 @@
       "inicio": 0,
       "fin": 12.9,
       "seccion": "intro",
-      "evidencia": "graves ×0.9, agudos ×0.8, energía ×0.8 y 0.8 golpes por segundo (intro)",
+      "evidencia": "graves ×0.9, agudos ×0.8, energía ×0.8 y 0.8 golpes por segundo (intro) · escena: Interior del palacio tradicional en penumbra y vista al gran patio con el título Daechwita",
       "sigue": "el pulso del compás",
-      "color": "#4b1a8a",
-      "color2": "#51f1ff",
+      "color": "#8a2be2",
+      "color2": "#d4af37",
       "brillo": 0.25,
       "brilloFin": 0.45,
       "transicion": "fundido",
@@ -93,10 +133,10 @@
       "inicio": 12.9,
       "fin": 22.1,
       "seccion": "verso",
-      "evidencia": "graves ×0.5, agudos ×0.3, energía ×0.3 y 0.4 golpes por segundo (suave)",
+      "evidencia": "graves ×0.5, agudos ×0.3, energía ×0.3 y 0.4 golpes por segundo (suave) · escena: Agust D plebeyo con sombrero de paja recorriendo el mercado tradicional y carnicería",
       "sigue": "el pulso del compás",
-      "color": "#8a2be2",
-      "color2": "#51f1ff",
+      "color": "#284b3f",
+      "color2": "#cbb682",
       "brillo": 0.35,
       "brilloFin": 0.5,
       "transicion": "fundido",
@@ -147,9 +187,9 @@
       "inicio": 35.3,
       "fin": 45.2,
       "seccion": "rap",
-      "evidencia": "graves ×6.2, agudos ×3, energía ×2 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×6.2, agudos ×3, energía ×2 y 1.9 golpes por segundo (pesado) · escena: Coreografía enérgica en el callejón de piedra y en el mercado con bailarines",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
+      "color": "#7c6a53",
       "color2": "#ffffff",
       "brillo": 0.9,
       "brilloFin": 0.95,
@@ -177,10 +217,10 @@
       "inicio": 45.2,
       "fin": 55.2,
       "seccion": "rap",
-      "evidencia": "graves ×2.8, agudos ×1.9, energía ×1.3 y 1.5 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.8, agudos ×1.9, energía ×1.3 y 1.5 golpes por segundo (pesado) · escena: Coreografía enérgica en el callejón de piedra y en el mercado con bailarines",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#ffffff",
+      "color2": "#7c6a53",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -209,10 +249,10 @@
       "inicio": 55.2,
       "fin": 77.6,
       "seccion": "rap",
-      "evidencia": "graves ×2.7, agudos ×2.2, energía ×1.4 y 1.5 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.7, agudos ×2.2, energía ×1.4 y 1.5 golpes por segundo (pesado) · escena: El rey Agust D bailando en el patio imperial con súbditos postrados bajo el sol",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#e5b73b",
+      "color2": "#ffffff",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -259,10 +299,10 @@
       "inicio": 77.6,
       "fin": 99.9,
       "seccion": "rap",
-      "evidencia": "graves ×3.3, agudos ×2.2, energía ×1.3 y 1.5 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.3, agudos ×2.2, energía ×1.3 y 1.5 golpes por segundo (pesado) · escena: Agust D moderno con su pandilla en la sala imperial y cortes con el rey desafiante",
       "sigue": "golpes de bombo y retumbones de bajo",
       "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color2": "#b28d28",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -309,10 +349,10 @@
       "inicio": 99.9,
       "fin": 109.9,
       "seccion": "verso",
-      "evidencia": "graves ×2.8, agudos ×2.2, energía ×1.4 y 0.8 golpes por segundo (medio)",
+      "evidencia": "graves ×2.8, agudos ×2.2, energía ×1.4 y 0.8 golpes por segundo (medio) · escena: Patio de ejecución adornado con banderas budistas y el rey cantando desde el balcón",
       "sigue": "el pulso del compás",
-      "color": "#4dffe7",
-      "color2": "#ff1f51",
+      "color": "#8e3a2b",
+      "color2": "#8a2be2",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -335,10 +375,10 @@
       "inicio": 109.9,
       "fin": 119.8,
       "seccion": "rap",
-      "evidencia": "graves ×7.8, agudos ×3.7, energía ×2.3 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×7.8, agudos ×3.7, energía ×2.3 y 2.2 golpes por segundo (pesado) · escena: Patio de ejecución adornado con banderas budistas y el rey cantando desde el balcón",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#d1a843",
+      "color2": "#8e3a2b",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -366,10 +406,10 @@
       "inicio": 119.8,
       "fin": 142.2,
       "seccion": "rap",
-      "evidencia": "graves ×2.5, agudos ×1.7, energía ×1.2 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.5, agudos ×1.7, energía ×1.2 y 1.7 golpes por segundo (pesado) · escena: Coche negro derrapando en la arena y Agust D rapeando con su pandilla frente al palacio",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#d8c596",
+      "color2": "#cf9d31",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -409,10 +449,10 @@
       "inicio": 142.2,
       "fin": 159.6,
       "seccion": "rap",
-      "evidencia": "graves ×2.9, agudos ×2, energía ×1.2 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.9, agudos ×2, energía ×1.2 y 1.7 golpes por segundo (pesado) · escena: Coche negro derrapando en la arena y Agust D rapeando con su pandilla frente al palacio",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#cf9d31",
+      "color2": "#d8c596",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -450,10 +490,10 @@
       "inicio": 159.6,
       "fin": 174.5,
       "seccion": "rap",
-      "evidencia": "graves ×2.3, agudos ×1.8, energía ×1.1 y 1.5 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.3, agudos ×1.8, energía ×1.1 y 1.5 golpes por segundo (pesado) · escena: Agust D atado con cuerdas en un patio nocturno circular rodeado de braseros ardientes",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#e65c00",
+      "color2": "#ffbe3b",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -487,10 +527,10 @@
       "inicio": 174.5,
       "fin": 189.5,
       "seccion": "rap",
-      "evidencia": "graves ×4, agudos ×2.8, energía ×1.9 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×4, agudos ×2.8, energía ×1.9 y 1.9 golpes por segundo (pesado) · escena: Agust D atado con cuerdas en un patio nocturno circular rodeado de braseros ardientes",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#ffbe3b",
+      "color2": "#e65c00",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -542,9 +582,9 @@
       "inicio": 209.4,
       "fin": 221.8,
       "seccion": "rap",
-      "evidencia": "graves ×7, agudos ×3.8, energía ×2.7 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×7, agudos ×3.8, energía ×2.7 y 2 golpes por segundo (pesado) · escena: Noche en el patio palaciego con el verdugo danzando alrededor de Agust D arrodillado",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
+      "color": "#e05315",
       "color2": "#ffffff",
       "brillo": 0.9,
       "brilloFin": 0.95,
@@ -574,10 +614,10 @@
       "inicio": 221.8,
       "fin": 239.2,
       "seccion": "rap",
-      "evidencia": "graves ×2.4, agudos ×1.8, energía ×1.2 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.4, agudos ×1.8, energía ×1.2 y 1.6 golpes por segundo (pesado) · escena: El prisionero queda libre, recibe un arma de fuego antigua y dispara al rey tirano",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#ffffff",
+      "color2": "#ff8800",
       "brillo": 0.9,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -609,9 +649,9 @@
       "inicio": 239.2,
       "fin": 268.2,
       "seccion": "final",
-      "evidencia": "graves ×0, agudos ×0, energía ×0 y 0 golpes por segundo (final)",
+      "evidencia": "graves ×0, agudos ×0, energía ×0 y 0 golpes por segundo (final) · escena: El prisionero queda libre, recibe un arma de fuego antigua y dispara al rey tirano",
       "sigue": "el pulso del compás",
-      "color": "#23caff",
+      "color": "#ff8800",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

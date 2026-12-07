@@ -7,7 +7,7 @@
   "primerTiempo": 0.08,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: energía disco retro, ritmo pop contagioso y diversión espontánea",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,64 +15,119 @@
   },
   "paleta": [
     {
-      "nombre": "#4b1a8a",
-      "hex": "#4b1a8a",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ffb034",
-      "hex": "#ffb034",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#d89d4c",
+      "hex": "#d89d4c",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#8a2be2",
       "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffd000",
-      "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e77a42",
+      "hex": "#e77a42",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff7045",
-      "hex": "#ff7045",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#f2cf65",
+      "hex": "#f2cf65",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#e5bd38",
+      "hex": "#e5bd38",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#f0c749",
+      "hex": "#f0c749",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#e39bb4",
+      "hex": "#e39bb4",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#f4d662",
+      "hex": "#f4d662",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#a94833",
+      "hex": "#a94833",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#f2be36",
+      "hex": "#f2be36",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d67a41",
+      "hex": "#d67a41",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#f3cf65",
+      "hex": "#f3cf65",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#f0be3a",
+      "hex": "#f0be3a",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#be4f3e",
+      "hex": "#be4f3e",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#43caff",
-      "hex": "#43caff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffd000",
+      "hex": "#ffd000",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#46ccff",
-      "hex": "#46ccff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#fed46e",
+      "hex": "#fed46e",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#8c2834",
+      "hex": "#8c2834",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#e35345",
+      "hex": "#e35345",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#f5d76d",
+      "hex": "#f5d76d",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#73a9d2",
+      "hex": "#73a9d2",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#f1bd36",
+      "hex": "#f1bd36",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -80,10 +135,10 @@
       "inicio": 0,
       "fin": 6.9,
       "seccion": "intro",
-      "evidencia": "graves ×0.8, agudos ×0.3, energía ×0.3 y 0.7 golpes por segundo (intro)",
+      "evidencia": "graves ×0.8, agudos ×0.3, energía ×0.3 y 0.7 golpes por segundo (intro) · escena: Logo de presentación sobre fondo blanco minimalista",
       "sigue": "el pulso del compás",
-      "color": "#4b1a8a",
-      "color2": "#ffb034",
+      "color": "#ffffff",
+      "color2": "#ffffff",
       "brillo": 0.25,
       "brilloFin": 0.45,
       "transicion": "fundido",
@@ -116,9 +171,9 @@
       "inicio": 9.1,
       "fin": 16.9,
       "seccion": "coro",
-      "evidencia": "graves ×1.2, agudos ×1.8, energía ×1.5 y 0.4 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.2, agudos ×1.8, energía ×1.5 y 0.4 golpes por segundo (brillo) · escena: Jungkook en su habitación retro con luz natural cálida, bailando y cantando",
       "sigue": "el pulso del compás",
-      "color": "#ffb034",
+      "color": "#d89d4c",
       "color2": "#ffffff",
       "brillo": 1,
       "brilloFin": 1,
@@ -134,10 +189,10 @@
       "inicio": 16.9,
       "fin": 33.7,
       "seccion": "verso",
-      "evidencia": "graves ×2.5, agudos ×1.2, energía ×1 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.5, agudos ×1.2, energía ×1 y 2 golpes por segundo (pesado) · escena: Jungkook en su habitación retro con luz natural cálida, bailando y cantando",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#8a2be2",
+      "color2": "#d89d4c",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -169,10 +224,10 @@
       "inicio": 33.7,
       "fin": 42.1,
       "seccion": "verso",
-      "evidencia": "graves ×2.8, agudos ×1.8, energía ×1.3 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.8, agudos ×1.8, energía ×1.3 y 1.9 golpes por segundo (pesado) · escena: RM en la tienda de discos luminosa y J-Hope bailando dentro del local de donuts",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#e77a42",
+      "color2": "#f2cf65",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -196,10 +251,10 @@
       "inicio": 42.1,
       "fin": 50.4,
       "seccion": "verso",
-      "evidencia": "graves ×2.7, agudos ×1.2, energía ×1.1 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.7, agudos ×1.2, energía ×1.1 y 2.2 golpes por segundo (pesado) · escena: RM en la tienda de discos luminosa y J-Hope bailando dentro del local de donuts",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#f2cf65",
+      "color2": "#e77a42",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -224,10 +279,10 @@
       "inicio": 50.4,
       "fin": 58.8,
       "seccion": "verso",
-      "evidencia": "graves ×4.1, agudos ×1.5, energía ×1.3 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×4.1, agudos ×1.5, energía ×1.3 y 2 golpes por segundo (pesado) · escena: El grupo reunido en la calle, Jin en fondo blanco y Jimin con gafas de sol bailando",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#8a2be2",
+      "color2": "#e5bd38",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -251,10 +306,10 @@
       "inicio": 58.8,
       "fin": 67.2,
       "seccion": "verso",
-      "evidencia": "graves ×2, agudos ×1.6, energía ×1.2 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×2, agudos ×1.6, energía ×1.2 y 1.8 golpes por segundo (pesado) · escena: El grupo reunido en la calle, Jin en fondo blanco y Jimin con gafas de sol bailando",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#e5bd38",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -276,10 +331,10 @@
       "inicio": 67.2,
       "fin": 73.5,
       "seccion": "verso",
-      "evidencia": "graves ×2.6, agudos ×1, energía ×0.9 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.6, agudos ×1, energía ×0.9 y 2.1 golpes por segundo (pesado) · escena: V bailando con boina en un pasillo exterior colorido y fondo amarillo cálido",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#ffffff",
+      "color2": "#f0c749",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -300,9 +355,9 @@
       "inicio": 73.5,
       "fin": 92.4,
       "seccion": "verso",
-      "evidencia": "graves ×2.6, agudos ×1.4, energía ×1.1 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.6, agudos ×1.4, energía ×1.1 y 2 golpes por segundo (pesado) · escena: V bailando con boina en un pasillo exterior colorido y fondo amarillo cálido",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
+      "color": "#f0c749",
       "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
@@ -335,10 +390,10 @@
       "inicio": 92.4,
       "fin": 100.8,
       "seccion": "verso",
-      "evidencia": "graves ×2, agudos ×0.9, energía ×0.9 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×2, agudos ×0.9, energía ×0.9 y 1.9 golpes por segundo (pesado) · escena: RM y Suga jugando baloncesto frente a un mural de tonos pastel, y Jimin frente a la tienda al atardecer",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#e39bb4",
+      "color2": "#f4d662",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -360,10 +415,10 @@
       "inicio": 100.8,
       "fin": 111.3,
       "seccion": "verso",
-      "evidencia": "graves ×2, agudos ×1.6, energía ×1.2 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×2, agudos ×1.6, energía ×1.2 y 1.9 golpes por segundo (pesado) · escena: Coreografía grupal enérgica con trajes estilo años 70 frente al letrero DISCO",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#a94833",
+      "color2": "#f2be36",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -391,10 +446,10 @@
       "inicio": 111.3,
       "fin": 119.7,
       "seccion": "verso",
-      "evidencia": "graves ×1.7, agudos ×1.4, energía ×1.1 y 1.4 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.7, agudos ×1.4, energía ×1.1 y 1.4 golpes por segundo (pesado) · escena: Coreografía grupal enérgica con trajes estilo años 70 frente al letrero DISCO",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#f2be36",
+      "color2": "#a94833",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -416,10 +471,10 @@
       "inicio": 119.7,
       "fin": 142.8,
       "seccion": "verso",
-      "evidencia": "graves ×2, agudos ×1.3, energía ×1.1 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×2, agudos ×1.3, energía ×1.1 y 1.7 golpes por segundo (pesado) · escena: Tomas cenitales del grupo, caminata de Jin y baile en la cancha de baloncesto pastel",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff7045",
-      "color2": "#ffc840",
+      "color": "#d67a41",
+      "color2": "#f3cf65",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -452,10 +507,10 @@
       "inicio": 142.8,
       "fin": 153.3,
       "seccion": "verso",
-      "evidencia": "graves ×3.7, agudos ×1.3, energía ×1.2 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.7, agudos ×1.3, energía ×1.2 y 2 golpes por segundo (pesado) · escena: Montaje dinámico intercalando la tienda de discos, la fachada y la cancha",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#f0be3a",
+      "color2": "#be4f3e",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -502,10 +557,10 @@
       "inicio": 161.7,
       "fin": 176.3,
       "seccion": "coro final",
-      "evidencia": "graves ×2.2, agudos ×2.4, energía ×1.8 y 1.7 golpes por segundo (brillo)",
+      "evidencia": "graves ×2.2, agudos ×2.4, energía ×1.8 y 1.7 golpes por segundo (brillo) · escena: Escenario disco interior con paredes azul petróleo y una gran cúpula luminosa",
       "sigue": "el pulso del compás",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#ffffff",
+      "color2": "#fed46e",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -532,10 +587,10 @@
       "inicio": 176.3,
       "fin": 182.6,
       "seccion": "verso",
-      "evidencia": "graves ×1.8, agudos ×1.4, energía ×1.1 y 1.4 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.8, agudos ×1.4, energía ×1.1 y 1.4 golpes por segundo (pesado) · escena: Escenario disco interior con paredes azul petróleo y una gran cúpula luminosa",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#8c2834",
+      "color2": "#fed46e",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -554,10 +609,10 @@
       "inicio": 182.6,
       "fin": 201.5,
       "seccion": "verso",
-      "evidencia": "graves ×2.1, agudos ×1.2, energía ×1.1 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.1, agudos ×1.2, energía ×1.1 y 2 golpes por segundo (pesado) · escena: Baile final en el set disco con poses enérgicas de V y cortes rápidos grupales",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#e35345",
+      "color2": "#f5d76d",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -593,10 +648,10 @@
       "inicio": 201.5,
       "fin": 221.9,
       "seccion": "verso",
-      "evidencia": "graves ×0.3, agudos ×0.1, energía ×0.2 y 0.1 golpes por segundo (suave)",
+      "evidencia": "graves ×0.3, agudos ×0.1, energía ×0.2 y 0.1 golpes por segundo (suave) · escena: Tiras de tomas falsas y bloopers divertidos frente al edificio DISCO",
       "sigue": "el pulso del compás",
-      "color": "#8a2be2",
-      "color2": "#43caff",
+      "color": "#73a9d2",
+      "color2": "#f1bd36",
       "brillo": 0.35,
       "brilloFin": 0.5,
       "transicion": "fundido",
@@ -629,9 +684,9 @@
       "inicio": 222.4,
       "fin": 227.3,
       "seccion": "final",
-      "evidencia": "graves ×0, agudos ×0.2, energía ×0.2 y 0 golpes por segundo (final)",
+      "evidencia": "graves ×0, agudos ×0.2, energía ×0.2 y 0 golpes por segundo (final) · escena: Tiras de tomas falsas y bloopers divertidos frente al edificio DISCO",
       "sigue": "el pulso del compás",
-      "color": "#46ccff",
+      "color": "#f1bd36",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

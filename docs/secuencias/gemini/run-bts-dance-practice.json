@@ -1,0 +1,185 @@
+{
+  "song": "run-bts-dance-practice",
+  "yt": "aqW4xXUgmno",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 210,
+  "aura": "Intensidad explosiva, coreografía poderosa de hip-hop y sincronización milimétrica.",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 10.5,
+      "escena": "Bailarines encapuchados en bloque en la sala de ensayo con suelo de madera oscura, abriéndose al inicio.",
+      "ambiente": "tension",
+      "colores": [
+        "#161922",
+        "#666b73",
+        "#7a3b22"
+      ]
+    },
+    {
+      "inicio": 10.5,
+      "fin": 23.2,
+      "escena": "Jungkook al frente liderando con movimientos cortantes y dinámicos rodeado del cuerpo de baile.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#7b3c23",
+        "#222c3c",
+        "#eceff4"
+      ]
+    },
+    {
+      "inicio": 23.2,
+      "fin": 34,
+      "escena": "V entra al centro con chaqueta gris y gorra, ejecutando pasos ágiles y precisos.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#854528",
+        "#888c93",
+        "#1a1e28"
+      ]
+    },
+    {
+      "inicio": 34,
+      "fin": 48,
+      "escena": "Jimin toma el relevo con saltos ligeros y giros potentes en el centro de la sala.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#a4a6aa",
+        "#733821",
+        "#191d24"
+      ]
+    },
+    {
+      "inicio": 48,
+      "fin": 63.5,
+      "escena": "Primer estribillo con todos los integrantes de BTS reunidos ejecutando la intensa coreografía principal.",
+      "ambiente": "climax",
+      "colores": [
+        "#783921",
+        "#20232a",
+        "#f0f2f5"
+      ]
+    },
+    {
+      "inicio": 63.5,
+      "fin": 75,
+      "escena": "J-Hope en el centro marcando el groove del post-estribillo con gran soltura y energía.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#8a7b6b",
+        "#723620",
+        "#151821"
+      ]
+    },
+    {
+      "inicio": 75,
+      "fin": 88,
+      "escena": "Suga al frente con chaqueta negra rapeando con ferocidad mientras los bailarines visten bandanas púrpuras.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#18191d",
+        "#4b3558",
+        "#6e331e"
+      ]
+    },
+    {
+      "inicio": 88,
+      "fin": 101.5,
+      "escena": "RM domina el centro con actitud relajada y contundente al ritmo de su verso de rap.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#5a5f67",
+        "#6d3520",
+        "#171a22"
+      ]
+    },
+    {
+      "inicio": 101.5,
+      "fin": 113.8,
+      "escena": "Jin y V alternan la melodía con el grupo reagrupándose en formaciones rápidas.",
+      "ambiente": "emocion",
+      "colores": [
+        "#6e2632",
+        "#713720",
+        "#dadce0"
+      ]
+    },
+    {
+      "inicio": 113.8,
+      "fin": 128.5,
+      "escena": "Segundo estribillo con sincronía arrolladora y saltos enérgicos de todo el grupo.",
+      "ambiente": "climax",
+      "colores": [
+        "#753922",
+        "#1d2128",
+        "#eaecf0"
+      ]
+    },
+    {
+      "inicio": 128.5,
+      "fin": 141.2,
+      "escena": "Suga lidera el post-estribillo con movimientos rápidos de torso y brazos.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#1c1c1f",
+        "#733621",
+        "#8e9196"
+      ]
+    },
+    {
+      "inicio": 141.2,
+      "fin": 160,
+      "escena": "Dance break de J-Hope donde los bailarines se quitan las sudaderas revelando camisetas blancas sin mangas.",
+      "ambiente": "climax",
+      "colores": [
+        "#f5f6f8",
+        "#783b23",
+        "#1b1d24"
+      ]
+    },
+    {
+      "inicio": 160,
+      "fin": 173,
+      "escena": "Transición rápida y preparación colectiva con Suga, RM y Jin cantando hacia el remate.",
+      "ambiente": "tension",
+      "colores": [
+        "#6e2633",
+        "#713821",
+        "#e6e8eb"
+      ]
+    },
+    {
+      "inicio": 173,
+      "fin": 187,
+      "escena": "Gran clímax final con saltos acrobáticos coordinados y pasos multitudinarios a máxima velocidad.",
+      "ambiente": "climax",
+      "colores": [
+        "#773a22",
+        "#181a22",
+        "#edf0f4"
+      ]
+    },
+    {
+      "inicio": 187,
+      "fin": 200.5,
+      "escena": "Finalización contundente con formación piramidal y pose de victoria congelada.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#733821",
+        "#151820",
+        "#e8ebee"
+      ]
+    },
+    {
+      "inicio": 200.5,
+      "fin": 210,
+      "escena": "Fundido a negro y aparición del logo oficial de BigHit Music.",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#ffffff"
+      ]
+    }
+  ]
+}

@@ -7,7 +7,7 @@
   "primerTiempo": 0.26,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: alegría veraniega, comedia trot contagiosa y diversión marina",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,54 +15,74 @@
   },
   "paleta": [
     {
-      "nombre": "#4b1a8a",
-      "hex": "#4b1a8a",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#17d0ff",
-      "hex": "#17d0ff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffffff",
+      "hex": "#ffffff",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#8a2be2",
       "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#2b88d9",
+      "hex": "#2b88d9",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffffff",
-      "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffae19",
+      "hex": "#ffae19",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffd000",
-      "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#f4e0a5",
+      "hex": "#f4e0a5",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e74c3c",
+      "hex": "#e74c3c",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffaa00",
+      "hex": "#ffaa00",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffb703",
+      "hex": "#ffb703",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d2b48c",
+      "hex": "#d2b48c",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#f39c12",
+      "hex": "#f39c12",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#e67e22",
+      "hex": "#e67e22",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#14ceff",
-      "hex": "#14ceff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffd000",
+      "hex": "#ffd000",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffcc00",
+      "hex": "#ffcc00",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -70,10 +90,10 @@
       "inicio": 0,
       "fin": 0.5,
       "seccion": "intro",
-      "evidencia": "graves ×0.2, agudos ×0.1, energía ×0.1 y 0 golpes por segundo (intro)",
+      "evidencia": "graves ×0.2, agudos ×0.1, energía ×0.1 y 0 golpes por segundo (intro) · escena: Jin relajándose en la reposera en la playa y colocando el casete en la radio",
       "sigue": "el pulso del compás",
-      "color": "#4b1a8a",
-      "color2": "#17d0ff",
+      "color": "#ffffff",
+      "color2": "#8a2be2",
       "brillo": 0.25,
       "brilloFin": 0.45,
       "transicion": "fundido",
@@ -106,10 +126,10 @@
       "inicio": 3,
       "fin": 9.1,
       "seccion": "verso",
-      "evidencia": "graves ×0.1, agudos ×0.2, energía ×0.2 y 0 golpes por segundo (suave)",
+      "evidencia": "graves ×0.1, agudos ×0.2, energía ×0.2 y 0 golpes por segundo (suave) · escena: Jin relajándose en la reposera en la playa y colocando el casete en la radio",
       "sigue": "el pulso del compás",
-      "color": "#8a2be2",
-      "color2": "#17d0ff",
+      "color": "#2b88d9",
+      "color2": "#ffffff",
       "brillo": 0.35,
       "brilloFin": 0.5,
       "transicion": "fundido",
@@ -124,10 +144,10 @@
       "inicio": 9.1,
       "fin": 31.3,
       "seccion": "verso",
-      "evidencia": "graves ×5.2, agudos ×2.9, energía ×2.1 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×5.2, agudos ×2.9, energía ×2.1 y 2.2 golpes por segundo (pesado) · escena: Arranca el ritmo trot y Jin baila la divertida coreografía junto a sus bailarines en la arena",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#ffae19",
+      "color2": "#f4e0a5",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -165,10 +185,10 @@
       "inicio": 31.3,
       "fin": 47.5,
       "seccion": "coro",
-      "evidencia": "graves ×2.5, agudos ×2.4, energía ×1.5 y 2.2 golpes por segundo (brillo)",
+      "evidencia": "graves ×2.5, agudos ×2.4, energía ×1.5 y 2.2 golpes por segundo (brillo) · escena: Montaje cómico con platos de pescado, Jin cantando bajo el mar y pescando un atún gigante",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#ffffff",
+      "color2": "#e74c3c",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -200,10 +220,10 @@
       "inicio": 47.5,
       "fin": 56.4,
       "seccion": "verso",
-      "evidencia": "graves ×3.2, agudos ×1.4, energía ×1.1 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.2, agudos ×1.4, energía ×1.1 y 1.9 golpes por segundo (pesado) · escena: Jin saborea su trago azul en la reposera y continúa el baile grupal playero",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#ffaa00",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -226,10 +246,10 @@
       "inicio": 56.4,
       "fin": 63.8,
       "seccion": "verso",
-      "evidencia": "graves ×3.5, agudos ×2.1, energía ×1.6 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.5, agudos ×2.1, energía ×1.6 y 2.2 golpes por segundo (pesado) · escena: Estribillo enérgico con Jin cantando con la caña de pescar y saltando en la playa",
       "sigue": "golpes de bombo y retumbones de bajo",
       "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color2": "#ffb703",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -253,10 +273,10 @@
       "inicio": 63.8,
       "fin": 71.2,
       "seccion": "coro 2",
-      "evidencia": "graves ×2.9, agudos ×2.3, energía ×1.5 y 2.2 golpes por segundo (brillo)",
+      "evidencia": "graves ×2.9, agudos ×2.3, energía ×1.5 y 2.2 golpes por segundo (brillo) · escena: Jin corre hacia las olas, pesca un atún de juguete y lo abraza felizmente",
       "sigue": "el pulso del compás",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#d2b48c",
+      "color2": "#f39c12",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -280,10 +300,10 @@
       "inicio": 71.2,
       "fin": 81.5,
       "seccion": "verso",
-      "evidencia": "graves ×2.5, agudos ×2.2, energía ×1.5 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.5, agudos ×2.2, energía ×1.5 y 2.1 golpes por segundo (pesado) · escena: Jin corre hacia las olas, pesca un atún de juguete y lo abraza felizmente",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#f39c12",
+      "color2": "#d2b48c",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -310,10 +330,10 @@
       "inicio": 81.5,
       "fin": 91.8,
       "seccion": "coro",
-      "evidencia": "graves ×2.3, agudos ×2.4, energía ×1.5 y 1.8 golpes por segundo (brillo)",
+      "evidencia": "graves ×2.3, agudos ×2.4, energía ×1.5 y 1.8 golpes por segundo (brillo) · escena: El atún salta en la arena y Jin se arrodilla dramáticamente para proponerle matrimonio",
       "sigue": "el pulso del compás",
       "color": "#ffffff",
-      "color2": "#ff7a00",
+      "color2": "#e67e22",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -357,10 +377,10 @@
       "inicio": 100.7,
       "fin": 114,
       "seccion": "verso",
-      "evidencia": "graves ×2.3, agudos ×2.2, energía ×1.4 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.3, agudos ×2.2, energía ×1.4 y 2.1 golpes por segundo (pesado) · escena: Clímax cómico y festivo con Jin gigante sobre el mar y multiplicándose con sus atunes",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#ffcc00",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -389,9 +409,9 @@
       "inicio": 114,
       "fin": 130.6,
       "seccion": "final",
-      "evidencia": "graves ×0, agudos ×0.1, energía ×0 y 0 golpes por segundo (final)",
+      "evidencia": "graves ×0, agudos ×0.1, energía ×0 y 0 golpes por segundo (final) · escena: Jin retira el casete del reproductor, mira a la cámara y guiña el ojo",
       "sigue": "el pulso del compás",
-      "color": "#14ceff",
+      "color": "#8a2be2",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

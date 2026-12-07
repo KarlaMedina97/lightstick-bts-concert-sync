@@ -1,0 +1,141 @@
+{
+  "song": "butter",
+  "yt": "WMweEpGlu_U",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 183,
+  "aura": "pop brillante, carismático y festivo con vibra retro dance funk",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 5.5,
+      "escena": "Logotipo animado de Big Hit Music sobre fondo blanco puro.",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 5.5,
+      "fin": 36.5,
+      "escena": "Presentación monocromática en blanco y negro, baile elegante y fichas policiales.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#ffffff",
+        "#111111",
+        "#808080"
+      ]
+    },
+    {
+      "inicio": 36.5,
+      "fin": 53,
+      "escena": "Estallido de color en sala reflectante con iluminación en gradiente naranja y magenta.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ff5e36",
+        "#e03b8b",
+        "#1a102f"
+      ]
+    },
+    {
+      "inicio": 53,
+      "fin": 71,
+      "escena": "Panqueque con mantequilla derretida, V en ascensor rojo y Jin en set de grabación soleado.",
+      "ambiente": "alegria",
+      "colores": [
+        "#e83e26",
+        "#f39c12",
+        "#fff176"
+      ]
+    },
+    {
+      "inicio": 71,
+      "fin": 80,
+      "escena": "Jimin frente a micrófonos con traje gris y apertura de telón amarillo mostaza.",
+      "ambiente": "tension",
+      "colores": [
+        "#f4b41a",
+        "#6c7a89",
+        "#204051"
+      ]
+    },
+    {
+      "inicio": 80,
+      "fin": 98,
+      "escena": "Coreografía enérgica en cancha deportiva con ropa deportiva retro en tonos vivos.",
+      "ambiente": "alegria",
+      "colores": [
+        "#2ecc71",
+        "#f1c40f",
+        "#e74c3c"
+      ]
+    },
+    {
+      "inicio": 98,
+      "fin": 114.5,
+      "escena": "Bailes individuales dentro de la cabina del ascensor con iluminación neón cambiante.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ff007f",
+        "#ff6b00",
+        "#00d2ff"
+      ]
+    },
+    {
+      "inicio": 114.5,
+      "fin": 124,
+      "escena": "Rap de Suga en la cancha con fondo de hangar al atardecer luciendo sudadera verde.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#00a86b",
+        "#f39c12",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 124,
+      "fin": 132.5,
+      "escena": "RM rapeando en estudio blanco mientras los miembros forman la palabra ARMY con sus cuerpos.",
+      "ambiente": "alegria",
+      "colores": [
+        "#ffffff",
+        "#111111",
+        "#f5a623"
+      ]
+    },
+    {
+      "inicio": 132.5,
+      "fin": 149,
+      "escena": "Plataforma dorada brillante con reflectores teatrales y trajes formales amarillos y negros.",
+      "ambiente": "climax",
+      "colores": [
+        "#ffd700",
+        "#ffae19",
+        "#1c1815"
+      ]
+    },
+    {
+      "inicio": 149,
+      "fin": 167,
+      "escena": "Transición rápida de planos festivos, celebración con palomitas y baile colectivo.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ffd700",
+        "#ff4081",
+        "#2196f3"
+      ]
+    },
+    {
+      "inicio": 167,
+      "fin": 183,
+      "escena": "J-Hope comiendo mantequilla en cocina retro amarilla pastel y logotipo final sobre fondo negro.",
+      "ambiente": "calma",
+      "colores": [
+        "#f4c430",
+        "#ffffff",
+        "#000000"
+      ]
+    }
+  ]
+}

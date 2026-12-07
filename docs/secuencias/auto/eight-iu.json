@@ -7,7 +7,7 @@
   "primerTiempo": 0.11,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: nostalgia agridulce y liberación juvenil con pop acústico y rap emotivo",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,74 +15,74 @@
   },
   "paleta": [
     {
-      "nombre": "#4b1a8a",
-      "hex": "#4b1a8a",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffffff",
+      "hex": "#ffffff",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#66e0ff",
-      "hex": "#66e0ff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ff5722",
+      "hex": "#ff5722",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffd000",
       "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff7936",
-      "hex": "#ff7936",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#8c6239",
+      "hex": "#8c6239",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffffff",
-      "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#d4a359",
+      "hex": "#d4a359",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#50e3c2",
+      "hex": "#50e3c2",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffcc53",
-      "hex": "#ffcc53",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#66d0ff",
-      "hex": "#66d0ff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff693b",
-      "hex": "#ff693b",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff8f08",
-      "hex": "#ff8f08",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e8a838",
+      "hex": "#e8a838",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#8a2be2",
       "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff7123",
-      "hex": "#ff7123",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#f5a623",
+      "hex": "#f5a623",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#4a3e6d",
+      "hex": "#4a3e6d",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#f5c518",
+      "hex": "#f5c518",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ff6600",
+      "hex": "#ff6600",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffa500",
+      "hex": "#ffa500",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -90,10 +90,10 @@
       "inicio": 0,
       "fin": 7.9,
       "seccion": "intro",
-      "evidencia": "graves ×3.2, agudos ×0, energía ×0.2 y 1.1 golpes por segundo (intro)",
+      "evidencia": "graves ×3.2, agudos ×0, energía ×0.2 y 1.1 golpes por segundo (intro) · escena: Laboratorio futurista estéril con luces frías donde IU entra y se recuesta en la cápsula de memoria",
       "sigue": "el pulso del compás",
-      "color": "#4b1a8a",
-      "color2": "#66e0ff",
+      "color": "#ffffff",
+      "color2": "#ff5722",
       "brillo": 0.25,
       "brilloFin": 0.45,
       "transicion": "fundido",
@@ -144,10 +144,10 @@
       "inicio": 28.1,
       "fin": 44.2,
       "seccion": "verso",
-      "evidencia": "graves ×7.1, agudos ×2.3, energía ×1.7 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×7.1, agudos ×2.3, energía ×1.7 y 2.2 golpes por segundo (pesado) · escena: Interior hogareño con cortinas doradas y luz suave mientras IU deambula recordando momentos íntimos",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff7936",
-      "color2": "#ffffff",
+      "color": "#8c6239",
+      "color2": "#d4a359",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -181,10 +181,10 @@
       "inicio": 44.2,
       "fin": 60.2,
       "seccion": "verso",
-      "evidencia": "graves ×3.2, agudos ×2.8, energía ×1.7 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.2, agudos ×2.8, energía ×1.7 y 1.9 golpes por segundo (pesado) · escena: Interior hogareño con cortinas doradas y luz suave mientras IU deambula recordando momentos íntimos",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff7936",
-      "color2": "#ffc840",
+      "color": "#d4a359",
+      "color2": "#8c6239",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -219,10 +219,10 @@
       "inicio": 60.2,
       "fin": 76.2,
       "seccion": "coro",
-      "evidencia": "graves ×2.2, agudos ×3.4, energía ×1.8 y 1.9 golpes por segundo (brillo)",
+      "evidencia": "graves ×2.2, agudos ×3.4, energía ×1.8 y 1.9 golpes por segundo (brillo) · escena: IU al aire libre bajo un cielo diáfano, cantando y bailando con vitalidad sobre una azotea soleada",
       "sigue": "el pulso del compás",
-      "color": "#ffcc53",
-      "color2": "#ffffff",
+      "color": "#50e3c2",
+      "color2": "#e8a838",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -248,10 +248,10 @@
       "inicio": 76.2,
       "fin": 96.2,
       "seccion": "verso",
-      "evidencia": "graves ×2.4, agudos ×2.3, energía ×1.4 y 2 golpes por segundo (medio)",
+      "evidencia": "graves ×2.4, agudos ×2.3, energía ×1.4 y 2 golpes por segundo (medio) · escena: IU al aire libre bajo un cielo diáfano, cantando y bailando con vitalidad sobre una azotea soleada",
       "sigue": "el pulso del compás",
-      "color": "#66d0ff",
-      "color2": "#ff1f51",
+      "color": "#8a2be2",
+      "color2": "#e8a838",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -280,10 +280,10 @@
       "inicio": 96.2,
       "fin": 112.2,
       "seccion": "verso",
-      "evidencia": "graves ×3.6, agudos ×1.9, energía ×1.3 y 2.3 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.6, agudos ×1.9, energía ×1.3 y 2.3 golpes por segundo (pesado) · escena: Verso rap de SUGA con animación 3D de un avión volando entre nubes resplandecientes al atardecer",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff693b",
-      "color2": "#ffd000",
+      "color": "#f5a623",
+      "color2": "#4a3e6d",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -316,10 +316,10 @@
       "inicio": 112.2,
       "fin": 124.2,
       "seccion": "coro 2",
-      "evidencia": "graves ×2.5, agudos ×2.6, energía ×1.6 y 2.1 golpes por segundo (brillo)",
+      "evidencia": "graves ×2.5, agudos ×2.6, energía ×1.6 y 2.1 golpes por segundo (brillo) · escena: IU con pijama estampado amarillo en una habitación en penumbra observando un terrario y la ventana",
       "sigue": "el pulso del compás",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#ffffff",
+      "color2": "#f5c518",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -347,10 +347,10 @@
       "inicio": 124.2,
       "fin": 136.2,
       "seccion": "coro",
-      "evidencia": "graves ×2.1, agudos ×3.3, energía ×1.8 y 1.9 golpes por segundo (brillo)",
+      "evidencia": "graves ×2.1, agudos ×3.3, energía ×1.8 y 1.9 golpes por segundo (brillo) · escena: Secuencia de animación 2D con una joven vestida de blanco corriendo velozmente por un bosque naranja",
       "sigue": "el pulso del compás",
-      "color": "#ffffff",
-      "color2": "#ff7a00",
+      "color": "#ff6600",
+      "color2": "#ffffff",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -374,10 +374,10 @@
       "inicio": 136.2,
       "fin": 152.2,
       "seccion": "verso",
-      "evidencia": "graves ×1.6, agudos ×2.4, energía ×1.4 y 1.1 golpes por segundo (medio)",
+      "evidencia": "graves ×1.6, agudos ×2.4, energía ×1.4 y 1.1 golpes por segundo (medio) · escena: Secuencia de animación 2D con una joven vestida de blanco corriendo velozmente por un bosque naranja",
       "sigue": "el pulso del compás",
-      "color": "#ff8f08",
-      "color2": "#8a2be2",
+      "color": "#ffffff",
+      "color2": "#ff6600",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -398,10 +398,10 @@
       "inicio": 152.2,
       "fin": 177.4,
       "seccion": "verso",
-      "evidencia": "graves ×4.1, agudos ×2.5, energía ×1.6 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×4.1, agudos ×2.5, energía ×1.6 y 2.2 golpes por segundo (pesado) · escena: Caída libre hacia el vacío y rescate en pleno vuelo por un dragón alado sobrevolando las nubes doradas",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#ffa500",
+      "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -464,9 +464,9 @@
       "inicio": 178.4,
       "fin": 221.7,
       "seccion": "final",
-      "evidencia": "graves ×0.5, agudos ×0, energía ×0 y 0.2 golpes por segundo (final)",
+      "evidencia": "graves ×0.5, agudos ×0, energía ×0 y 0.2 golpes por segundo (final) · escena: IU despierta en la camilla del laboratorio blanco con una lágrima en la mejilla y una expresión de alivio",
       "sigue": "el pulso del compás",
-      "color": "#ff7123",
+      "color": "#ffffff",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

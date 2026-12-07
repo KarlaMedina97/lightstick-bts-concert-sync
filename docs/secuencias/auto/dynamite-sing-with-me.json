@@ -7,7 +7,7 @@
   "primerTiempo": 0.5,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: fiesta disco pop brillante, alegre, retro y llena de energía positiva",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,49 +15,54 @@
   },
   "paleta": [
     {
-      "nombre": "#2beeff",
-      "hex": "#2beeff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#f59e0b",
+      "hex": "#f59e0b",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff447f",
-      "hex": "#ff447f",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ffffff",
-      "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ffd000",
-      "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ec4899",
+      "hex": "#ec4899",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#8a2be2",
       "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffffff",
+      "hex": "#ffffff",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#f97316",
+      "hex": "#f97316",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#3b82f6",
+      "hex": "#3b82f6",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#1e1b4b",
+      "hex": "#1e1b4b",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#f43f5e",
+      "hex": "#f43f5e",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ffd000",
+      "hex": "#ffd000",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -65,10 +70,10 @@
       "inicio": 0,
       "fin": 7.9,
       "seccion": "verso",
-      "evidencia": "graves ×0.3, agudos ×1.3, energía ×1 y 0 golpes por segundo (medio)",
+      "evidencia": "graves ×0.3, agudos ×1.3, energía ×1 y 0 golpes por segundo (medio) · escena: Mosaico de los siete miembros grabándose con palos selfie y logotipo multicolor de Dynamite",
       "sigue": "el pulso del compás",
-      "color": "#2beeff",
-      "color2": "#ff1f51",
+      "color": "#f59e0b",
+      "color2": "#ec4899",
       "brillo": 0.72,
       "brilloFin": 0.8,
       "transicion": "corte",
@@ -101,9 +106,9 @@
       "inicio": 8.6,
       "fin": 25.9,
       "seccion": "verso",
-      "evidencia": "graves ×1.8, agudos ×1, energía ×1 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.8, agudos ×1, energía ×1 y 1.8 golpes por segundo (pesado) · escena: Jimin con camisa oscura y Jungkook con chaqueta deportiva grabándose en fondo blanco luminoso",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff447f",
+      "color": "#8a2be2",
       "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
@@ -130,10 +135,10 @@
       "inicio": 25.9,
       "fin": 34.4,
       "seccion": "verso",
-      "evidencia": "graves ×2.4, agudos ×1.5, energía ×1.2 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.4, agudos ×1.5, energía ×1.2 y 1.9 golpes por segundo (pesado) · escena: RM con gafas de sol, Suga y J-Hope rimando con estilo urbano sobre fondo blanco y gráficos de colores",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff447f",
-      "color2": "#ffc840",
+      "color": "#f97316",
+      "color2": "#3b82f6",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -154,10 +159,10 @@
       "inicio": 34.4,
       "fin": 42.8,
       "seccion": "verso",
-      "evidencia": "graves ×1.9, agudos ×1.1, energía ×1 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.9, agudos ×1.1, energía ×1 y 1.8 golpes por segundo (pesado) · escena: RM con gafas de sol, Suga y J-Hope rimando con estilo urbano sobre fondo blanco y gráficos de colores",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff447f",
-      "color2": "#ffd000",
+      "color": "#3b82f6",
+      "color2": "#f97316",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -181,10 +186,10 @@
       "inicio": 42.8,
       "fin": 55.5,
       "seccion": "verso",
-      "evidencia": "graves ×2.8, agudos ×1.4, energía ×1.2 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.8, agudos ×1.4, energía ×1.2 y 2 golpes por segundo (pesado) · escena: Primer estribillo con alternancia rápida y dinámica de Suga, Jungkook, Jimin y RM bailando",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#ec4899",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -212,10 +217,10 @@
       "inicio": 55.5,
       "fin": 68.2,
       "seccion": "verso",
-      "evidencia": "graves ×1.8, agudos ×0.9, energía ×0.9 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.8, agudos ×0.9, energía ×0.9 y 1.8 golpes por segundo (pesado) · escena: Primer estribillo con alternancia rápida y dinámica de Suga, Jungkook, Jimin y RM bailando",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#8a2be2",
+      "color2": "#ec4899",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -241,10 +246,10 @@
       "inicio": 68.2,
       "fin": 91.5,
       "seccion": "verso",
-      "evidencia": "graves ×1.7, agudos ×1.1, energía ×0.9 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.7, agudos ×1.1, energía ×0.9 y 1.8 golpes por segundo (pesado) · escena: V con sudadera Air Dior y J-Hope bailando en pasillo con iluminación turquesa brillante",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#1e1b4b",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -277,10 +282,10 @@
       "inicio": 91.5,
       "fin": 133.9,
       "seccion": "verso",
-      "evidencia": "graves ×1.5, agudos ×1.2, energía ×1 y 1.5 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.5, agudos ×1.2, energía ×1 y 1.5 golpes por segundo (pesado) · escena: RM, Jin, Suga, Jimin y Jin en transiciones fluidas de cámara selfie con stickers flotantes",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#ec4899",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -327,10 +332,10 @@
       "inicio": 133.9,
       "fin": 142.3,
       "seccion": "verso",
-      "evidencia": "graves ×3.5, agudos ×1.3, energía ×1.3 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.5, agudos ×1.3, energía ×1.3 y 2.1 golpes por segundo (pesado) · escena: Segundo estribillo con RM bailando sonriente, seguido de Jungkook, V y Jin con giros de cámara",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#3b82f6",
+      "color2": "#f43f5e",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -373,10 +378,10 @@
       "inicio": 152.9,
       "fin": 167.7,
       "seccion": "coro final",
-      "evidencia": "graves ×1.7, agudos ×2.4, energía ×1.9 y 1.5 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.7, agudos ×2.4, energía ×1.9 y 1.5 golpes por segundo (brillo) · escena: Suga, Jimin, V y J-Hope cantando la sección melódica con plano dinámico en pasillo turquesa",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#ffffff",
+      "color2": "#f59e0b",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -402,10 +407,10 @@
       "inicio": 167.7,
       "fin": 191,
       "seccion": "verso",
-      "evidencia": "graves ×1.5, agudos ×1.2, energía ×1 y 1.5 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.5, agudos ×1.2, energía ×1 y 1.5 golpes por segundo (pesado) · escena: Puente coreografiado con J-Hope, Jimin, V, RM y Suga cantando 'da-na-na-na' con gestos juguetones",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#ec4899",
+      "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -433,9 +438,9 @@
       "inicio": 191,
       "fin": 197.4,
       "seccion": "final",
-      "evidencia": "graves ×0.7, agudos ×0.5, energía ×0.4 y 0.8 golpes por segundo (final)",
+      "evidencia": "graves ×0.7, agudos ×0.5, energía ×0.4 y 0.8 golpes por segundo (final) · escena: Clímax explosivo con modulación vocal, Jungkook saltando enérgico y tarjeta final con logo rosa de BTS",
       "sigue": "el pulso del compás",
-      "color": "#2beeff",
+      "color": "#ffffff",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

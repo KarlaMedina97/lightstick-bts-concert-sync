@@ -1,0 +1,95 @@
+{
+  "song": "blueberry-eyes",
+  "yt": "xcoEL6XwCN4",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 170,
+  "aura": "pop romántico y vibrante con contrastes de colores pop art",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 10,
+      "escena": "Introducción con los tres cantantes en tres cubos iluminados (azul, naranja y rosa) y créditos del título.",
+      "ambiente": "calma",
+      "colores": [
+        "#0055ff",
+        "#ff7700",
+        "#e61f77"
+      ]
+    },
+    {
+      "inicio": 10,
+      "fin": 37,
+      "escena": "Verso de Lil Mosey cantando y gesticulando en un cuarto cúbico totalmente azul intenso.",
+      "ambiente": "alegria",
+      "colores": [
+        "#005be3",
+        "#1b82f6"
+      ]
+    },
+    {
+      "inicio": 37,
+      "fin": 63.5,
+      "escena": "MAX baila y canta el coro dentro de un espacio cúbico de color naranja y amarillo brillante.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ff7b00",
+        "#ffa600"
+      ]
+    },
+    {
+      "inicio": 63.5,
+      "fin": 89,
+      "escena": "Verso de rap de SUGA visualizado con siluetas danzantes sobre una cuadrícula multicolor en movimiento.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#ff7700",
+        "#0070f3",
+        "#ff1493"
+      ]
+    },
+    {
+      "inicio": 89,
+      "fin": 115,
+      "escena": "Olivia O'Brien interpreta su parte dentro de un set monocromático fucsia y rosa.",
+      "ambiente": "alegria",
+      "colores": [
+        "#ff1493",
+        "#e60073",
+        "#ff69b4"
+      ]
+    },
+    {
+      "inicio": 115,
+      "fin": 128,
+      "escena": "Montaje dinámico con cortes rápidos entre los tres cantantes en sus respectivos cuartos de color.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#0055ff",
+        "#ff7700",
+        "#ff1493"
+      ]
+    },
+    {
+      "inicio": 128,
+      "fin": 158,
+      "escena": "Coro final más suave y melódico con planos cercanos de Olivia y MAX en rosa y naranja.",
+      "ambiente": "emocion",
+      "colores": [
+        "#ff7b00",
+        "#e61f77"
+      ]
+    },
+    {
+      "inicio": 158,
+      "fin": 170,
+      "escena": "Cierre con los tres cubos iluminados sobre fondo negro y créditos finales.",
+      "ambiente": "calma",
+      "colores": [
+        "#0055ff",
+        "#ff7700",
+        "#e61f77"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "song": "butter-spv",
+  "yt": "DbXMjAYSa68",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 176,
+  "aura": "Pop brillante, carisma veraniego y coreografía fresca y contagiosa",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Jin de espaldas en una sala blanca y luminosa con amplios ventanales frente al río, título Butter",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#F6D743",
+        "#D2E5F2"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 25.4,
+      "escena": "Primer verso con Jungkook y V al frente, vestuario informal en tonos amarillos, crema y mezclilla",
+      "ambiente": "alegria",
+      "colores": [
+        "#F3CA3E",
+        "#FFFFFF",
+        "#5A86B5"
+      ]
+    },
+    {
+      "inicio": 25.4,
+      "fin": 34,
+      "escena": "Pre-estribillo con la formación en espejo entre los integrantes, coreografía sincronizada y juguetona",
+      "ambiente": "alegria",
+      "colores": [
+        "#F3CA3E",
+        "#FFFFFF",
+        "#E1EDF6"
+      ]
+    },
+    {
+      "inicio": 34,
+      "fin": 51.5,
+      "escena": "Primer estribillo con baile dinámico grupal en el salón iluminado por luz solar natural",
+      "ambiente": "fiesta",
+      "colores": [
+        "#F5D33F",
+        "#2A4B7C",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 51.5,
+      "fin": 69,
+      "escena": "Segundo verso con pasos suaves y coquetos de Jimin, V y Jin, pasos en solitario y en pareja",
+      "ambiente": "alegria",
+      "colores": [
+        "#FAF4E5",
+        "#F5CF42",
+        "#7D9EB8"
+      ]
+    },
+    {
+      "inicio": 69,
+      "fin": 77.5,
+      "escena": "Segundo pre-estribillo recreando la figura del espejo con J-Hope, Jin y Jimin",
+      "ambiente": "alegria",
+      "colores": [
+        "#F5CF42",
+        "#FFFFFF",
+        "#3D5A80"
+      ]
+    },
+    {
+      "inicio": 77.5,
+      "fin": 95,
+      "escena": "Segundo estribillo con saltos sincronizados y desplazamiento ágil por el salón blanco",
+      "ambiente": "fiesta",
+      "colores": [
+        "#F5CF42",
+        "#FFFFFF",
+        "#2E4B72"
+      ]
+    },
+    {
+      "inicio": 95,
+      "fin": 112.5,
+      "escena": "Interludio bailable de freestyle con J-Hope y Jungkook como centros con gran energía",
+      "ambiente": "fuerza",
+      "colores": [
+        "#F4CE3A",
+        "#2C4366",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 112.5,
+      "fin": 130,
+      "escena": "Sección de rap de Suga y RM, mientras los miembros forman las letras de ARMY con sus cuerpos",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#29446D",
+        "#F2C83B"
+      ]
+    },
+    {
+      "inicio": 130,
+      "fin": 147.5,
+      "escena": "Estribillo final a plena energía, grupo completo ejecutando la coreografía con saltos coordinados",
+      "ambiente": "fiesta",
+      "colores": [
+        "#F4CF38",
+        "#FFFFFF",
+        "#2E4B72"
+      ]
+    },
+    {
+      "inicio": 147.5,
+      "fin": 165,
+      "escena": "Cierre festivo y enérgico con los miembros cantando y bailando juntos hacia la cámara",
+      "ambiente": "climax",
+      "colores": [
+        "#F4CF38",
+        "#FFFFFF",
+        "#2B476F"
+      ]
+    },
+    {
+      "inicio": 165,
+      "fin": 176,
+      "escena": "Pose final fija de BTS mirando al frente sonrientes y corte a pantalla blanca con logo",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#F3CA3E",
+        "#2A3A4D"
+      ]
+    }
+  ]
+}

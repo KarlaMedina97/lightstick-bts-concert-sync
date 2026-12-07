@@ -7,7 +7,7 @@
   "primerTiempo": 0.35,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: Energía pop retro, coreografía fresca y ambiente juguetón y encantador entre los miembros.",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,44 +15,104 @@
   },
   "paleta": [
     {
-      "nombre": "#ffd000",
-      "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#c89d7c",
+      "hex": "#c89d7c",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#d2b48c",
+      "hex": "#d2b48c",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffd000",
+      "hex": "#ffd000",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#40e0d0",
+      "hex": "#40e0d0",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#3b5998",
+      "hex": "#3b5998",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#c19a6b",
+      "hex": "#c19a6b",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#8a2be2",
       "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff4fa3",
-      "hex": "#ff4fa3",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#4169e1",
+      "hex": "#4169e1",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#deb887",
+      "hex": "#deb887",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#ddbf96",
+      "hex": "#ddbf96",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d2a679",
+      "hex": "#d2a679",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#5072a7",
+      "hex": "#5072a7",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#c89666",
+      "hex": "#c89666",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#4267b2",
+      "hex": "#4267b2",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#c49a6c",
+      "hex": "#c49a6c",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d9a05b",
+      "hex": "#d9a05b",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#3d6299",
+      "hex": "#3d6299",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#e8b87c",
+      "hex": "#e8b87c",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -60,10 +120,10 @@
       "inicio": 0,
       "fin": 8.3,
       "seccion": "coro",
-      "evidencia": "graves ×0.9, agudos ×2.9, energía ×2.2 y 0.6 golpes por segundo (brillo)",
+      "evidencia": "graves ×0.9, agudos ×2.9, energía ×2.2 y 0.6 golpes por segundo (brillo) · escena: Sala de ensayo con pared de listones de madera, BTS vistiendo camisetas blancas y vaqueros en pose inicial.",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#ffffff",
+      "color2": "#c89d7c",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -98,10 +158,10 @@
       "inicio": 8.7,
       "fin": 12.9,
       "seccion": "coro 2",
-      "evidencia": "graves ×1.3, agudos ×1.8, energía ×1.7 y 1 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.3, agudos ×1.8, energía ×1.7 y 1 golpes por segundo (brillo) · escena: Jungkook toma el centro bailando con energía jovial y pasos ligeros.",
       "sigue": "el pulso del compás",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#d2b48c",
+      "color2": "#ffffff",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -137,10 +197,10 @@
       "inicio": 19.2,
       "fin": 31.8,
       "seccion": "verso",
-      "evidencia": "graves ×2.9, agudos ×1.7, energía ×1.6 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.9, agudos ×1.7, energía ×1.6 y 1.9 golpes por segundo (pesado) · escena: RM entra al frente rapeando con actitud fresca mientras los demás acompañan con coreografía sincronizada.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#40e0d0",
+      "color2": "#3b5998",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -166,10 +226,10 @@
       "inicio": 31.8,
       "fin": 42.3,
       "seccion": "verso",
-      "evidencia": "graves ×3.3, agudos ×1.1, energía ×1 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.3, agudos ×1.1, energía ×1 y 1.8 golpes por segundo (pesado) · escena: J-Hope en el centro marcando el ritmo con movimientos dinámicos y sonrisa radiante.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#c19a6b",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -194,10 +254,10 @@
       "inicio": 42.3,
       "fin": 48.6,
       "seccion": "verso",
-      "evidencia": "graves ×4.8, agudos ×1.5, energía ×1.2 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×4.8, agudos ×1.5, energía ×1.2 y 2.2 golpes por segundo (pesado) · escena: Primer estribillo con todos los miembros bailando la coreografía disco completa de Dynamite.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#4169e1",
+      "color2": "#deb887",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -220,10 +280,10 @@
       "inicio": 48.6,
       "fin": 54.9,
       "seccion": "coro",
-      "evidencia": "graves ×1.6, agudos ×1.7, energía ×1.3 y 1.1 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.6, agudos ×1.7, energía ×1.3 y 1.1 golpes por segundo (brillo) · escena: Primer estribillo con todos los miembros bailando la coreografía disco completa de Dynamite.",
       "sigue": "el pulso del compás",
       "color": "#ffffff",
-      "color2": "#ff7a00",
+      "color2": "#deb887",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -242,10 +302,10 @@
       "inicio": 54.9,
       "fin": 65.4,
       "seccion": "verso",
-      "evidencia": "graves ×2.4, agudos ×1.2, energía ×1.1 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.4, agudos ×1.2, energía ×1.1 y 2.1 golpes por segundo (pesado) · escena: V al frente con boina y gafas, ejecutando pasos retro con estilo desenfadado y carismático.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#8a2be2",
+      "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -272,10 +332,10 @@
       "inicio": 65.4,
       "fin": 75.9,
       "seccion": "verso",
-      "evidencia": "graves ×3.4, agudos ×1.6, energía ×1.3 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.4, agudos ×1.6, energía ×1.3 y 2.1 golpes por segundo (pesado) · escena: V al frente con boina y gafas, ejecutando pasos retro con estilo desenfadado y carismático.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#ffffff",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -301,10 +361,10 @@
       "inicio": 75.9,
       "fin": 90.6,
       "seccion": "verso",
-      "evidencia": "graves ×2.7, agudos ×1.2, energía ×1.1 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.7, agudos ×1.2, energía ×1.1 y 1.8 golpes por segundo (pesado) · escena: Suga lidera el verso bailando animado junto a sus compañeros en formación.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color": "#ddbf96",
+      "color2": "#8a2be2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -335,10 +395,10 @@
       "inicio": 90.6,
       "fin": 109.5,
       "seccion": "verso",
-      "evidencia": "graves ×2.1, agudos ×1.5, energía ×1.2 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.1, agudos ×1.5, energía ×1.2 y 1.9 golpes por segundo (pesado) · escena: Segundo estribillo con baile coordinado y saltos alegres en el estudio bien iluminado.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#8a2be2",
+      "color2": "#d2a679",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -366,10 +426,10 @@
       "inicio": 109.5,
       "fin": 128.3,
       "seccion": "puente",
-      "evidencia": "graves ×1.2, agudos ×0.7, energía ×0.6 y 0.9 golpes por segundo (suave)",
+      "evidencia": "graves ×1.2, agudos ×0.7, energía ×0.6 y 0.9 golpes por segundo (suave) · escena: Jin y Jungkook alternan el protagonismo vocal y coreográfico con pasos rítmicos.",
       "sigue": "el pulso del compás",
-      "color": "#8a2be2",
-      "color2": "#ff4fa3",
+      "color": "#ffffff",
+      "color2": "#5072a7",
       "brillo": 0.35,
       "brilloFin": 0.5,
       "transicion": "fundido",
@@ -384,10 +444,10 @@
       "inicio": 128.3,
       "fin": 140.9,
       "seccion": "verso",
-      "evidencia": "graves ×1.6, agudos ×1.3, energía ×1.1 y 1.5 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.6, agudos ×1.3, energía ×1.1 y 1.5 golpes por segundo (pesado) · escena: Jimin y Jungkook bailan juntos compartiendo risas y bromas espontáneas al frente.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#c89666",
+      "color2": "#4267b2",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -414,10 +474,10 @@
       "inicio": 140.9,
       "fin": 151.4,
       "seccion": "verso",
-      "evidencia": "graves ×2.3, agudos ×1.2, energía ×1.1 y 1.3 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.3, agudos ×1.2, energía ×1.1 y 1.3 golpes por segundo (pesado) · escena: Momento cómico en el que Jimin y V interactúan junto a la pared del estudio.",
       "sigue": "golpes de bombo y retumbones de bajo",
       "color": "#8a2be2",
-      "color2": "#ffd000",
+      "color2": "#c49a6c",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -439,10 +499,10 @@
       "inicio": 151.4,
       "fin": 159.8,
       "seccion": "coro final",
-      "evidencia": "graves ×1.5, agudos ×2.1, energía ×1.8 y 1.1 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.5, agudos ×2.1, energía ×1.8 y 1.1 golpes por segundo (brillo) · escena: Cambio de modulación musical y estallido enérgico con Jungkook al centro liderando el baile.",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#ffffff",
+      "color2": "#d9a05b",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -461,10 +521,10 @@
       "inicio": 159.8,
       "fin": 172.4,
       "seccion": "verso",
-      "evidencia": "graves ×1.9, agudos ×1.3, energía ×1.1 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.9, agudos ×1.3, energía ×1.1 y 1.7 golpes por segundo (pesado) · escena: Cambio de modulación musical y estallido enérgico con Jungkook al centro liderando el baile.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff1f51",
-      "color2": "#ffffff",
+      "color": "#d9a05b",
+      "color2": "#3d6299",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -490,10 +550,10 @@
       "inicio": 172.4,
       "fin": 194.4,
       "seccion": "verso",
-      "evidencia": "graves ×1.2, agudos ×0.7, energía ×0.6 y 1.3 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.2, agudos ×0.7, energía ×0.6 y 1.3 golpes por segundo (pesado) · escena: Coro final explosivo con Jin al centro y todo el grupo ejecutando los pasos con entusiasmo desbordante.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#8a2be2",
+      "color2": "#e8b87c",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -541,9 +601,9 @@
       "inicio": 195.9,
       "fin": 204.7,
       "seccion": "final",
-      "evidencia": "graves ×0.2, agudos ×0.1, energía ×0.2 y 0.1 golpes por segundo (final)",
+      "evidencia": "graves ×0.2, agudos ×0.1, energía ×0.2 y 0.1 golpes por segundo (final) · escena: Corte a negro con el logotipo blanco oficial de Festa 2021 BTS.",
       "sigue": "el pulso del compás",
-      "color": "#ff4fa3",
+      "color": "#ffffff",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

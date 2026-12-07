@@ -1,0 +1,141 @@
+{
+  "song": "dynamite-bside",
+  "yt": "BV2FdDmGiW0",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 227,
+  "aura": "energía disco retro, ritmo pop contagioso y diversión espontánea",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8.5,
+      "escena": "Logo de presentación sobre fondo blanco minimalista",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#cccccc"
+      ]
+    },
+    {
+      "inicio": 8.5,
+      "fin": 34,
+      "escena": "Jungkook en su habitación retro con luz natural cálida, bailando y cantando",
+      "ambiente": "alegria",
+      "colores": [
+        "#d89d4c",
+        "#3e5b6e",
+        "#f3eae0"
+      ]
+    },
+    {
+      "inicio": 34,
+      "fin": 50.5,
+      "escena": "RM en la tienda de discos luminosa y J-Hope bailando dentro del local de donuts",
+      "ambiente": "alegria",
+      "colores": [
+        "#5ca5c6",
+        "#f2cf65",
+        "#e77a42"
+      ]
+    },
+    {
+      "inicio": 50.5,
+      "fin": 68,
+      "escena": "El grupo reunido en la calle, Jin en fondo blanco y Jimin con gafas de sol bailando",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e5bd38",
+        "#4f849c",
+        "#f0efe9"
+      ]
+    },
+    {
+      "inicio": 68,
+      "fin": 85,
+      "escena": "V bailando con boina en un pasillo exterior colorido y fondo amarillo cálido",
+      "ambiente": "alegria",
+      "colores": [
+        "#f0c749",
+        "#dfd5b8",
+        "#77a582"
+      ]
+    },
+    {
+      "inicio": 85,
+      "fin": 101.5,
+      "escena": "RM y Suga jugando baloncesto frente a un mural de tonos pastel, y Jimin frente a la tienda al atardecer",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e39bb4",
+        "#7eb9d5",
+        "#f4d662"
+      ]
+    },
+    {
+      "inicio": 101.5,
+      "fin": 121.5,
+      "escena": "Coreografía grupal enérgica con trajes estilo años 70 frente al letrero DISCO",
+      "ambiente": "fiesta",
+      "colores": [
+        "#f2be36",
+        "#6ea9d1",
+        "#a94833"
+      ]
+    },
+    {
+      "inicio": 121.5,
+      "fin": 141.5,
+      "escena": "Tomas cenitales del grupo, caminata de Jin y baile en la cancha de baloncesto pastel",
+      "ambiente": "alegria",
+      "colores": [
+        "#8dbfd7",
+        "#f3cf65",
+        "#d67a41"
+      ]
+    },
+    {
+      "inicio": 141.5,
+      "fin": 164,
+      "escena": "Montaje dinámico intercalando la tienda de discos, la fachada y la cancha",
+      "ambiente": "fiesta",
+      "colores": [
+        "#42a4c8",
+        "#f0be3a",
+        "#be4f3e"
+      ]
+    },
+    {
+      "inicio": 164,
+      "fin": 188,
+      "escena": "Escenario disco interior con paredes azul petróleo y una gran cúpula luminosa",
+      "ambiente": "climax",
+      "colores": [
+        "#255f72",
+        "#fed46e",
+        "#8c2834"
+      ]
+    },
+    {
+      "inicio": 188,
+      "fin": 208.5,
+      "escena": "Baile final en el set disco con poses enérgicas de V y cortes rápidos grupales",
+      "ambiente": "fiesta",
+      "colores": [
+        "#2b6d81",
+        "#e35345",
+        "#f5d76d"
+      ]
+    },
+    {
+      "inicio": 208.5,
+      "fin": 227,
+      "escena": "Tiras de tomas falsas y bloopers divertidos frente al edificio DISCO",
+      "ambiente": "alegria",
+      "colores": [
+        "#f1bd36",
+        "#73a9d2",
+        "#a64936"
+      ]
+    }
+  ]
+}

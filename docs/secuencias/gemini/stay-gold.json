@@ -1,0 +1,174 @@
+{
+  "song": "stay-gold",
+  "yt": "9IHwqdz8Xhw",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 255,
+  "aura": "esperanza luminosa y renacer emocional frente a la soledad",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Animación de entrada con el logo corporativo de Big Hit sobre fondo blanco minimalista.",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#dcdcdc"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 25,
+      "escena": "Jungkook camina solitario por un pasillo lúgubre y deteriorado hacia una ventana iluminada con cortinas rojas.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#0c0e11",
+        "#8f2d18",
+        "#d48231"
+      ]
+    },
+    {
+      "inicio": 25,
+      "fin": 41,
+      "escena": "Suga sentado inmóvil en una habitación en ruinas con plantas descuidadas bajo una fría luz tenue.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#182d29",
+        "#35534c",
+        "#7b9b91"
+      ]
+    },
+    {
+      "inicio": 41,
+      "fin": 56,
+      "escena": "RM recluido tras rejas metálicas y Jin acostado en un autobús derruido bañado por el resplandor crepuscular.",
+      "ambiente": "tension",
+      "colores": [
+        "#131d22",
+        "#7a281c",
+        "#b95822"
+      ]
+    },
+    {
+      "inicio": 56,
+      "fin": 69,
+      "escena": "V en un desván oscuro lleno de libros acumulados, encendiendo una cerilla y quemando hojas de papel.",
+      "ambiente": "drama",
+      "colores": [
+        "#192420",
+        "#c46d1b",
+        "#f3a838"
+      ]
+    },
+    {
+      "inicio": 69,
+      "fin": 100,
+      "escena": "Los siete integrantes celebran juntos en el jardín soleado de una casa acogedora rodeados de destellos dorados.",
+      "ambiente": "alegria",
+      "colores": [
+        "#e4bf67",
+        "#69913d",
+        "#fbf0cf"
+      ]
+    },
+    {
+      "inicio": 100,
+      "fin": 113,
+      "escena": "Jungkook sentado solitario en un sótano angosto de paredes húmedas de hormigón azul oscuro.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#0f1920",
+        "#253941",
+        "#536d77"
+      ]
+    },
+    {
+      "inicio": 113,
+      "fin": 123,
+      "escena": "Jimin mirando nostálgico por la ventana del autobús y J-Hope desanimado en una cocina en ruinas.",
+      "ambiente": "melancolia",
+      "colores": [
+        "#b85d20",
+        "#1c3c3a",
+        "#43696c"
+      ]
+    },
+    {
+      "inicio": 123,
+      "fin": 143,
+      "escena": "Haces dorados se cuelan por grietas y cerraduras mientras Jungkook contempla chispas de luz que emergen.",
+      "ambiente": "emocion",
+      "colores": [
+        "#121c22",
+        "#c87a26",
+        "#f3bb5b"
+      ]
+    },
+    {
+      "inicio": 143,
+      "fin": 171,
+      "escena": "Los miembros juegan y ríen en una sala cálida con lámparas tenues, piano, fútbol de mesa y un perro dorado.",
+      "ambiente": "alegria",
+      "colores": [
+        "#d88a38",
+        "#2a523b",
+        "#f3e0c0"
+      ]
+    },
+    {
+      "inicio": 171,
+      "fin": 189,
+      "escena": "Los miembros despiertan y deciden abandonar sus habitaciones sombrías al ver filtrarse un destello de luz.",
+      "ambiente": "emocion",
+      "colores": [
+        "#0a1215",
+        "#26383e",
+        "#ba7828"
+      ]
+    },
+    {
+      "inicio": 189,
+      "fin": 204,
+      "escena": "El grupo camina unido por una cueva y sendero nocturno siguiendo un rastro de polvo dorado.",
+      "ambiente": "calma",
+      "colores": [
+        "#0d1417",
+        "#21323a",
+        "#cca03c"
+      ]
+    },
+    {
+      "inicio": 204,
+      "fin": 234,
+      "escena": "Amanecer radiante en un prado paradisíaco cubierto de flores púrpuras alrededor de un gran árbol blanco en flor.",
+      "ambiente": "climax",
+      "colores": [
+        "#db94b0",
+        "#914884",
+        "#f4c452"
+      ]
+    },
+    {
+      "inicio": 234,
+      "fin": 246,
+      "escena": "V acaricia la corteza florecida del árbol mientras todos admiran la luz dorada del cielo en plenitud.",
+      "ambiente": "emocion",
+      "colores": [
+        "#f1c769",
+        "#9e64ad",
+        "#fcedc5"
+      ]
+    },
+    {
+      "inicio": 246,
+      "fin": 255,
+      "escena": "El pasillo oscuro inicial queda en silencio mientras partículas doradas flotan en el aire y la imagen se oscurece.",
+      "ambiente": "calma",
+      "colores": [
+        "#111719",
+        "#9c672b",
+        "#000000"
+      ]
+    }
+  ]
+}

@@ -7,7 +7,7 @@
   "primerTiempo": 0.26,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: energía festiva, comedia playera y alegre ritmo trot contagioso",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,44 +15,44 @@
   },
   "paleta": [
     {
-      "nombre": "#ff3a57",
-      "hex": "#ff3a57",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#d5ab80",
+      "hex": "#d5ab80",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffffff",
-      "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#234d97",
+      "hex": "#234d97",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffd000",
       "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffffff",
+      "hex": "#ffffff",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#f7d070",
+      "hex": "#f7d070",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff6687",
-      "hex": "#ff6687",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e2b588",
+      "hex": "#e2b588",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#4db9ff",
-      "hex": "#4db9ff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e5be94",
+      "hex": "#e5be94",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -78,10 +78,10 @@
       "inicio": 1.8,
       "fin": 14.9,
       "seccion": "verso",
-      "evidencia": "graves ×7.4, agudos ×4.7, energía ×3.3 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×7.4, agudos ×4.7, energía ×3.3 y 2.1 golpes por segundo (pesado) · escena: Jin y dos bailarines dan inicio a la coreografía enérgica bajo la luz solar en la arena",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff3a57",
-      "color2": "#ffffff",
+      "color": "#d5ab80",
+      "color2": "#234d97",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -129,10 +129,10 @@
       "inicio": 26.6,
       "fin": 38.3,
       "seccion": "coro",
-      "evidencia": "graves ×1.6, agudos ×2.5, energía ×1.5 y 2.1 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.6, agudos ×2.5, energía ×1.5 y 2.1 golpes por segundo (brillo) · escena: Paso de baile juguetón y entusiasta simulando pescar junto a los bailarines",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#ffffff",
+      "color2": "#f7d070",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -158,10 +158,10 @@
       "inicio": 38.3,
       "fin": 50,
       "seccion": "verso",
-      "evidencia": "graves ×2, agudos ×1.2, energía ×0.8 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×2, agudos ×1.2, energía ×0.8 y 1.9 golpes por segundo (pesado) · escena: Coro explosivo con el paso del atún y peces animados saltando en pantalla",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#e2b588",
+      "color2": "#234d97",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -186,10 +186,10 @@
       "inicio": 50,
       "fin": 61.7,
       "seccion": "verso",
-      "evidencia": "graves ×2.4, agudos ×1.9, energía ×1.4 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.4, agudos ×1.9, energía ×1.4 y 2 golpes por segundo (pesado) · escena: Sección festiva con saltos y enérgica coordinación sobre la arena de la playa",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff6687",
-      "color2": "#ffd000",
+      "color": "#234d97",
+      "color2": "#e5be94",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -214,9 +214,9 @@
       "inicio": 61.7,
       "fin": 72.6,
       "seccion": "final",
-      "evidencia": "graves ×0, agudos ×0, energía ×0 y 0 golpes por segundo (final)",
+      "evidencia": "graves ×0, agudos ×0, energía ×0 y 0 golpes por segundo (final) · escena: Cierre con pantalla negra y logotipo de Big Hit Music",
       "sigue": "el pulso del compás",
-      "color": "#4db9ff",
+      "color": "#ffffff",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

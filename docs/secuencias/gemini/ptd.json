@@ -1,0 +1,195 @@
+{
+  "song": "ptd",
+  "yt": "CuklIb9d3fI",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 299.8,
+  "aura": "Celebración pop optimista, baile libre y renacer de esperanza colectiva",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 5,
+      "escena": "Logo de BigHit Music sobre fondo blanco",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 5,
+      "fin": 22,
+      "escena": "Camarera con mascarilla en una cafetería observando un globo morado elevarse al cielo",
+      "ambiente": "calma",
+      "colores": [
+        "#d4a373",
+        "#4895ef",
+        "#8338ec"
+      ]
+    },
+    {
+      "inicio": 22,
+      "fin": 36.5,
+      "escena": "Jungkook cantando sobre un contenedor y RM con cabello verde neón en un patio soleado",
+      "ambiente": "alegria",
+      "colores": [
+        "#f4a261",
+        "#2a9d8f",
+        "#48cae4"
+      ]
+    },
+    {
+      "inicio": 36.5,
+      "fin": 50.5,
+      "escena": "Jimin con atuendo vaquero frente a la lavandería y Jin frente al mural colorido",
+      "ambiente": "alegria",
+      "colores": [
+        "#e76f51",
+        "#e9c46a",
+        "#264653"
+      ]
+    },
+    {
+      "inicio": 50.5,
+      "fin": 67,
+      "escena": "Coreografía grupal en el desierto frente al cartel 'The Wait is Over'",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e63946",
+        "#f1faee",
+        "#1d3557"
+      ]
+    },
+    {
+      "inicio": 67,
+      "fin": 83,
+      "escena": "Jimin bailando en el desierto y RM cantando en la terraza luminosa",
+      "ambiente": "alegria",
+      "colores": [
+        "#e9c46a",
+        "#2a9d8f",
+        "#f4a261"
+      ]
+    },
+    {
+      "inicio": 83,
+      "fin": 99,
+      "escena": "J-Hope y Suga bailando dentro de la lavandería decorada con globos morados",
+      "ambiente": "fiesta",
+      "colores": [
+        "#8338ec",
+        "#f4a261",
+        "#ffb703"
+      ]
+    },
+    {
+      "inicio": 99,
+      "fin": 114,
+      "escena": "V con sombrero vaquero ante el mural y personas cotidianas empezando a bailar",
+      "ambiente": "emocion",
+      "colores": [
+        "#e63946",
+        "#ffb703",
+        "#2a9d8f"
+      ]
+    },
+    {
+      "inicio": 114,
+      "fin": 129,
+      "escena": "Segundo estribillo dinámico en la lavandería e intercalado con niños y adultos bailando",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e63946",
+        "#f4a261",
+        "#48cae4"
+      ]
+    },
+    {
+      "inicio": 129,
+      "fin": 145,
+      "escena": "Jungkook bailando bajo luces de discoteca en la lavandería y miembros caminando al anochecer",
+      "ambiente": "fiesta",
+      "colores": [
+        "#3a0ca3",
+        "#f72585",
+        "#4cc9f0"
+      ]
+    },
+    {
+      "inicio": 145,
+      "fin": 159,
+      "escena": "Coreografía al atardecer frente a la tienda y diferentes personas bailando felices",
+      "ambiente": "fiesta",
+      "colores": [
+        "#f77f00",
+        "#003049",
+        "#fcbf49"
+      ]
+    },
+    {
+      "inicio": 159,
+      "fin": 175.5,
+      "escena": "Jimin y V en el desierto entregando y soltando un globo morado al cielo",
+      "ambiente": "emocion",
+      "colores": [
+        "#48cae4",
+        "#8338ec",
+        "#f4a261"
+      ]
+    },
+    {
+      "inicio": 175.5,
+      "fin": 206,
+      "escena": "Gran estribillo con bailarines en el desierto y personas quitándose las mascarillas sonrientes",
+      "ambiente": "climax",
+      "colores": [
+        "#f4a261",
+        "#ffffff",
+        "#0077b6"
+      ]
+    },
+    {
+      "inicio": 206,
+      "fin": 237,
+      "escena": "Baile masivo al aire libre incorporando lenguaje de señas internacional",
+      "ambiente": "fiesta",
+      "colores": [
+        "#0077b6",
+        "#ffffff",
+        "#e76f51"
+      ]
+    },
+    {
+      "inicio": 237,
+      "fin": 246.5,
+      "escena": "BTS posando en fila en el desierto y niños corriendo al frente con el globo",
+      "ambiente": "alegria",
+      "colores": [
+        "#f4a261",
+        "#0077b6",
+        "#8338ec"
+      ]
+    },
+    {
+      "inicio": 246.5,
+      "fin": 288,
+      "escena": "Celebración tras cámaras con todo el equipo de filmación y el staff bailando juntos",
+      "ambiente": "fiesta",
+      "colores": [
+        "#f4a261",
+        "#264653",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 288,
+      "fin": 299.8,
+      "escena": "Cartel del título 'Permission to Dance' sobre fondo negro y cierre",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#e76f51"
+      ]
+    }
+  ]
+}

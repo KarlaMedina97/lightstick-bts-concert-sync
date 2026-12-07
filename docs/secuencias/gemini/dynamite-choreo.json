@@ -1,0 +1,130 @@
+{
+  "song": "dynamite-choreo",
+  "yt": "BflFNMl_UWY",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 206,
+  "aura": "disco-pop retro contagioso, vitalidad luminosa, baile alegre y optimismo vibrante",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Introducción animada con esferas 3D y logo de Big Hit Entertainment sobre fondo blanco limpio.",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#dcdcdc"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 34,
+      "escena": "Jungkook inicia el baile en solitario en una cancha de baloncesto con mural de arte pastel y cielo despejado.",
+      "ambiente": "alegria",
+      "colores": [
+        "#4175b5",
+        "#f4a261",
+        "#e76f51"
+      ]
+    },
+    {
+      "inicio": 34,
+      "fin": 50,
+      "escena": "RM y J-Hope lideran sus versos con pasos de baile rítmicos frente al colorido mural de la cancha.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e9c46a",
+        "#2a9d8f",
+        "#f4a261"
+      ]
+    },
+    {
+      "inicio": 50,
+      "fin": 68,
+      "escena": "Primer estribillo con coreografía grupal dinámica, pasos disco enérgicos y luz solar brillante.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#3a86ff",
+        "#ff006e",
+        "#ffbe0b"
+      ]
+    },
+    {
+      "inicio": 68,
+      "fin": 81,
+      "escena": "V lidera el verso con boina y chaleco beige con movimientos elegantes y desenfadados.",
+      "ambiente": "alegria",
+      "colores": [
+        "#d4a373",
+        "#588157",
+        "#3a86ff"
+      ]
+    },
+    {
+      "inicio": 81,
+      "fin": 101,
+      "escena": "Versos de rap y voz de Suga y Jimin con ropa estampada retro y coreografía compartida.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e76f51",
+        "#2a9d8f",
+        "#f4a261"
+      ]
+    },
+    {
+      "inicio": 101,
+      "fin": 127,
+      "escena": "Cambio de locación al exterior del local 'DISCO' con letrero amarillo gigante y trajes setenteros acampanados.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#f1c40f",
+        "#e67e22",
+        "#2c3e50"
+      ]
+    },
+    {
+      "inicio": 127,
+      "fin": 152,
+      "escena": "Sección del gancho melódico con Jin al frente, patada alta de V y pasos cómicos entre miembros.",
+      "ambiente": "alegria",
+      "colores": [
+        "#f39c12",
+        "#d35400",
+        "#16a085"
+      ]
+    },
+    {
+      "inicio": 152,
+      "fin": 168,
+      "escena": "Pausa rítmica y caminata sincronizada hacia adelante frente a la fachada retro del edificio DISCO.",
+      "ambiente": "emocion",
+      "colores": [
+        "#f1c40f",
+        "#34495e",
+        "#e74c3c"
+      ]
+    },
+    {
+      "inicio": 168,
+      "fin": 186,
+      "escena": "Modulación cumbre en un club disco interior circular con iluminación de neón turquesa y gran cúpula luminosa.",
+      "ambiente": "climax",
+      "colores": [
+        "#ff4081",
+        "#00e5ff",
+        "#ffd700"
+      ]
+    },
+    {
+      "inicio": 186,
+      "fin": 206,
+      "escena": "Cierre de la coreografía en la pista circular con V al centro y pose final estilizada en grupo.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#00bcd4",
+        "#e91e63",
+        "#ffc107"
+      ]
+    }
+  ]
+}

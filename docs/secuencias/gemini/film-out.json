@@ -1,0 +1,152 @@
+{
+  "song": "film-out",
+  "yt": "zFT3f9biz68",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 229,
+  "aura": "balada emotiva y nostálgica sobre el anhelo y recuerdos desvanecidos",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 5,
+      "escena": "Logotipo de Big Hit Music sobre fondo blanco",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 5,
+      "fin": 29.5,
+      "escena": "Jungkook y Jimin en una habitación en penumbra con vista a nubes crepusculares",
+      "ambiente": "melancolia",
+      "colores": [
+        "#B88E72",
+        "#2B221B",
+        "#E5D1BE"
+      ]
+    },
+    {
+      "inicio": 29.5,
+      "fin": 52,
+      "escena": "Jungkook y V sentados en un salón silencioso con sábanas blancas y tonos sepia",
+      "ambiente": "melancolia",
+      "colores": [
+        "#8C6E58",
+        "#C8B4A2",
+        "#2E241E"
+      ]
+    },
+    {
+      "inicio": 52,
+      "fin": 76.5,
+      "escena": "Jin camina en sombras mientras ve a los miembros reunidos en una habitación iluminada",
+      "ambiente": "emocion",
+      "colores": [
+        "#261D19",
+        "#D9C1A5",
+        "#7D604C"
+      ]
+    },
+    {
+      "inicio": 76.5,
+      "fin": 100.5,
+      "escena": "RM canta en el salón cálido rodeado del grupo vestido de blanco",
+      "ambiente": "calma",
+      "colores": [
+        "#D7C3AA",
+        "#5B4433",
+        "#F5EFE6"
+      ]
+    },
+    {
+      "inicio": 100.5,
+      "fin": 120.5,
+      "escena": "Jin observa desde la ventana y sostiene un reloj de arena de cristal",
+      "ambiente": "melancolia",
+      "colores": [
+        "#D0B99F",
+        "#4A392F",
+        "#FBF7F0"
+      ]
+    },
+    {
+      "inicio": 120.5,
+      "fin": 146.5,
+      "escena": "Suga y J-Hope sentados espalda con espalda en el marco de una puerta en un desierto rojizo",
+      "ambiente": "drama",
+      "colores": [
+        "#C4552D",
+        "#5C8BB8",
+        "#F4F0EA"
+      ]
+    },
+    {
+      "inicio": 146.5,
+      "fin": 164.5,
+      "escena": "Estallido en cámara lenta de papeles y polvo en la habitación con luz naranja ardiente",
+      "ambiente": "climax",
+      "colores": [
+        "#E66A10",
+        "#FFAE2B",
+        "#4A1203"
+      ]
+    },
+    {
+      "inicio": 164.5,
+      "fin": 170,
+      "escena": "Jin corre angustiado a través de la habitación destrozada bajo una intensa luz roja",
+      "ambiente": "tension",
+      "colores": [
+        "#B5170B",
+        "#F35A36",
+        "#290403"
+      ]
+    },
+    {
+      "inicio": 170,
+      "fin": 181.5,
+      "escena": "Puertas flotantes entre nubes al atardecer y plano del grupo completo bajo luz azul",
+      "ambiente": "drama",
+      "colores": [
+        "#D78A4B",
+        "#2578D7",
+        "#F0E1D0"
+      ]
+    },
+    {
+      "inicio": 181.5,
+      "fin": 193.5,
+      "escena": "Jimin cantando en un fondo monocromático amarillo dorado y el portal del desierto",
+      "ambiente": "emocion",
+      "colores": [
+        "#F2B04B",
+        "#BA5028",
+        "#598DB8"
+      ]
+    },
+    {
+      "inicio": 193.5,
+      "fin": 216.5,
+      "escena": "Jin y V caminando entre papeles esparcidos en el salón bajo penumbra carmesí",
+      "ambiente": "melancolia",
+      "colores": [
+        "#9C1108",
+        "#E2481F",
+        "#230605"
+      ]
+    },
+    {
+      "inicio": 216.5,
+      "fin": 229,
+      "escena": "Plano general de la habitación solitaria teñida de rojo que se va sumiendo en la oscuridad",
+      "ambiente": "calma",
+      "colores": [
+        "#700A05",
+        "#0F0202",
+        "#BF2A18"
+      ]
+    }
+  ]
+}

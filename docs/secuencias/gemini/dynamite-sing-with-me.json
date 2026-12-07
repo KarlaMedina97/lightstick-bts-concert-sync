@@ -1,0 +1,131 @@
+{
+  "song": "dynamite-sing-with-me",
+  "yt": "JvjvbBDqdgw",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 197,
+  "aura": "fiesta disco pop brillante, alegre, retro y llena de energía positiva",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8.8,
+      "escena": "Mosaico de los siete miembros grabándose con palos selfie y logotipo multicolor de Dynamite",
+      "ambiente": "alegria",
+      "colores": [
+        "#000000",
+        "#f59e0b",
+        "#ec4899"
+      ]
+    },
+    {
+      "inicio": 8.8,
+      "fin": 25.4,
+      "escena": "Jimin con camisa oscura y Jungkook con chaqueta deportiva grabándose en fondo blanco luminoso",
+      "ambiente": "alegria",
+      "colores": [
+        "#ffffff",
+        "#1e293b",
+        "#06b6d4"
+      ]
+    },
+    {
+      "inicio": 25.4,
+      "fin": 41.2,
+      "escena": "RM con gafas de sol, Suga y J-Hope rimando con estilo urbano sobre fondo blanco y gráficos de colores",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ffffff",
+        "#3b82f6",
+        "#f97316"
+      ]
+    },
+    {
+      "inicio": 41.2,
+      "fin": 67.3,
+      "escena": "Primer estribillo con alternancia rápida y dinámica de Suga, Jungkook, Jimin y RM bailando",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ffffff",
+        "#ec4899",
+        "#06b6d4"
+      ]
+    },
+    {
+      "inicio": 67.3,
+      "fin": 91.8,
+      "escena": "V con sudadera Air Dior y J-Hope bailando en pasillo con iluminación turquesa brillante",
+      "ambiente": "fiesta",
+      "colores": [
+        "#22d3ee",
+        "#ffffff",
+        "#1e1b4b"
+      ]
+    },
+    {
+      "inicio": 91.8,
+      "fin": 112.5,
+      "escena": "Jungkook y Suga cantando en plano picado mientras se desplazan por la sala blanca",
+      "ambiente": "alegria",
+      "colores": [
+        "#ffffff",
+        "#1e293b",
+        "#f59e0b"
+      ]
+    },
+    {
+      "inicio": 112.5,
+      "fin": 132.8,
+      "escena": "RM, Jin, Suga, Jimin y Jin en transiciones fluidas de cámara selfie con stickers flotantes",
+      "ambiente": "alegria",
+      "colores": [
+        "#ffffff",
+        "#06b6d4",
+        "#ec4899"
+      ]
+    },
+    {
+      "inicio": 132.8,
+      "fin": 150.2,
+      "escena": "Segundo estribillo con RM bailando sonriente, seguido de Jungkook, V y Jin con giros de cámara",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ffffff",
+        "#3b82f6",
+        "#f43f5e"
+      ]
+    },
+    {
+      "inicio": 150.2,
+      "fin": 164.5,
+      "escena": "Suga, Jimin, V y J-Hope cantando la sección melódica con plano dinámico en pasillo turquesa",
+      "ambiente": "fiesta",
+      "colores": [
+        "#22d3ee",
+        "#ffffff",
+        "#f59e0b"
+      ]
+    },
+    {
+      "inicio": 164.5,
+      "fin": 183.6,
+      "escena": "Puente coreografiado con J-Hope, Jimin, V, RM y Suga cantando 'da-na-na-na' con gestos juguetones",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ffffff",
+        "#1e293b",
+        "#ec4899"
+      ]
+    },
+    {
+      "inicio": 183.6,
+      "fin": 197,
+      "escena": "Clímax explosivo con modulación vocal, Jungkook saltando enérgico y tarjeta final con logo rosa de BTS",
+      "ambiente": "climax",
+      "colores": [
+        "#ffffff",
+        "#f43f5e",
+        "#000000"
+      ]
+    }
+  ]
+}

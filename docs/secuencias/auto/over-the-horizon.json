@@ -7,7 +7,7 @@
   "primerTiempo": 0.02,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: sinfonía triunfal y optimista, fusión de orquesta épica y rock funk",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,74 +15,99 @@
   },
   "paleta": [
     {
-      "nombre": "#ff5118",
-      "hex": "#ff5118",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e0482b",
+      "hex": "#e0482b",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffffff",
-      "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#1c438c",
+      "hex": "#1c438c",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#00ffcc",
-      "hex": "#00ffcc",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#14655b",
+      "hex": "#14655b",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e67858",
+      "hex": "#e67858",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff5116",
-      "hex": "#ff5116",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#8a2be2",
-      "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#176b61",
+      "hex": "#176b61",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffd000",
       "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#02ffcc",
-      "hex": "#02ffcc",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#1b7569",
+      "hex": "#1b7569",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e84f2b",
+      "hex": "#e84f2b",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff5215",
-      "hex": "#ff5215",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#19458d",
+      "hex": "#19458d",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff5416",
-      "hex": "#ff5416",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ffffff",
+      "hex": "#ffffff",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff5a1e",
-      "hex": "#ff5a1e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#eb5535",
+      "hex": "#eb5535",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#04ffcd",
-      "hex": "#04ffcd",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#208275",
+      "hex": "#208275",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#e84d2c",
+      "hex": "#e84d2c",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#166b60",
+      "hex": "#166b60",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#df4729",
+      "hex": "#df4729",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#174086",
+      "hex": "#174086",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#123c77",
+      "hex": "#123c77",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#11544b",
+      "hex": "#11544b",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -108,10 +133,10 @@
       "inicio": 1,
       "fin": 11.7,
       "seccion": "verso",
-      "evidencia": "graves ×2.6, agudos ×0.1, energía ×1 y 1.6 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.6, agudos ×0.1, energía ×1 y 1.6 golpes por segundo (pesado) · escena: Suga cabizbajo con cárdigan llamativo sobre fondo verde azulado y texto introductorio",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5118",
-      "color2": "#ffffff",
+      "color": "#e0482b",
+      "color2": "#1c438c",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -129,10 +154,10 @@
       "inicio": 11.7,
       "fin": 23.4,
       "seccion": "verso",
-      "evidencia": "graves ×1.3, agudos ×1.5, energía ×1.8 y 1 golpes por segundo (medio)",
+      "evidencia": "graves ×1.3, agudos ×1.5, energía ×1.8 y 1 golpes por segundo (medio) · escena: Suga cabizbajo con cárdigan llamativo sobre fondo verde azulado y texto introductorio",
       "sigue": "el pulso del compás",
-      "color": "#00ffcc",
-      "color2": "#ff1f51",
+      "color": "#14655b",
+      "color2": "#e0482b",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -149,10 +174,10 @@
       "inicio": 23.4,
       "fin": 42.3,
       "seccion": "verso",
-      "evidencia": "graves ×1.6, agudos ×1.5, energía ×1.3 y 1.2 golpes por segundo (medio)",
+      "evidencia": "graves ×1.6, agudos ×1.5, energía ×1.3 y 1.2 golpes por segundo (medio) · escena: Suga reflexivo en plano medio con locución profunda y fondo turquesa oscuro",
       "sigue": "el pulso del compás",
-      "color": "#ff5116",
-      "color2": "#8a2be2",
+      "color": "#e67858",
+      "color2": "#176b61",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -189,10 +214,10 @@
       "inicio": 59.9,
       "fin": 71.5,
       "seccion": "verso",
-      "evidencia": "graves ×1.4, agudos ×0.9, energía ×0.8 y 1.1 golpes por segundo (medio)",
+      "evidencia": "graves ×1.4, agudos ×0.9, energía ×0.8 y 1.1 golpes por segundo (medio) · escena: Desarrollo orquestal luminoso y esperanzador junto al retrato estático de Suga",
       "sigue": "el pulso del compás",
-      "color": "#02ffcc",
-      "color2": "#ffc840",
+      "color": "#1b7569",
+      "color2": "#e84f2b",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -209,10 +234,10 @@
       "inicio": 71.5,
       "fin": 78.8,
       "seccion": "verso",
-      "evidencia": "graves ×1.3, agudos ×1.3, energía ×1 y 1.1 golpes por segundo (medio)",
+      "evidencia": "graves ×1.3, agudos ×1.3, energía ×1 y 1.1 golpes por segundo (medio) · escena: Desarrollo orquestal luminoso y esperanzador junto al retrato estático de Suga",
       "sigue": "el pulso del compás",
-      "color": "#ff5215",
-      "color2": "#ff1f51",
+      "color": "#e84f2b",
+      "color2": "#1b7569",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -229,10 +254,10 @@
       "inicio": 78.8,
       "fin": 86.1,
       "seccion": "verso",
-      "evidencia": "graves ×6.6, agudos ×3.2, energía ×2.5 y 2.3 golpes por segundo (pesado)",
+      "evidencia": "graves ×6.6, agudos ×3.2, energía ×2.5 y 2.3 golpes por segundo (pesado) · escena: Transición rítmica marcada con percusión enérgica y guitarras eléctricas",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5416",
-      "color2": "#ffc840",
+      "color": "#19458d",
+      "color2": "#e0482b",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -251,10 +276,10 @@
       "inicio": 86.1,
       "fin": 99.3,
       "seccion": "coro",
-      "evidencia": "graves ×1.9, agudos ×1.8, energía ×1.2 y 1.8 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.9, agudos ×1.8, energía ×1.2 y 1.8 golpes por segundo (brillo) · escena: Transición rítmica marcada con percusión enérgica y guitarras eléctricas",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#e0482b",
+      "color2": "#14655b",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -271,10 +296,10 @@
       "inicio": 99.3,
       "fin": 116.8,
       "seccion": "coro 2",
-      "evidencia": "graves ×1.4, agudos ×1.8, energía ×1.2 y 1.4 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.4, agudos ×1.8, energía ×1.2 y 1.4 golpes por segundo (brillo) · escena: Crescendo orquestal ascendente con violines épicos y base sintetizada",
       "sigue": "el pulso del compás",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#ffffff",
+      "color2": "#eb5535",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -291,10 +316,10 @@
       "inicio": 116.8,
       "fin": 129.9,
       "seccion": "coro",
-      "evidencia": "graves ×1.4, agudos ×3.2, energía ×1.9 y 0.8 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.4, agudos ×3.2, energía ×1.9 y 0.8 golpes por segundo (brillo) · escena: Gran clímax instrumental con fanfarria triunfal y guitarra solista sobre el visualizer",
       "sigue": "el pulso del compás",
-      "color": "#ffffff",
-      "color2": "#ff7a00",
+      "color": "#208275",
+      "color2": "#e84d2c",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -309,10 +334,10 @@
       "inicio": 129.9,
       "fin": 138.7,
       "seccion": "coro",
-      "evidencia": "graves ×1.4, agudos ×2.5, energía ×1.4 y 1 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.4, agudos ×2.5, energía ×1.4 y 1 golpes por segundo (brillo) · escena: Gran clímax instrumental con fanfarria triunfal y guitarra solista sobre el visualizer",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#e84d2c",
+      "color2": "#208275",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -327,10 +352,10 @@
       "inicio": 138.7,
       "fin": 148.9,
       "seccion": "coro final",
-      "evidencia": "graves ×1.7, agudos ×2.3, energía ×1.4 y 1 golpes por segundo (brillo)",
+      "evidencia": "graves ×1.7, agudos ×2.3, energía ×1.4 y 1 golpes por segundo (brillo) · escena: Plenitud melódica y percusión cinematográfica con Suga en pose introspectiva",
       "sigue": "el pulso del compás",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#166b60",
+      "color2": "#df4729",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -348,10 +373,10 @@
       "inicio": 148.9,
       "fin": 156.2,
       "seccion": "verso",
-      "evidencia": "graves ×2.1, agudos ×2.5, energía ×1.5 y 1.9 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.1, agudos ×2.5, energía ×1.5 y 1.9 golpes por segundo (pesado) · escena: Plenitud melódica y percusión cinematográfica con Suga en pose introspectiva",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff5a1e",
-      "color2": "#ffd000",
+      "color": "#df4729",
+      "color2": "#174086",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -369,10 +394,10 @@
       "inicio": 156.2,
       "fin": 163.5,
       "seccion": "verso",
-      "evidencia": "graves ×0.7, agudos ×0.8, energía ×0.6 y 0.4 golpes por segundo (suave)",
+      "evidencia": "graves ×0.7, agudos ×0.8, energía ×0.6 y 0.4 golpes por segundo (suave) · escena: Descenso instrumental a piano suave y locución de cierre sobre fondo verde azulado",
       "sigue": "el pulso del compás",
-      "color": "#8a2be2",
-      "color2": "#04ffcd",
+      "color": "#123c77",
+      "color2": "#e67858",
       "brillo": 0.35,
       "brilloFin": 0.5,
       "transicion": "fundido",
@@ -387,10 +412,10 @@
       "inicio": 163.5,
       "fin": 176.6,
       "seccion": "verso",
-      "evidencia": "graves ×0.8, agudos ×1.2, energía ×0.9 y 0.5 golpes por segundo (medio)",
+      "evidencia": "graves ×0.8, agudos ×1.2, energía ×0.9 y 0.5 golpes por segundo (medio) · escena: Descenso instrumental a piano suave y locución de cierre sobre fondo verde azulado",
       "sigue": "el pulso del compás",
-      "color": "#04ffcd",
-      "color2": "#8a2be2",
+      "color": "#e67858",
+      "color2": "#176b61",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -405,9 +430,9 @@
       "inicio": 176.6,
       "fin": 183,
       "seccion": "final",
-      "evidencia": "graves ×0, agudos ×0, energía ×0 y 0 golpes por segundo (final)",
+      "evidencia": "graves ×0, agudos ×0, energía ×0 y 0 golpes por segundo (final) · escena: Eco final desvaneciéndose en calma con la imagen serena de Suga",
       "sigue": "el pulso del compás",
-      "color": "#04ffcd",
+      "color": "#11544b",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

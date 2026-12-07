@@ -7,7 +7,7 @@
   "primerTiempo": 0.68,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: esperanza, calidez y nostalgia reconfortante frente a la adversidad",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,79 +15,79 @@
   },
   "paleta": [
     {
-      "nombre": "#4b1a8a",
-      "hex": "#4b1a8a",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#23c8ff",
-      "hex": "#23c8ff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff7044",
-      "hex": "#ff7044",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#8a2be2",
-      "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff8533",
-      "hex": "#ff8533",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffc840",
       "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffa842",
-      "hex": "#ffa842",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#2d3748",
+      "hex": "#2d3748",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#45ffd7",
-      "hex": "#45ffd7",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#c8102e",
-      "hex": "#c8102e",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#4a5568",
+      "hex": "#4a5568",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffd000",
       "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#18bfff",
-      "hex": "#18bfff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#374151",
+      "hex": "#374151",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#c5a059",
+      "hex": "#c5a059",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#8c6d46",
+      "hex": "#8c6d46",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#4b0082",
+      "hex": "#4b0082",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#2e8b57",
+      "hex": "#2e8b57",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#1e3a8a",
+      "hex": "#1e3a8a",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#6d28d9",
+      "hex": "#6d28d9",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff6695",
-      "hex": "#ff6695",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#8a2be2",
+      "hex": "#8a2be2",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#23c8ff",
+      "hex": "#23c8ff",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -95,10 +95,10 @@
       "inicio": 0,
       "fin": 6.9,
       "seccion": "intro",
-      "evidencia": "graves ×0.5, agudos ×0.4, energía ×0.3 y 0.4 golpes por segundo (intro)",
+      "evidencia": "graves ×0.5, agudos ×0.4, energía ×0.3 y 0.4 golpes por segundo (intro) · escena: Intro del logo Big Hit en fondo blanco minimalista",
       "sigue": "el pulso del compás",
-      "color": "#4b1a8a",
-      "color2": "#23c8ff",
+      "color": "#ffffff",
+      "color2": "#ffffff",
       "brillo": 0.25,
       "brilloFin": 0.45,
       "transicion": "fundido",
@@ -131,10 +131,10 @@
       "inicio": 9.2,
       "fin": 15.5,
       "seccion": "verso",
-      "evidencia": "graves ×1.7, agudos ×1.1, energía ×1 y 1.4 golpes por segundo (medio)",
+      "evidencia": "graves ×1.7, agudos ×1.1, energía ×1 y 1.4 golpes por segundo (medio) · escena: V conduciendo con mascarilla por la ciudad, tono melancólico",
       "sigue": "el pulso del compás",
-      "color": "#23c8ff",
-      "color2": "#ff1f51",
+      "color": "#ffc840",
+      "color2": "#ffffff",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -152,9 +152,9 @@
       "inicio": 15.5,
       "fin": 30.4,
       "seccion": "verso",
-      "evidencia": "graves ×3.4, agudos ×2.4, energía ×1.8 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.4, agudos ×2.4, energía ×1.8 y 2.2 golpes por segundo (pesado) · escena: Jungkook mirando melancólico a través del ventanal de la habitación",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff7044",
+      "color": "#2d3748",
       "color2": "#ffffff",
       "brillo": 0.75,
       "brilloFin": 0.85,
@@ -176,10 +176,10 @@
       "inicio": 30.4,
       "fin": 69,
       "seccion": "verso",
-      "evidencia": "graves ×1.8, agudos ×1.6, energía ×1.1 y 1.7 golpes por segundo (medio)",
+      "evidencia": "graves ×1.8, agudos ×1.6, energía ×1.1 y 1.7 golpes por segundo (medio) · escena: RM apoyado en la baranda observando el cielo junto a su bicicleta",
       "sigue": "el pulso del compás",
-      "color": "#ff7044",
-      "color2": "#8a2be2",
+      "color": "#ffffff",
+      "color2": "#4a5568",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -196,10 +196,10 @@
       "inicio": 69,
       "fin": 80.9,
       "seccion": "verso",
-      "evidencia": "graves ×1.3, agudos ×1.2, energía ×0.9 y 1 golpes por segundo (medio)",
+      "evidencia": "graves ×1.3, agudos ×1.2, energía ×0.9 y 1 golpes por segundo (medio) · escena: Coche cruzando un túnel y V reflejado en el espejo retrovisor",
       "sigue": "el pulso del compás",
-      "color": "#ff8533",
-      "color2": "#ffc840",
+      "color": "#ffffff",
+      "color2": "#ffd000",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -217,10 +217,10 @@
       "inicio": 80.9,
       "fin": 92.8,
       "seccion": "verso",
-      "evidencia": "graves ×1.5, agudos ×1.7, energía ×1.1 y 1.1 golpes por segundo (medio)",
+      "evidencia": "graves ×1.5, agudos ×1.7, energía ×1.1 y 1.1 golpes por segundo (medio) · escena: Los miembros viajando juntos en la camioneta sonriendo y conversando",
       "sigue": "el pulso del compás",
-      "color": "#ffa842",
-      "color2": "#ff1f51",
+      "color": "#374151",
+      "color2": "#ffffff",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -239,10 +239,10 @@
       "inicio": 92.8,
       "fin": 104.7,
       "seccion": "verso",
-      "evidencia": "graves ×1.8, agudos ×1.3, energía ×1.1 y 1.9 golpes por segundo (medio)",
+      "evidencia": "graves ×1.8, agudos ×1.3, energía ×1.1 y 1.9 golpes por segundo (medio) · escena: Primer estribillo en el salón intercalado con recuerdos cálidos en el campo",
       "sigue": "el pulso del compás",
-      "color": "#ff8533",
-      "color2": "#8a2be2",
+      "color": "#c5a059",
+      "color2": "#8c6d46",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -259,10 +259,10 @@
       "inicio": 104.7,
       "fin": 119.5,
       "seccion": "verso",
-      "evidencia": "graves ×1.2, agudos ×1.3, energía ×1 y 1.2 golpes por segundo (medio)",
+      "evidencia": "graves ×1.2, agudos ×1.3, energía ×1 y 1.2 golpes por segundo (medio) · escena: Primer estribillo en el salón intercalado con recuerdos cálidos en el campo",
       "sigue": "el pulso del compás",
-      "color": "#45ffd7",
-      "color2": "#ffc840",
+      "color": "#8c6d46",
+      "color2": "#c5a059",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -277,10 +277,10 @@
       "inicio": 119.5,
       "fin": 131.4,
       "seccion": "verso",
-      "evidencia": "graves ×2.3, agudos ×1.3, energía ×1.1 y 1.8 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.3, agudos ×1.3, energía ×1.1 y 1.8 golpes por segundo (pesado) · escena: Suga y J-Hope cantando cómodos en la cama rodeados por el resto",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#c8102e",
-      "color2": "#ffc840",
+      "color": "#4b0082",
+      "color2": "#2e8b57",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",
@@ -299,10 +299,10 @@
       "inicio": 131.4,
       "fin": 140.3,
       "seccion": "coro",
-      "evidencia": "graves ×2, agudos ×1.7, energía ×1.2 y 1.9 golpes por segundo (brillo)",
+      "evidencia": "graves ×2, agudos ×1.7, energía ×1.2 y 1.9 golpes por segundo (brillo) · escena: Suga y J-Hope cantando cómodos en la cama rodeados por el resto",
       "sigue": "el pulso del compás",
-      "color": "#ffd000",
-      "color2": "#ffffff",
+      "color": "#ffffff",
+      "color2": "#2e8b57",
       "brillo": 1,
       "brilloFin": 1,
       "transicion": "corte",
@@ -319,10 +319,10 @@
       "inicio": 140.3,
       "fin": 163.5,
       "seccion": "verso",
-      "evidencia": "graves ×1.2, agudos ×1.4, energía ×1 y 1.1 golpes por segundo (medio)",
+      "evidencia": "graves ×1.2, agudos ×1.4, energía ×1 y 1.1 golpes por segundo (medio) · escena: Jin cantando en primer plano mientras los demás duermen a su alrededor",
       "sigue": "el pulso del compás",
-      "color": "#18bfff",
-      "color2": "#ff1f51",
+      "color": "#1e3a8a",
+      "color2": "#6d28d9",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -375,9 +375,9 @@
       "inicio": 176,
       "fin": 187.9,
       "seccion": "verso",
-      "evidencia": "graves ×3.8, agudos ×3, energía ×2.3 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.8, agudos ×3, energía ×2.3 y 2.1 golpes por segundo (pesado) · escena: BTS cantando vestidos de blanco en un escenario vacío ante butacas iluminadas",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff6695",
+      "color": "#ffffff",
       "color2": "#ffd000",
       "brillo": 0.75,
       "brilloFin": 0.85,
@@ -398,10 +398,10 @@
       "inicio": 187.9,
       "fin": 202.7,
       "seccion": "verso",
-      "evidencia": "graves ×1.5, agudos ×1.2, energía ×1 y 1.6 golpes por segundo (medio)",
+      "evidencia": "graves ×1.5, agudos ×1.2, energía ×1 y 1.6 golpes por segundo (medio) · escena: BTS cantando vestidos de blanco en un escenario vacío ante butacas iluminadas",
       "sigue": "el pulso del compás",
-      "color": "#ff7044",
-      "color2": "#8a2be2",
+      "color": "#8a2be2",
+      "color2": "#ffffff",
       "brillo": 0.5,
       "brilloFin": 0.6,
       "transicion": "corte",
@@ -416,10 +416,10 @@
       "inicio": 202.7,
       "fin": 220.6,
       "seccion": "verso",
-      "evidencia": "graves ×2.3, agudos ×1.1, energía ×0.9 y 1.7 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.3, agudos ×1.1, energía ×0.9 y 1.7 golpes por segundo (pesado) · escena: BTS cantando vestidos de blanco en un escenario vacío ante butacas iluminadas",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#ffffff",
+      "color2": "#ff7a00",
       "brillo": 0.75,
       "brilloFin": 0.85,
       "transicion": "corte",

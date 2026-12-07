@@ -1,0 +1,155 @@
+{
+  "song": "black-swan-dance-practice",
+  "yt": "fTS1jAhWPbw",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 204,
+  "aura": "danza contemporánea dramática, elegancia introspectiva y tensión artística",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 13,
+      "escena": "Introducción instrumental con cuerdas, BTS en formación inicial sobre el suelo de la sala de práctica",
+      "ambiente": "drama",
+      "colores": [
+        "#111111",
+        "#e5e5e5"
+      ]
+    },
+    {
+      "inicio": 13,
+      "fin": 26.5,
+      "escena": "Entra la base rítmica de trap, Jungkook inicia en el centro con movimientos potentes",
+      "ambiente": "fuerza",
+      "colores": [
+        "#111111",
+        "#b91c1c",
+        "#f3f4f6"
+      ]
+    },
+    {
+      "inicio": 26.5,
+      "fin": 40,
+      "escena": "Suga y Jungkook bailando en dúo coordinado con desplazamientos fluidos",
+      "ambiente": "tension",
+      "colores": [
+        "#18181b",
+        "#ffffff",
+        "#b91c1c"
+      ]
+    },
+    {
+      "inicio": 40,
+      "fin": 59.5,
+      "escena": "RM en el centro seguido de V con movimientos expresivos y teatrales",
+      "ambiente": "melancolia",
+      "colores": [
+        "#18181b",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 59.5,
+      "fin": 78.5,
+      "escena": "Precoro con Jimin y el grupo abriendo la formación en abanico",
+      "ambiente": "emocion",
+      "colores": [
+        "#111111",
+        "#f4f4f5"
+      ]
+    },
+    {
+      "inicio": 78.5,
+      "fin": 91.5,
+      "escena": "Estribillo principal con coreografía grupal intensa y sincronizada",
+      "ambiente": "climax",
+      "colores": [
+        "#09090b",
+        "#dc2626",
+        "#fafafa"
+      ]
+    },
+    {
+      "inicio": 91.5,
+      "fin": 104.5,
+      "escena": "Hook instrumental y movimientos de alas emulando un cisne",
+      "ambiente": "fuerza",
+      "colores": [
+        "#18181b",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 104.5,
+      "fin": 127,
+      "escena": "Segundo verso con Jimin deslizándose por el suelo y solos alternados",
+      "ambiente": "melancolia",
+      "colores": [
+        "#111111",
+        "#e4e4e7"
+      ]
+    },
+    {
+      "inicio": 127,
+      "fin": 137.5,
+      "escena": "Interacción entre Jimin y Jungkook con giros contemporáneos",
+      "ambiente": "tension",
+      "colores": [
+        "#18181b",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 137.5,
+      "fin": 157,
+      "escena": "Segundo estribillo con Jin y el grupo ejecutando pasos potentes de danza contemporánea",
+      "ambiente": "climax",
+      "colores": [
+        "#0a0a0a",
+        "#dc2626",
+        "#f4f4f5"
+      ]
+    },
+    {
+      "inicio": 157,
+      "fin": 170,
+      "escena": "Transición rítmica con patadas sincronizadas y desplazamientos rápidos",
+      "ambiente": "fuerza",
+      "colores": [
+        "#111111",
+        "#f5f5f5"
+      ]
+    },
+    {
+      "inicio": 170,
+      "fin": 183,
+      "escena": "Clímax final de la coreografía con saltos y energía desbordante",
+      "ambiente": "climax",
+      "colores": [
+        "#0a0a0a",
+        "#ef4444",
+        "#fafafa"
+      ]
+    },
+    {
+      "inicio": 183,
+      "fin": 197,
+      "escena": "Outro con violines donde el grupo vuelve a alinearse en la pose escultórica",
+      "ambiente": "drama",
+      "colores": [
+        "#111111",
+        "#d4d4d8"
+      ]
+    },
+    {
+      "inicio": 197,
+      "fin": 204,
+      "escena": "Cierre en silencio con pose final estática y fundido a negro",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#52525b"
+      ]
+    }
+  ]
+}

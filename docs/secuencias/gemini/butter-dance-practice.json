@@ -1,0 +1,142 @@
+{
+  "song": "butter-dance-practice",
+  "yt": "ujf3iJoWgrM",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 171,
+  "aura": "ritmo pop funk vibrante, frescura contagiosa, precisión coreográfica impecable y carisma arrollador",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 13,
+      "escena": "Sala de prácticas con piso de madera y paredes oscuras; entrada relajada y comienzo del groove por Jungkook",
+      "ambiente": "alegria",
+      "colores": [
+        "#1B1B1D",
+        "#8C5437",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 13,
+      "fin": 22,
+      "escena": "V lidera el verso con gorro amarillo y pantalón verde mientras el grupo acompaña con pasos fluidos",
+      "ambiente": "alegria",
+      "colores": [
+        "#E5B232",
+        "#2E6B47",
+        "#8C5437"
+      ]
+    },
+    {
+      "inicio": 22,
+      "fin": 30.5,
+      "escena": "Precoro con Jin al centro y formación sincronizada en forma de arco",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#3B75C4",
+        "#8C5437"
+      ]
+    },
+    {
+      "inicio": 30.5,
+      "fin": 48,
+      "escena": "Primer estribillo con pasos laterales y cadencia pop de alta precisión",
+      "ambiente": "fiesta",
+      "colores": [
+        "#3B75C4",
+        "#C65839",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 48,
+      "fin": 65,
+      "escena": "Segundo verso con juego de relevos entre Jimin, Jungkook y Suga",
+      "ambiente": "alegria",
+      "colores": [
+        "#E5B232",
+        "#FFFFFF",
+        "#8C5437"
+      ]
+    },
+    {
+      "inicio": 65,
+      "fin": 74,
+      "escena": "Segundo precoro con formación de espejo y transición suave hacia el estribillo",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#3B75C4",
+        "#8C5437"
+      ]
+    },
+    {
+      "inicio": 74,
+      "fin": 92,
+      "escena": "Segundo estribillo dinámico con juego coordinado de brazos y giros",
+      "ambiente": "fiesta",
+      "colores": [
+        "#3B75C4",
+        "#C65839",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 92,
+      "fin": 109,
+      "escena": "Dance break potente guiado primero por J-Hope y luego por Jimin con movimientos rítmicos y marcados",
+      "ambiente": "fuerza",
+      "colores": [
+        "#C65839",
+        "#3B75C4",
+        "#8C5437"
+      ]
+    },
+    {
+      "inicio": 109,
+      "fin": 126,
+      "escena": "Sección de rap liderada por RM y Suga mientras los demás forman la palabra ARMY",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#8C5437",
+        "#3B75C4"
+      ]
+    },
+    {
+      "inicio": 126,
+      "fin": 143.5,
+      "escena": "Estribillo culminante a máxima velocidad y energía colectiva",
+      "ambiente": "fiesta",
+      "colores": [
+        "#3B75C4",
+        "#C65839",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 143.5,
+      "fin": 162,
+      "escena": "Outro explosivo con coreografía libre y enérgica hasta el remate",
+      "ambiente": "climax",
+      "colores": [
+        "#C65839",
+        "#E5B232",
+        "#3B75C4"
+      ]
+    },
+    {
+      "inicio": 162,
+      "fin": 171,
+      "escena": "Pose final congelada en la sala y cierre con el logo de Big Hit Music sobre fondo negro",
+      "ambiente": "calma",
+      "colores": [
+        "#111111",
+        "#8C5437",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

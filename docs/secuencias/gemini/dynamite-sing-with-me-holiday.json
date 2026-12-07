@@ -1,0 +1,164 @@
+{
+  "song": "dynamite-sing-with-me-holiday",
+  "yt": "y8pTFwksO7s",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 219,
+  "aura": "Celebración navideña acogedora, festiva y divertida al ritmo de pop disco",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 5.5,
+      "escena": "Primer plano de adornos dorados en el árbol de Navidad, tocadiscos vintage y luces cálidas.",
+      "ambiente": "calma",
+      "colores": [
+        "#d4af37",
+        "#1a2f1a",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 5.5,
+      "fin": 21.5,
+      "escena": "Los miembros aparecen en parejas con palos de selfie frente al gran árbol de Navidad.",
+      "ambiente": "alegria",
+      "colores": [
+        "#c68a4c",
+        "#b32d2e",
+        "#f5e6c8"
+      ]
+    },
+    {
+      "inicio": 21.5,
+      "fin": 39,
+      "escena": "Jimin y Jungkook cantan el primer verso vistiendo cárdigans navideños con luces de fondo.",
+      "ambiente": "alegria",
+      "colores": [
+        "#a71d2a",
+        "#f7f1e1",
+        "#1e2d1a"
+      ]
+    },
+    {
+      "inicio": 39,
+      "fin": 55.5,
+      "escena": "Jin, RM, J-Hope y V se turnan frente a la cámara con atuendos festivos y renos decorativos.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#d9a74a",
+        "#8c2626",
+        "#f4e8cf"
+      ]
+    },
+    {
+      "inicio": 55.5,
+      "fin": 70.5,
+      "escena": "Primer estribillo con plano general del salón navideño y pantalla dividida en cuatro tomas.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e5b85d",
+        "#ab282e",
+        "#1a1b24"
+      ]
+    },
+    {
+      "inicio": 70.5,
+      "fin": 89,
+      "escena": "V y J-Hope bailan sonrientes sosteniendo el selfie stick, seguido de RM junto a regalos dorados.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#c89456",
+        "#2d3b2d",
+        "#f2dec4"
+      ]
+    },
+    {
+      "inicio": 89,
+      "fin": 105,
+      "escena": "Pantalla dividida con todos cantando a coro y Jungkook con Jimin grabando su selfie video.",
+      "ambiente": "alegria",
+      "colores": [
+        "#a72228",
+        "#e8be6b",
+        "#1d201e"
+      ]
+    },
+    {
+      "inicio": 105,
+      "fin": 122.5,
+      "escena": "Segundo estribillo dinámico en pantalla cuádruple con gestos festivos y luces centelleantes.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#c92a2a",
+        "#dfb15b",
+        "#18241b"
+      ]
+    },
+    {
+      "inicio": 122.5,
+      "fin": 138.5,
+      "escena": "Sección rítmica con juegos de manos entre Jimin y Jungkook, y Jin junto a RM sonriendo a cámara.",
+      "ambiente": "alegria",
+      "colores": [
+        "#b82626",
+        "#efd69d",
+        "#273822"
+      ]
+    },
+    {
+      "inicio": 138.5,
+      "fin": 156,
+      "escena": "J-Hope, V y Jin hacen muecas y guiños frente al selfie stick en un ambiente alegre y distendido.",
+      "ambiente": "alegria",
+      "colores": [
+        "#d6a04d",
+        "#9e2329",
+        "#f7ede2"
+      ]
+    },
+    {
+      "inicio": 156,
+      "fin": 173,
+      "escena": "Puente melódico suave con Jungkook y Jimin cantando, volviendo al plano general del salón decorado.",
+      "ambiente": "emocion",
+      "colores": [
+        "#ab232b",
+        "#ebd59b",
+        "#1e281b"
+      ]
+    },
+    {
+      "inicio": 173,
+      "fin": 190.5,
+      "escena": "Estribillo culminante en pantalla dividida y selfie grupal muy divertido y caótico con confeti.",
+      "ambiente": "climax",
+      "colores": [
+        "#dfa842",
+        "#b81d24",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 190.5,
+      "fin": 209,
+      "escena": "Todos los miembros reunidos frente al gran árbol de Navidad cantando, bailando y riendo juntos.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#d4a34b",
+        "#b3282b",
+        "#253322"
+      ]
+    },
+    {
+      "inicio": 209,
+      "fin": 219,
+      "escena": "Despedida alzando los brazos frente al árbol iluminado y fundido a negro con el logo final.",
+      "ambiente": "calma",
+      "colores": [
+        "#d4af37",
+        "#111111",
+        "#ffffff"
+      ]
+    }
+  ]
+}

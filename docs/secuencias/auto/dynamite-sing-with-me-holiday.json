@@ -7,7 +7,7 @@
   "primerTiempo": 0.15,
   "verificacion": {
     "audio": "Escuchado completo desde el reproductor oficial (graves, agudos y golpes medidos cada ~23 ms, sin grabar audio); tempo por autocorrelación; fronteras por cambios de energía; acentos en golpes de bajo reales.",
-    "imagen": "Colores del análisis cuadro a cuadro del MV en cada momento, con preferencia por blanco, amarillo, naranja, rojo y morado.",
+    "imagen": "Colores por momento según Gemini (gemini-3.8-flash); aura: Celebración navideña acogedora, festiva y divertida al ritmo de pop disco",
     "confianza": "media",
     "dudas": [
       "Los nombres de sección se deducen del sonido (no de la letra)."
@@ -15,84 +15,114 @@
   },
   "paleta": [
     {
-      "nombre": "#4b1a8a",
-      "hex": "#4b1a8a",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff8243",
-      "hex": "#ff8243",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#8a2be2",
-      "hex": "#8a2be2",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#b388ff",
-      "hex": "#b388ff",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
-      "nombre": "#ff7840",
-      "hex": "#ff7840",
-      "de": "paleta del MV y preferencia de la usuaria"
-    },
-    {
       "nombre": "#ffffff",
       "hex": "#ffffff",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d4af37",
+      "hex": "#d4af37",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#c68a4c",
+      "hex": "#c68a4c",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#a71d2a",
+      "hex": "#a71d2a",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ff7a00",
       "hex": "#ff7a00",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
       "nombre": "#ffd000",
       "hex": "#ffd000",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ffc840",
-      "hex": "#ffc840",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#d9a74a",
+      "hex": "#d9a74a",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff1f51",
-      "hex": "#ff1f51",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#8c2626",
+      "hex": "#8c2626",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff8345",
-      "hex": "#ff8345",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e5b85d",
+      "hex": "#e5b85d",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff7f42",
-      "hex": "#ff7f42",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#ab282e",
+      "hex": "#ab282e",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff7d43",
-      "hex": "#ff7d43",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#e8be6b",
+      "hex": "#e8be6b",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff7e44",
-      "hex": "#ff7e44",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#a72228",
+      "hex": "#a72228",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff793f",
-      "hex": "#ff793f",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#c92a2a",
+      "hex": "#c92a2a",
+      "de": "colores del MV según Gemini, por momento"
     },
     {
-      "nombre": "#ff8743",
-      "hex": "#ff8743",
-      "de": "paleta del MV y preferencia de la usuaria"
+      "nombre": "#dfb15b",
+      "hex": "#dfb15b",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#b82626",
+      "hex": "#b82626",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#efd69d",
+      "hex": "#efd69d",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d6a04d",
+      "hex": "#d6a04d",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#9e2329",
+      "hex": "#9e2329",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#b81d24",
+      "hex": "#b81d24",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#dfa842",
+      "hex": "#dfa842",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#b3282b",
+      "hex": "#b3282b",
+      "de": "colores del MV según Gemini, por momento"
+    },
+    {
+      "nombre": "#d4a34b",
+      "hex": "#d4a34b",
+      "de": "colores del MV según Gemini, por momento"
     }
   ],
   "tramos": [
@@ -100,10 +130,10 @@
       "inicio": 0,
       "fin": 3.5,
       "seccion": "intro",
-      "evidencia": "graves ×0, agudos ×1.4, energía ×0.6 y 0 golpes por segundo (intro)",
+      "evidencia": "graves ×0, agudos ×1.4, energía ×0.6 y 0 golpes por segundo (intro) · escena: Primer plano de adornos dorados en el árbol de Navidad, tocadiscos vintage y luces cálidas.",
       "sigue": "el pulso del compás",
-      "color": "#4b1a8a",
-      "color2": "#ff8243",
+      "color": "#ffffff",
+      "color2": "#d4af37",
       "brillo": 0.25,
       "brilloFin": 0.45,
       "transicion": "fundido",
@@ -136,10 +166,10 @@
       "inicio": 5.5,
       "fin": 6.6,
       "seccion": "verso",
-      "evidencia": "graves ×1, agudos ×0.8, energía ×0.5 y 1.8 golpes por segundo (suave)",
+      "evidencia": "graves ×1, agudos ×0.8, energía ×0.5 y 1.8 golpes por segundo (suave) · escena: Los miembros aparecen en parejas con palos de selfie frente al gran árbol de Navidad.",
       "sigue": "el pulso del compás",
-      "color": "#8a2be2",
-      "color2": "#ff8243",
+      "color": "#c68a4c",
+      "color2": "#ffffff",
       "brillo": 0.35,
       "brilloFin": 0.5,
       "transicion": "fundido",
@@ -154,10 +184,10 @@
       "inicio": 6.6,
       "fin": 19.4,
       "seccion": "verso",
-      "evidencia": "graves ×1.1, agudos ×0.6, energía ×0.5 y 0.9 golpes por segundo (suave)",
+      "evidencia": "graves ×1.1, agudos ×0.6, energía ×0.5 y 0.9 golpes por segundo (suave) · escena: Los miembros aparecen en parejas con palos de selfie frente al gran árbol de Navidad.",
       "sigue": "el pulso del compás",
-      "color": "#b388ff",
-      "color2": "#ff8243",
+      "color": "#ffffff",
+      "color2": "#c68a4c",
       "brillo": 0.35,
       "brilloFin": 0.5,
       "transicion": "fundido",
@@ -172,9 +202,9 @@
       "inicio": 19.4,
       "fin": 30.1,
       "seccion": "verso",
-      "evidencia": "graves ×2.2, agudos ×1.4, energía ×1.1 y 1.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.2, agudos ×1.4, energía ×1.1 y 1.1 golpes por segundo (pesado) · escena: Jimin y Jungkook cantan el primer verso vistiendo cárdigans navideños con luces de fondo.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff7840",
+      "color": "#a71d2a",
       "color2": "#ffffff",
       "brillo": 0.86,
       "brilloFin": 0.95,
@@ -215,10 +245,10 @@
       "inicio": 38.6,
       "fin": 47.1,
       "seccion": "verso",
-      "evidencia": "graves ×4.5, agudos ×1.9, energía ×1.4 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×4.5, agudos ×1.9, energía ×1.4 y 2 golpes por segundo (pesado) · escena: Jin, RM, J-Hope y V se turnan frente a la cámara con atuendos festivos y renos decorativos.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff7840",
-      "color2": "#ffc840",
+      "color": "#d9a74a",
+      "color2": "#8c2626",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -246,10 +276,10 @@
       "inicio": 47.1,
       "fin": 55.7,
       "seccion": "verso",
-      "evidencia": "graves ×4, agudos ×1.5, energía ×1.2 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×4, agudos ×1.5, energía ×1.2 y 2.2 golpes por segundo (pesado) · escena: Jin, RM, J-Hope y V se turnan frente a la cámara con atuendos festivos y renos decorativos.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff7840",
-      "color2": "#ffd000",
+      "color": "#8c2626",
+      "color2": "#d9a74a",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -277,10 +307,10 @@
       "inicio": 55.7,
       "fin": 62.1,
       "seccion": "verso",
-      "evidencia": "graves ×4, agudos ×1.6, energía ×1.3 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×4, agudos ×1.6, energía ×1.3 y 2 golpes por segundo (pesado) · escena: Primer estribillo con plano general del salón navideño y pantalla dividida en cuatro tomas.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#e5b85d",
+      "color2": "#ab282e",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -305,10 +335,10 @@
       "inicio": 62.1,
       "fin": 72.8,
       "seccion": "verso",
-      "evidencia": "graves ×3.3, agudos ×1.4, energía ×1.2 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.3, agudos ×1.4, energía ×1.2 y 2.1 golpes por segundo (pesado) · escena: Primer estribillo con plano general del salón navideño y pantalla dividida en cuatro tomas.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff8345",
-      "color2": "#ffc840",
+      "color": "#ab282e",
+      "color2": "#e5b85d",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -355,10 +385,10 @@
       "inicio": 89.9,
       "fin": 104.8,
       "seccion": "verso",
-      "evidencia": "graves ×4.9, agudos ×1.6, energía ×1.4 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×4.9, agudos ×1.6, energía ×1.4 y 2 golpes por segundo (pesado) · escena: Pantalla dividida con todos cantando a coro y Jungkook con Jimin grabando su selfie video.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff7f42",
-      "color2": "#ffd000",
+      "color": "#e8be6b",
+      "color2": "#a72228",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -396,10 +426,10 @@
       "inicio": 104.8,
       "fin": 113.3,
       "seccion": "verso",
-      "evidencia": "graves ×4.7, agudos ×1.9, energía ×1.5 y 2.2 golpes por segundo (pesado)",
+      "evidencia": "graves ×4.7, agudos ×1.9, energía ×1.5 y 2.2 golpes por segundo (pesado) · escena: Segundo estribillo dinámico en pantalla cuádruple con gestos festivos y luces centelleantes.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff7f42",
-      "color2": "#ffffff",
+      "color": "#c92a2a",
+      "color2": "#dfb15b",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -427,10 +457,10 @@
       "inicio": 113.3,
       "fin": 121.9,
       "seccion": "verso",
-      "evidencia": "graves ×3.8, agudos ×1.5, energía ×1.3 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.8, agudos ×1.5, energía ×1.3 y 2.1 golpes por segundo (pesado) · escena: Segundo estribillo dinámico en pantalla cuádruple con gestos festivos y luces centelleantes.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#dfb15b",
+      "color2": "#c92a2a",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -458,10 +488,10 @@
       "inicio": 121.9,
       "fin": 141.1,
       "seccion": "verso",
-      "evidencia": "graves ×4.1, agudos ×1.4, energía ×1.2 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×4.1, agudos ×1.4, energía ×1.2 y 2.1 golpes por segundo (pesado) · escena: Sección rítmica con juegos de manos entre Jimin y Jungkook, y Jin junto a RM sonriendo a cámara.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff7d43",
-      "color2": "#ffd000",
+      "color": "#b82626",
+      "color2": "#efd69d",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -498,10 +528,10 @@
       "inicio": 141.1,
       "fin": 158.2,
       "seccion": "verso",
-      "evidencia": "graves ×2.2, agudos ×1, energía ×0.9 y 2 golpes por segundo (pesado)",
+      "evidencia": "graves ×2.2, agudos ×1, energía ×0.9 y 2 golpes por segundo (pesado) · escena: J-Hope, V y Jin hacen muecas y guiños frente al selfie stick en un ambiente alegre y distendido.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff7e44",
-      "color2": "#ffffff",
+      "color": "#d6a04d",
+      "color2": "#9e2329",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -556,10 +586,10 @@
       "inicio": 171,
       "fin": 181.7,
       "seccion": "verso",
-      "evidencia": "graves ×3.9, agudos ×1.8, energía ×1.5 y 2.1 golpes por segundo (pesado)",
+      "evidencia": "graves ×3.9, agudos ×1.8, energía ×1.5 y 2.1 golpes por segundo (pesado) · escena: Estribillo culminante en pantalla dividida y selfie grupal muy divertido y caótico con confeti.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff793f",
-      "color2": "#ffc840",
+      "color": "#b81d24",
+      "color2": "#dfa842",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -587,10 +617,10 @@
       "inicio": 181.7,
       "fin": 196.6,
       "seccion": "verso",
-      "evidencia": "graves ×1.5, agudos ×1, energía ×0.9 y 1.3 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.5, agudos ×1, energía ×0.9 y 1.3 golpes por segundo (pesado) · escena: Estribillo culminante en pantalla dividida y selfie grupal muy divertido y caótico con confeti.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ffc840",
-      "color2": "#ff1f51",
+      "color": "#dfa842",
+      "color2": "#b81d24",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -612,10 +642,10 @@
       "inicio": 196.6,
       "fin": 207.3,
       "seccion": "verso",
-      "evidencia": "graves ×1.6, agudos ×1.1, energía ×0.9 y 1.4 golpes por segundo (pesado)",
+      "evidencia": "graves ×1.6, agudos ×1.1, energía ×0.9 y 1.4 golpes por segundo (pesado) · escena: Todos los miembros reunidos frente al gran árbol de Navidad cantando, bailando y riendo juntos.",
       "sigue": "golpes de bombo y retumbones de bajo",
-      "color": "#ff793f",
-      "color2": "#ffffff",
+      "color": "#b3282b",
+      "color2": "#d4a34b",
       "brillo": 0.86,
       "brilloFin": 0.95,
       "transicion": "corte",
@@ -634,9 +664,9 @@
       "inicio": 207.3,
       "fin": 218.9,
       "seccion": "final",
-      "evidencia": "graves ×0.1, agudos ×0, energía ×0 y 0.1 golpes por segundo (final)",
+      "evidencia": "graves ×0.1, agudos ×0, energía ×0 y 0.1 golpes por segundo (final) · escena: Despedida alzando los brazos frente al árbol iluminado y fundido a negro con el logo final.",
       "sigue": "el pulso del compás",
-      "color": "#ff8743",
+      "color": "#d4af37",
       "color2": null,
       "brillo": 0.6,
       "brilloFin": 0,

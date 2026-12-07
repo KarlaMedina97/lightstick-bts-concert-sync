@@ -1,0 +1,142 @@
+{
+  "song": "super-tuna",
+  "yt": "ArHGiOxYwHM",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 131,
+  "aura": "alegría veraniega, comedia trot contagiosa y diversión marina",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 7.8,
+      "escena": "Jin relajándose en la reposera en la playa y colocando el casete en la radio",
+      "ambiente": "calma",
+      "colores": [
+        "#2B88D9",
+        "#F7DC6F",
+        "#F5F5DC"
+      ]
+    },
+    {
+      "inicio": 7.8,
+      "fin": 21,
+      "escena": "Arranca el ritmo trot y Jin baila la divertida coreografía junto a sus bailarines en la arena",
+      "ambiente": "fiesta",
+      "colores": [
+        "#0077BE",
+        "#FFAE19",
+        "#F4E0A5"
+      ]
+    },
+    {
+      "inicio": 21,
+      "fin": 32.5,
+      "escena": "Jin canta expresivo frente al mar y posa con sombrero de paja en la torre de salvavidas",
+      "ambiente": "alegria",
+      "colores": [
+        "#1B6CA8",
+        "#FDC02F",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 32.5,
+      "fin": 44.5,
+      "escena": "Montaje cómico con platos de pescado, Jin cantando bajo el mar y pescando un atún gigante",
+      "ambiente": "fiesta",
+      "colores": [
+        "#E74C3C",
+        "#005C9E",
+        "#D5DBDB"
+      ]
+    },
+    {
+      "inicio": 44.5,
+      "fin": 55.5,
+      "escena": "Jin saborea su trago azul en la reposera y continúa el baile grupal playero",
+      "ambiente": "alegria",
+      "colores": [
+        "#0BB4FF",
+        "#FFAA00",
+        "#F8F9FA"
+      ]
+    },
+    {
+      "inicio": 55.5,
+      "fin": 67.5,
+      "escena": "Estribillo enérgico con Jin cantando con la caña de pescar y saltando en la playa",
+      "ambiente": "climax",
+      "colores": [
+        "#0072BB",
+        "#FFB703",
+        "#E9ECEF"
+      ]
+    },
+    {
+      "inicio": 67.5,
+      "fin": 79,
+      "escena": "Jin corre hacia las olas, pesca un atún de juguete y lo abraza felizmente",
+      "ambiente": "alegria",
+      "colores": [
+        "#2980B9",
+        "#F39C12",
+        "#D2B48C"
+      ]
+    },
+    {
+      "inicio": 79,
+      "fin": 91,
+      "escena": "El atún salta en la arena y Jin se arrodilla dramáticamente para proponerle matrimonio",
+      "ambiente": "drama",
+      "colores": [
+        "#2C3E50",
+        "#E67E22",
+        "#E8DFD8"
+      ]
+    },
+    {
+      "inicio": 91,
+      "fin": 101.5,
+      "escena": "Jin alza su atún como trofeo y retoma la coreografía animada con los bailarines",
+      "ambiente": "fiesta",
+      "colores": [
+        "#0084D1",
+        "#FF9900",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 101.5,
+      "fin": 114,
+      "escena": "Clímax cómico y festivo con Jin gigante sobre el mar y multiplicándose con sus atunes",
+      "ambiente": "climax",
+      "colores": [
+        "#006699",
+        "#FFCC00",
+        "#66CCFF"
+      ]
+    },
+    {
+      "inicio": 114,
+      "fin": 124.5,
+      "escena": "Jin retira el casete del reproductor, mira a la cámara y guiña el ojo",
+      "ambiente": "calma",
+      "colores": [
+        "#1F85DE",
+        "#FF9E1B",
+        "#E5DCC5"
+      ]
+    },
+    {
+      "inicio": 124.5,
+      "fin": 131,
+      "escena": "Placa final celeste con el título Super Tuna en letras rojas",
+      "ambiente": "alegria",
+      "colores": [
+        "#87CEEB",
+        "#C0392B",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}
