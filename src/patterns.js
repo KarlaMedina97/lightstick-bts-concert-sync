@@ -85,6 +85,12 @@ export const SONG_LOOKS = {
   "my-universe": { palette: ["#3a2fd0", "#ff6ad5", "#ffffff"], plan: ["breathe", "sparkle", "wave", "wave", "sparkle", "wave", "ocean", "rainbow", "fadeout"] },
   "the-astronaut": { palette: ["#2a4ab8", "#ffffff", "#8fd3ff"], plan: ["breathe", "sparkle", "ocean", "wave", "sparkle", "wave", "ocean", "wave", "fadeout"] },
   daechwita: { explode: true, palette: ["#c9a227", "#a00000", "#ffffff"], plan: ["breathe", "hit", "pulse", "hit", "pulse", "hit", "flame", "hit", "fadeout"] },
+  // Born Singer (2013, en Proof 2022): carta de rap sobre el debut. Morado de base, blanco cálido y dorado del sueño;
+  // los versos suben (rap) y el cierre vuelve al océano morado. La versión de 2013 hereda el look por prefijo.
+  "born-singer": {
+    rap: true, palette: ["#8a2be2", "#fff2d6", "#ffb84d"], finale: "borahae", source: "propuesta",
+    plan: ["breathe", "pulse", "rise", "hit", "pulse", "hit", "duo", "hit", "fadeout"],
+  },
   seven: { plan: ["breathe", "wave", "pulse", "disco", "wave", "disco", "breathe", "rainbow", "fadeout"] },
   // Era ARIRANG (2026): rojo como base (sin verificar: solo un resumen de prensa de la apertura en Goyang).
   // Hooligan abrió ARIRANG en Goyang 2026: ARMY Bomb rojos, llamas y bengala roja (Nocut). Apertura blanca → rojo.

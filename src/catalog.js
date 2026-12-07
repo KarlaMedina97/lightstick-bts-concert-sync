@@ -518,6 +518,8 @@ export const ALBUMS = [
       { id: "run-bts-dance-practice", title: "Run BTS (Dance Practice)", yt: "aqW4xXUgmno", bpm: 128, energy: "high" },
       { id: "yet-to-come-proof-live", title: "Yet To Come ('Proof' Live)", yt: "RS2zY3VedHc", bpm: 87, energy: "ballad", kind: "concert" },
       { id: "run-bts-busan", title: "Run BTS (Yet To Come in BUSAN)", yt: "Cb70gcTVvYI", bpm: 128, energy: "high", kind: "concert" },
+      { id: "born-singer", title: "Born Singer", yt: "TbjUXK2M5n8", bpm: 90, energy: "mid" },
+      { id: "born-singer-2013", title: "Born Singer (2013)", yt: "2XsP4I9ds4c", bpm: 90, energy: "mid" },
     ],
   },
   {
