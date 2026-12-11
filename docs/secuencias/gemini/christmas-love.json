@@ -1,0 +1,135 @@
+{
+  "song": "christmas-love",
+  "yt": "LDPSNwJPnGY",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "ajustes": [
+    "1 tramo(s) sin duración quitados",
+    "tiempos escalados ×0.73 (terminaba en 270 s, el video dura 198 s)"
+  ],
+  "duracion": 198,
+  "aura": "calidez nostálgica y festiva de navidad, pop brillante y alegre",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 7.5,
+      "escena": "Ilustración de árbol de Navidad con luces de colores y texto Christmas Love de Jimin.",
+      "ambiente": "calma",
+      "colores": [
+        "#1e293b",
+        "#22c55e",
+        "#eab308"
+      ]
+    },
+    {
+      "inicio": 7.5,
+      "fin": 14.5,
+      "escena": "Ilustración del árbol de Navidad con introducción vocal cálida y campanitas.",
+      "ambiente": "alegria",
+      "colores": [
+        "#1e293b",
+        "#eab308",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 14.5,
+      "fin": 29,
+      "escena": "Árbol navideño ilustrado con ritmo pop suave y canto dulce.",
+      "ambiente": "calma",
+      "colores": [
+        "#1e293b",
+        "#22c55e",
+        "#f59e0b"
+      ]
+    },
+    {
+      "inicio": 29,
+      "fin": 43.3,
+      "escena": "Árbol de Navidad festivo con estribillo enérgico y alegre.",
+      "ambiente": "alegria",
+      "colores": [
+        "#eab308",
+        "#ef4444",
+        "#22c55e"
+      ]
+    },
+    {
+      "inicio": 43.3,
+      "fin": 86.9,
+      "escena": "Diseño navideño mientras suena el post-estribillo jubiloso y brillante.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#eab308",
+        "#3b82f6",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 86.9,
+      "fin": 92.8,
+      "escena": "Interludio instrumental con tintineo de campanas y fondo azul oscuro.",
+      "ambiente": "calma",
+      "colores": [
+        "#1e293b",
+        "#22c55e",
+        "#eab308"
+      ]
+    },
+    {
+      "inicio": 92.8,
+      "fin": 107.4,
+      "escena": "Segundo verso con voz emotiva y melodía nostálgica sobre el árbol navideño.",
+      "ambiente": "emocion",
+      "colores": [
+        "#1e293b",
+        "#22c55e",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 107.4,
+      "fin": 151.1,
+      "escena": "Segundo estribillo radiante con espíritu navideño y percusión alegre.",
+      "ambiente": "alegria",
+      "colores": [
+        "#eab308",
+        "#ef4444",
+        "#22c55e"
+      ]
+    },
+    {
+      "inicio": 151.1,
+      "fin": 169.8,
+      "escena": "Puente confesional que va creciendo en intensidad y notas agudas.",
+      "ambiente": "emocion",
+      "colores": [
+        "#1e293b",
+        "#f59e0b",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 169.8,
+      "fin": 184.1,
+      "escena": "Clímax con estribillo final expansivo, coros armoniosos y alegría desbordante.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#eab308",
+        "#ef4444",
+        "#3b82f6"
+      ]
+    },
+    {
+      "inicio": 184.1,
+      "fin": 198,
+      "escena": "Post-coro final celebratorio lleno de energía festiva.",
+      "ambiente": "alegria",
+      "colores": [
+        "#eab308",
+        "#22c55e",
+        "#ffffff"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+  "song": "dynamite-sing-with-me-army",
+  "yt": "e07LQnuHKnI",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 199,
+  "aura": "frescura pop, alegría compartida y euforia colectiva entre BTS y ARMY",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 25.5,
+      "escena": "Mosaico triple de fans cantando el inicio desde sus cuartos y selfie de Jungkook al aire libre",
+      "ambiente": "alegria",
+      "colores": [
+        "#f5f5f5",
+        "#3a6ea5",
+        "#f3c2c2"
+      ]
+    },
+    {
+      "inicio": 25.5,
+      "fin": 42,
+      "escena": "Primer precoro con bailes caseros de ARMY y apariciones de Suga y Jimin con ropa casual",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ffffff",
+        "#ffd166",
+        "#118ab2"
+      ]
+    },
+    {
+      "inicio": 42,
+      "fin": 60,
+      "escena": "Primer estribillo enérgico con fans bailando y Jin cantando alegre con su palo selfie",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ff70a6",
+        "#70d6ff",
+        "#f8f9fa"
+      ]
+    },
+    {
+      "inicio": 60,
+      "fin": 76.5,
+      "escena": "Segundo verso con fans bailando en sus dormitorios y clip de V con sudadera deportiva",
+      "ambiente": "alegria",
+      "colores": [
+        "#a8dadc",
+        "#f1faee",
+        "#1d3557"
+      ]
+    },
+    {
+      "inicio": 76.5,
+      "fin": 92.5,
+      "escena": "Precoro rítmico con coreografías de fans y RM bailando en la calle con gafas de sol",
+      "ambiente": "fiesta",
+      "colores": [
+        "#c8b6ff",
+        "#ffd166",
+        "#06d6a0"
+      ]
+    },
+    {
+      "inicio": 92.5,
+      "fin": 110,
+      "escena": "Segundo estribillo con fans cantando en coches, habitaciones y exteriores llenos de luz",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ff006e",
+        "#80ed99",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 110,
+      "fin": 126.5,
+      "escena": "Transición rítmica con pasos coordinados y aparición de J-Hope transmitiendo pura energía",
+      "ambiente": "fuerza",
+      "colores": [
+        "#8338ec",
+        "#fb5607",
+        "#f7f7f7"
+      ]
+    },
+    {
+      "inicio": 126.5,
+      "fin": 143,
+      "escena": "Fans bailando en la calle y cuartos con filtros coloridos y carteles de BTS",
+      "ambiente": "alegria",
+      "colores": [
+        "#4a90e2",
+        "#ffffff",
+        "#ffbe0b"
+      ]
+    },
+    {
+      "inicio": 143,
+      "fin": 160,
+      "escena": "Puente melódico donde ARMY canta con pasión antes del cambio de tono principal",
+      "ambiente": "emocion",
+      "colores": [
+        "#f4a261",
+        "#e76f51",
+        "#2a9d8f"
+      ]
+    },
+    {
+      "inicio": 160,
+      "fin": 180,
+      "escena": "Clímax con cambio de tono, notas altas y explosión de euforia de fans bailando al máximo",
+      "ambiente": "climax",
+      "colores": [
+        "#ffbe0b",
+        "#d90429",
+        "#3a86ff"
+      ]
+    },
+    {
+      "inicio": 180,
+      "fin": 199,
+      "escena": "Outro festivo con coros finales, saltos, risas de ARMY y despedida sonriente",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e63946",
+        "#ffe066",
+        "#48cae4"
+      ]
+    }
+  ]
+}

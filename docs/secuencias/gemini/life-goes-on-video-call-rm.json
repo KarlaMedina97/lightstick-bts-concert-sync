@@ -1,0 +1,142 @@
+{
+  "song": "life-goes-on-video-call-rm",
+  "yt": "oz9xoFyZnDo",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 220,
+  "aura": "Cercanía íntima, consuelo y calidez a través de una videollamada hogareña",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 6,
+      "escena": "Pantalla de llamada entrante en el teléfono con RM en fondo desenfocado",
+      "ambiente": "emocion",
+      "colores": [
+        "#27ae60",
+        "#c0392b",
+        "#d7ccc8"
+      ]
+    },
+    {
+      "inicio": 6,
+      "fin": 41.5,
+      "escena": "RM responde la videollamada recostado en el sofá con suéter beige",
+      "ambiente": "calma",
+      "colores": [
+        "#e8dacb",
+        "#8d6e63",
+        "#2c3e50"
+      ]
+    },
+    {
+      "inicio": 41.5,
+      "fin": 65.5,
+      "escena": "RM rapea su parte con gestos cercanos y miradas directas a la cámara",
+      "ambiente": "fuerza",
+      "colores": [
+        "#d7ccc8",
+        "#5d4037",
+        "#f5f5f5"
+      ]
+    },
+    {
+      "inicio": 65.5,
+      "fin": 87,
+      "escena": "RM se levanta y se mueve por su estudio mostrando figuras decorativas",
+      "ambiente": "calma",
+      "colores": [
+        "#d7ccc8",
+        "#424242",
+        "#8d6e63"
+      ]
+    },
+    {
+      "inicio": 87,
+      "fin": 112,
+      "escena": "RM canta el estribillo con gran energía y sonrisa frente al teléfono",
+      "ambiente": "alegria",
+      "colores": [
+        "#f5f5f5",
+        "#8d6e63",
+        "#212121"
+      ]
+    },
+    {
+      "inicio": 112,
+      "fin": 125,
+      "escena": "RM muestra una tarjeta azul escrita a mano frente a la lente",
+      "ambiente": "emocion",
+      "colores": [
+        "#5c6bc0",
+        "#f5f5f5",
+        "#d7ccc8"
+      ]
+    },
+    {
+      "inicio": 125,
+      "fin": 137.5,
+      "escena": "RM reposa pensativo en el sofá mientras interpreta los versos suaves",
+      "ambiente": "melancolia",
+      "colores": [
+        "#e8dacb",
+        "#795548",
+        "#37474f"
+      ]
+    },
+    {
+      "inicio": 137.5,
+      "fin": 159,
+      "escena": "RM canta el puente con cercanía, jugando con la perspectiva de la cámara",
+      "ambiente": "calma",
+      "colores": [
+        "#d7ccc8",
+        "#a1887f",
+        "#263238"
+      ]
+    },
+    {
+      "inicio": 159,
+      "fin": 184,
+      "escena": "Clímax del estribillo donde RM baila y gesticula con entusiasmo",
+      "ambiente": "climax",
+      "colores": [
+        "#f5f5f5",
+        "#616161",
+        "#d7ccc8"
+      ]
+    },
+    {
+      "inicio": 184,
+      "fin": 204,
+      "escena": "RM se acomoda en un sillón de cuero mientras canta el outro relajado",
+      "ambiente": "calma",
+      "colores": [
+        "#5d4037",
+        "#e8dacb",
+        "#424242"
+      ]
+    },
+    {
+      "inicio": 204,
+      "fin": 212.5,
+      "escena": "RM vuelve a enseñar la nota azul y sonríe con complicidad",
+      "ambiente": "emocion",
+      "colores": [
+        "#5c6bc0",
+        "#f5f5f5",
+        "#4e342e"
+      ]
+    },
+    {
+      "inicio": 212.5,
+      "fin": 220,
+      "escena": "RM se despide con la mano hacia la cámara y finaliza la llamada a negro",
+      "ambiente": "calma",
+      "colores": [
+        "#d7ccc8",
+        "#212121",
+        "#000000"
+      ]
+    }
+  ]
+}

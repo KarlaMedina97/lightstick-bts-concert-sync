@@ -1,0 +1,142 @@
+{
+  "song": "dynamite-mma-dance-break",
+  "yt": "uBZXCkwCKxw",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 230.8,
+  "aura": "Energía disco-pop brillante, ritmo retro contagioso y precisión coreográfica impecable.",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 9.5,
+      "escena": "Introducción y posición inicial de los miembros en la sala de práctica con fondo de madera y techo negro.",
+      "ambiente": "calma",
+      "colores": [
+        "#d2b48c",
+        "#1a1a1a",
+        "#f5f5f5"
+      ]
+    },
+    {
+      "inicio": 9.5,
+      "fin": 26.5,
+      "escena": "Jungkook al centro ejecutando el primer verso en solitario con pasos suaves y sueltos.",
+      "ambiente": "alegria",
+      "colores": [
+        "#e6c280",
+        "#ffffff",
+        "#1c1c1c"
+      ]
+    },
+    {
+      "inicio": 26.5,
+      "fin": 42.5,
+      "escena": "Entrada de RM y resto de integrantes uniéndose en formación fluida durante el pre-coro.",
+      "ambiente": "emocion",
+      "colores": [
+        "#d4af37",
+        "#f0f0f0",
+        "#222222"
+      ]
+    },
+    {
+      "inicio": 42.5,
+      "fin": 60.5,
+      "escena": "Primer estribillo con coreografía grupal sincronizada y pasos alegres llenos de ritmo retro.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#f5deb3",
+        "#ffffff",
+        "#111111"
+      ]
+    },
+    {
+      "inicio": 60.5,
+      "fin": 77,
+      "escena": "Segundo verso liderado por V y J-Hope con movimientos teatrales y carismáticos.",
+      "ambiente": "alegria",
+      "colores": [
+        "#deb887",
+        "#ffffff",
+        "#2a2a2a"
+      ]
+    },
+    {
+      "inicio": 77,
+      "fin": 93,
+      "escena": "Pre-coro con cambios continuos de posición y preparación para el siguiente estribillo.",
+      "ambiente": "emocion",
+      "colores": [
+        "#d2b48c",
+        "#f8f8f8",
+        "#181818"
+      ]
+    },
+    {
+      "inicio": 93,
+      "fin": 128,
+      "escena": "Segundo estribillo y sección post-coro bailable con formaciones dinámicas en el estudio.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e0c088",
+        "#ffffff",
+        "#202020"
+      ]
+    },
+    {
+      "inicio": 128,
+      "fin": 150,
+      "escena": "Comienzo del dance break especial de MMA con giros, juego de brazos y ritmo funk marcado.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#333333",
+        "#deb887",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 150,
+      "fin": 169,
+      "escena": "Punto cumbre del dance break con la acrobática patada aérea de J-Hope y explosión de movimientos grupales.",
+      "ambiente": "climax",
+      "colores": [
+        "#c8a268",
+        "#ffffff",
+        "#0a0a0a"
+      ]
+    },
+    {
+      "inicio": 169,
+      "fin": 186,
+      "escena": "Transición rítmica antes del coro final con pasos coordinados y pausas de impacto.",
+      "ambiente": "tension",
+      "colores": [
+        "#d2b48c",
+        "#2b2b2b",
+        "#f0f0f0"
+      ]
+    },
+    {
+      "inicio": 186,
+      "fin": 220,
+      "escena": "Estribillo culminante y coro final a máxima potencia y sincronización grupal completa.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#f5deb3",
+        "#ffffff",
+        "#1a1a1a"
+      ]
+    },
+    {
+      "inicio": 220,
+      "fin": 230.8,
+      "escena": "Pose final congelada, respiración tras el esfuerzo y cierre de la práctica.",
+      "ambiente": "calma",
+      "colores": [
+        "#1e1e1e",
+        "#d2b48c",
+        "#f5f5f5"
+      ]
+    }
+  ]
+}

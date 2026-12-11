@@ -1,0 +1,97 @@
+{
+  "song": "super-tuna-performance",
+  "yt": "cQA7VKSvXFM",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 73,
+  "aura": "energía festiva, comedia playera y alegre ritmo trot contagioso",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 4.5,
+      "escena": "Jin en la playa frente a la caseta de salvavidas con marco ilustrado y título Super Tuna",
+      "ambiente": "alegria",
+      "colores": [
+        "#3DA5E0",
+        "#E8C39E",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 4.5,
+      "fin": 15,
+      "escena": "Jin y dos bailarines dan inicio a la coreografía enérgica bajo la luz solar en la arena",
+      "ambiente": "fiesta",
+      "colores": [
+        "#234D97",
+        "#4EA7DF",
+        "#D5AB80"
+      ]
+    },
+    {
+      "inicio": 15,
+      "fin": 26.5,
+      "escena": "Jin canta con gestos cómicos y pasos rítmicos junto al mar con animaciones de peces",
+      "ambiente": "alegria",
+      "colores": [
+        "#4EA7DF",
+        "#D6B086",
+        "#1F3D7A"
+      ]
+    },
+    {
+      "inicio": 26.5,
+      "fin": 38,
+      "escena": "Paso de baile juguetón y entusiasta simulando pescar junto a los bailarines",
+      "ambiente": "fiesta",
+      "colores": [
+        "#3A9AD9",
+        "#F7D070",
+        "#D6B086"
+      ]
+    },
+    {
+      "inicio": 38,
+      "fin": 49,
+      "escena": "Coro explosivo con el paso del atún y peces animados saltando en pantalla",
+      "ambiente": "climax",
+      "colores": [
+        "#234D97",
+        "#3FA8E2",
+        "#E2B588"
+      ]
+    },
+    {
+      "inicio": 49,
+      "fin": 60,
+      "escena": "Sección festiva con saltos y enérgica coordinación sobre la arena de la playa",
+      "ambiente": "fiesta",
+      "colores": [
+        "#3FA8E2",
+        "#234D97",
+        "#E5BE94"
+      ]
+    },
+    {
+      "inicio": 60,
+      "fin": 65.5,
+      "escena": "Pose final con manos unidas sobre la cabeza y sonrisa en primer plano de Jin",
+      "ambiente": "alegria",
+      "colores": [
+        "#3FA8E2",
+        "#234D97",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 65.5,
+      "fin": 73,
+      "escena": "Cierre con pantalla negra y logotipo de Big Hit Music",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

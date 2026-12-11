@@ -1,0 +1,173 @@
+{
+  "song": "life-goes-on",
+  "yt": "-5q5mZbe3V8",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 230,
+  "aura": "esperanza, calidez y nostalgia reconfortante frente a la adversidad",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8.5,
+      "escena": "Intro del logo Big Hit en fondo blanco minimalista",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#CCCCCC"
+      ]
+    },
+    {
+      "inicio": 8.5,
+      "fin": 20.5,
+      "escena": "V conduciendo con mascarilla por la ciudad, tono melancólico",
+      "ambiente": "melancolia",
+      "colores": [
+        "#708090",
+        "#3A3D40",
+        "#A9A9A9"
+      ]
+    },
+    {
+      "inicio": 20.5,
+      "fin": 32.5,
+      "escena": "Jungkook mirando melancólico a través del ventanal de la habitación",
+      "ambiente": "melancolia",
+      "colores": [
+        "#4A5568",
+        "#2D3748",
+        "#CBD5E0"
+      ]
+    },
+    {
+      "inicio": 32.5,
+      "fin": 44,
+      "escena": "Jimin cepillándose los dientes y saludando a Jungkook con cariño",
+      "ambiente": "calma",
+      "colores": [
+        "#D2B48C",
+        "#E2E8F0",
+        "#F7FAFC"
+      ]
+    },
+    {
+      "inicio": 44,
+      "fin": 55.5,
+      "escena": "RM apoyado en la baranda observando el cielo junto a su bicicleta",
+      "ambiente": "melancolia",
+      "colores": [
+        "#8FBC8F",
+        "#C3B091",
+        "#4A5568"
+      ]
+    },
+    {
+      "inicio": 55.5,
+      "fin": 68.5,
+      "escena": "Los miembros reunidos en el salón jugando videojuegos en pijamas",
+      "ambiente": "alegria",
+      "colores": [
+        "#D4AF37",
+        "#2E8B57",
+        "#E5E0D8"
+      ]
+    },
+    {
+      "inicio": 68.5,
+      "fin": 80,
+      "escena": "Coche cruzando un túnel y V reflejado en el espejo retrovisor",
+      "ambiente": "melancolia",
+      "colores": [
+        "#333333",
+        "#808080",
+        "#E0E0E0"
+      ]
+    },
+    {
+      "inicio": 80,
+      "fin": 91.5,
+      "escena": "Los miembros viajando juntos en la camioneta sonriendo y conversando",
+      "ambiente": "emocion",
+      "colores": [
+        "#D1D5DB",
+        "#9CA3AF",
+        "#374151"
+      ]
+    },
+    {
+      "inicio": 91.5,
+      "fin": 116,
+      "escena": "Primer estribillo en el salón intercalado con recuerdos cálidos en el campo",
+      "ambiente": "emocion",
+      "colores": [
+        "#C5A059",
+        "#8C6D46",
+        "#6B5B95"
+      ]
+    },
+    {
+      "inicio": 116,
+      "fin": 140,
+      "escena": "Suga y J-Hope cantando cómodos en la cama rodeados por el resto",
+      "ambiente": "calma",
+      "colores": [
+        "#2E8B57",
+        "#F5DEB3",
+        "#4B0082"
+      ]
+    },
+    {
+      "inicio": 140,
+      "fin": 150.5,
+      "escena": "V conduciendo y contemplando con nostalgia el estadio olímpico vacío",
+      "ambiente": "melancolia",
+      "colores": [
+        "#4682B4",
+        "#556B2F",
+        "#C0C0C0"
+      ]
+    },
+    {
+      "inicio": 150.5,
+      "fin": 166,
+      "escena": "Jin cantando en primer plano mientras los demás duermen a su alrededor",
+      "ambiente": "calma",
+      "colores": [
+        "#1E3A8A",
+        "#6D28D9",
+        "#F3F4F6"
+      ]
+    },
+    {
+      "inicio": 166,
+      "fin": 177,
+      "escena": "Transición a oscuridad y Jin abriendo los ojos en blanco y negro",
+      "ambiente": "drama",
+      "colores": [
+        "#000000",
+        "#333333",
+        "#666666"
+      ]
+    },
+    {
+      "inicio": 177,
+      "fin": 225,
+      "escena": "BTS cantando vestidos de blanco en un escenario vacío ante butacas iluminadas",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#1A1A1A",
+        "#9E9E9E"
+      ]
+    },
+    {
+      "inicio": 225,
+      "fin": 230,
+      "escena": "Desvanecimiento final a negro tras la última nota",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#1A1A1A"
+      ]
+    }
+  ]
+}

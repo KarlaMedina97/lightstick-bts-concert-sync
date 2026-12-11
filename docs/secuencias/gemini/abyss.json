@@ -1,0 +1,86 @@
+{
+  "song": "abyss",
+  "yt": "aqtSOksH-NE",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 155,
+  "aura": "vulnerabilidad serena, melancolía profunda y balada emotiva bajo el mar",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 13.5,
+      "escena": "Ilustración estática de Jin contemplando el horizonte marino con tipografía Abyss",
+      "ambiente": "calma",
+      "colores": [
+        "#08214D",
+        "#1A4B84",
+        "#4FA3D1"
+      ]
+    },
+    {
+      "inicio": 13.5,
+      "fin": 50.8,
+      "escena": "Ilustración de Jin en tonos azules con inicio del canto melancólico y reflexivo",
+      "ambiente": "melancolia",
+      "colores": [
+        "#0E2954",
+        "#1F6E8C",
+        "#84CEEB"
+      ]
+    },
+    {
+      "inicio": 50.8,
+      "fin": 82.5,
+      "escena": "Ilustración azul abisal mientras la voz gana intensidad y textura lírica",
+      "ambiente": "emocion",
+      "colores": [
+        "#10316B",
+        "#2E8BC0",
+        "#B1D4E0"
+      ]
+    },
+    {
+      "inicio": 82.5,
+      "fin": 107,
+      "escena": "Ilustración marina donde entran suaves percusiones y armonías sentidas",
+      "ambiente": "melancolia",
+      "colores": [
+        "#0C2D48",
+        "#145DA0",
+        "#2E8BC0"
+      ]
+    },
+    {
+      "inicio": 107,
+      "fin": 138.5,
+      "escena": "Ilustración azul en el clímax vocal de la balada con notas sostenidas y vibrantes",
+      "ambiente": "climax",
+      "colores": [
+        "#142F43",
+        "#0B4070",
+        "#5C93C4"
+      ]
+    },
+    {
+      "inicio": 138.5,
+      "fin": 153,
+      "escena": "Ilustración azul con outro acústico sereno y despedida de la melodía",
+      "ambiente": "calma",
+      "colores": [
+        "#0E2954",
+        "#1B4965",
+        "#62B6CB"
+      ]
+    },
+    {
+      "inicio": 153,
+      "fin": 155,
+      "escena": "Fundido a negro final tras concluir el acorde de guitarra",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#08214D"
+      ]
+    }
+  ]
+}

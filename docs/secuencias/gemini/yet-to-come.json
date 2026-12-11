@@ -1,0 +1,195 @@
+{
+  "song": "yet-to-come",
+  "yt": "kXpOEzNZ8hQ",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 281,
+  "aura": "nostalgia esperanzadora y calidez reflexiva con tributos a su trayectoria",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 5,
+      "escena": "Logotipo de apertura de Big Hit Music sobre fondo blanco puro",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 5,
+      "fin": 20,
+      "escena": "Jungkook solitario caminando y sentado en las dunas blancas bajo el cielo azul",
+      "ambiente": "melancolia",
+      "colores": [
+        "#3ca5e8",
+        "#dcdad5",
+        "#6c6861"
+      ]
+    },
+    {
+      "inicio": 20,
+      "fin": 53,
+      "escena": "Los siete integrantes vestidos de traje blanco sentados en sillas en medio del desierto",
+      "ambiente": "emocion",
+      "colores": [
+        "#4eaee6",
+        "#f5f5f5",
+        "#d2c7b5"
+      ]
+    },
+    {
+      "inicio": 53,
+      "fin": 63,
+      "escena": "Camioneta negra cruzando el desierto y Jin de pie en el vehículo",
+      "ambiente": "emocion",
+      "colores": [
+        "#379cd8",
+        "#e6ded1",
+        "#22272e"
+      ]
+    },
+    {
+      "inicio": 63,
+      "fin": 75,
+      "escena": "V con uniforme escolar azul marino contemplando una rosa roja frente a un pupitre",
+      "ambiente": "melancolia",
+      "colores": [
+        "#1c355e",
+        "#b82b3d",
+        "#51a9e3"
+      ]
+    },
+    {
+      "inicio": 75,
+      "fin": 91,
+      "escena": "Jungkook cantando caminando por la arena y Jin observando pensativo",
+      "ambiente": "emocion",
+      "colores": [
+        "#48a7e0",
+        "#e1d7c8",
+        "#2c2f38"
+      ]
+    },
+    {
+      "inicio": 91,
+      "fin": 99,
+      "escena": "Jungkook frente a la estructura circular de feria con la inscripción You Never Walk Alone",
+      "ambiente": "melancolia",
+      "colores": [
+        "#408479",
+        "#4eafe7",
+        "#dfd5c5"
+      ]
+    },
+    {
+      "inicio": 99,
+      "fin": 120,
+      "escena": "Coro emotivo con los miembros, la escultura del ángel en la arena y Jimin en denim",
+      "ambiente": "emocion",
+      "colores": [
+        "#4ca7de",
+        "#f7f7f7",
+        "#a08f7b"
+      ]
+    },
+    {
+      "inicio": 120,
+      "fin": 131,
+      "escena": "Suga rapeando animado sobre un piano rojo rodeado de flores silvestres en la arena",
+      "ambiente": "alegria",
+      "colores": [
+        "#d93b30",
+        "#399ee0",
+        "#e7ddcf"
+      ]
+    },
+    {
+      "inicio": 131,
+      "fin": 142,
+      "escena": "RM rapeando con gafas de sol frente a un contenedor azul en el desierto",
+      "ambiente": "fuerza",
+      "colores": [
+        "#2d4a6e",
+        "#459fda",
+        "#dbd4c4"
+      ]
+    },
+    {
+      "inicio": 142,
+      "fin": 152,
+      "escena": "J-Hope con sudadera verde bailando y corriendo a lo largo de un tren antiguo oxidado",
+      "ambiente": "alegria",
+      "colores": [
+        "#177f6b",
+        "#43a4df",
+        "#ded6c7"
+      ]
+    },
+    {
+      "inicio": 152,
+      "fin": 165,
+      "escena": "BTS al completo cantando juntos en la caja de la camioneta entre bruma y arena",
+      "ambiente": "alegria",
+      "colores": [
+        "#f6f6f6",
+        "#b7bac0",
+        "#54524c"
+      ]
+    },
+    {
+      "inicio": 165,
+      "fin": 176,
+      "escena": "Jimin y V en primer plano mientras Jin cubre los ojos de V recreando el pasado",
+      "ambiente": "emocion",
+      "colores": [
+        "#4da4dc",
+        "#f8f8f8",
+        "#cca586"
+      ]
+    },
+    {
+      "inicio": 176,
+      "fin": 198,
+      "escena": "Aparición del icónico autobús escolar amarillo y los chicos corriendo hacia él bajo el sol",
+      "ambiente": "emocion",
+      "colores": [
+        "#e5a729",
+        "#429ede",
+        "#dcd6cb"
+      ]
+    },
+    {
+      "inicio": 198,
+      "fin": 226,
+      "escena": "Clímax jubiloso con BTS reunido y cantando frente al autobús escolar amarillo",
+      "ambiente": "climax",
+      "colores": [
+        "#e9a71f",
+        "#fefefe",
+        "#46a1de"
+      ]
+    },
+    {
+      "inicio": 226,
+      "fin": 268,
+      "escena": "Los siete miembros viajando sonrientes y en complicidad dentro del autobús",
+      "ambiente": "calma",
+      "colores": [
+        "#f7f7f7",
+        "#32626e",
+        "#6d869c"
+      ]
+    },
+    {
+      "inicio": 268,
+      "fin": 281,
+      "escena": "Cierre sobre fondo negro con el título Yet to Come desvaneciéndose suavemente",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#41607a"
+      ]
+    }
+  ]
+}

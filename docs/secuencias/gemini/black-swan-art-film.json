@@ -1,0 +1,184 @@
+{
+  "song": "black-swan-art-film",
+  "yt": "vGbuUFRdYqU",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 331,
+  "aura": "danza contemporánea dramática, melancolía oscura y renacimiento artístico",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 8,
+      "escena": "Logo de Big Hit sobre fondo blanco minimalista",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#e0e0e0"
+      ]
+    },
+    {
+      "inicio": 8,
+      "fin": 28,
+      "escena": "Cita de Martha Graham en texto negro y entrada en fila de los bailarines en un almacén abandonado",
+      "ambiente": "melancolia",
+      "colores": [
+        "#ffffff",
+        "#1e282d",
+        "#4b5d63"
+      ]
+    },
+    {
+      "inicio": 28,
+      "fin": 54,
+      "escena": "Bailarines de traje negro caminando en procesión sobre suelo mojado con reflejos hasta rodear al bailarín central",
+      "ambiente": "tension",
+      "colores": [
+        "#111a1f",
+        "#3a4d53",
+        "#829ca1"
+      ]
+    },
+    {
+      "inicio": 54,
+      "fin": 74,
+      "escena": "Cuerdas instrumentales melancólicas mientras el grupo sostiene y moldea al bailarín en penumbra",
+      "ambiente": "drama",
+      "colores": [
+        "#0b1013",
+        "#22333b",
+        "#d3c5b4"
+      ]
+    },
+    {
+      "inicio": 74,
+      "fin": 101,
+      "escena": "Comienza el ritmo de la canción; danza grupal que aprisiona y mueve al bailarín con torso desnudo",
+      "ambiente": "drama",
+      "colores": [
+        "#0f171b",
+        "#1f2d33",
+        "#e6cfb8"
+      ]
+    },
+    {
+      "inicio": 101,
+      "fin": 126,
+      "escena": "El bailarín es elevado horizontalmente y cae arrastrándose entre las piernas del grupo",
+      "ambiente": "melancolia",
+      "colores": [
+        "#162329",
+        "#2e4249",
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 126,
+      "fin": 150,
+      "escena": "Aparece una jaula geométrica formada por haces verticales de luz blanca brillante en medio de la nave",
+      "ambiente": "tension",
+      "colores": [
+        "#0d1519",
+        "#a8d5e5",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 150,
+      "fin": 166,
+      "escena": "Coreografía intensa y veloz dentro de la jaula de luz al estallar el beat",
+      "ambiente": "fuerza",
+      "colores": [
+        "#142228",
+        "#88c9dc",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 166,
+      "fin": 189,
+      "escena": "Elevación dramática del bailarín hacia el techo de luces antes de caer al suelo",
+      "ambiente": "emocion",
+      "colores": [
+        "#101a1f",
+        "#6f9ea8",
+        "#e3d2c1"
+      ]
+    },
+    {
+      "inicio": 189,
+      "fin": 205,
+      "escena": "El bailarín escapa corriendo a través de la inmensa estructura industrial abandonada",
+      "ambiente": "tension",
+      "colores": [
+        "#152026",
+        "#3d535b",
+        "#8faab2"
+      ]
+    },
+    {
+      "inicio": 205,
+      "fin": 238,
+      "escena": "Solo de danza contemporánea en el nivel superior, emulando los movimientos agónicos de un cisne",
+      "ambiente": "melancolia",
+      "colores": [
+        "#1a262c",
+        "#475f68",
+        "#d8c4b0"
+      ]
+    },
+    {
+      "inicio": 238,
+      "fin": 253,
+      "escena": "Planos detalle de pasos sobre suelo encharcado y persecución de las figuras oscuras",
+      "ambiente": "tension",
+      "colores": [
+        "#1a2529",
+        "#5b757e",
+        "#a3bcc4"
+      ]
+    },
+    {
+      "inicio": 253,
+      "fin": 277,
+      "escena": "Coreografía coral enérgica en el espacio abierto con movimientos de lucha y acrobacias",
+      "ambiente": "climax",
+      "colores": [
+        "#1e2a2f",
+        "#4f6972",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 277,
+      "fin": 300,
+      "escena": "Punto álgido del art film: movimientos sincronizados de despegue y salto en grupo",
+      "ambiente": "climax",
+      "colores": [
+        "#202e34",
+        "#6b8b95",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 300,
+      "fin": 325,
+      "escena": "Los bailarines alzan al protagonista en alto con los brazos extendidos cual cisne alado hacia el tragaluz",
+      "ambiente": "emocion",
+      "colores": [
+        "#1a272d",
+        "#53717a",
+        "#b7d1d8"
+      ]
+    },
+    {
+      "inicio": 325,
+      "fin": 331,
+      "escena": "Fundido a negro final y créditos",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#111111"
+      ]
+    }
+  ]
+}

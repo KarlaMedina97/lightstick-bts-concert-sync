@@ -1,0 +1,185 @@
+{
+  "song": "dynamite-dance-practice",
+  "yt": "WhDsAW1ZzZ8",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 205,
+  "aura": "Energía pop retro, coreografía fresca y ambiente juguetón y encantador entre los miembros.",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 9,
+      "escena": "Sala de ensayo con pared de listones de madera, BTS vistiendo camisetas blancas y vaqueros en pose inicial.",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#C89D7C",
+        "#5B7C99"
+      ]
+    },
+    {
+      "inicio": 9,
+      "fin": 22,
+      "escena": "Jungkook toma el centro bailando con energía jovial y pasos ligeros.",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#D2B48C",
+        "#4A6FA5"
+      ]
+    },
+    {
+      "inicio": 22,
+      "fin": 34,
+      "escena": "RM entra al frente rapeando con actitud fresca mientras los demás acompañan con coreografía sincronizada.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#40E0D0",
+        "#FFFFFF",
+        "#3B5998"
+      ]
+    },
+    {
+      "inicio": 34,
+      "fin": 41,
+      "escena": "J-Hope en el centro marcando el ritmo con movimientos dinámicos y sonrisa radiante.",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#C19A6B",
+        "#4682B4"
+      ]
+    },
+    {
+      "inicio": 41,
+      "fin": 58,
+      "escena": "Primer estribillo con todos los miembros bailando la coreografía disco completa de Dynamite.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#DEB887",
+        "#4169E1"
+      ]
+    },
+    {
+      "inicio": 58,
+      "fin": 72,
+      "escena": "V al frente con boina y gafas, ejecutando pasos retro con estilo desenfadado y carismático.",
+      "ambiente": "alegria",
+      "colores": [
+        "#E6D7B8",
+        "#FFFFFF",
+        "#5A738E"
+      ]
+    },
+    {
+      "inicio": 72,
+      "fin": 84,
+      "escena": "Suga lidera el verso bailando animado junto a sus compañeros en formación.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#DDBF96",
+        "#3A5F8B"
+      ]
+    },
+    {
+      "inicio": 84,
+      "fin": 91,
+      "escena": "Jimin al frente interpretando el pre-coro con gracia y gestos coquetos.",
+      "ambiente": "emocion",
+      "colores": [
+        "#FFFFFF",
+        "#C5A078",
+        "#4A6E9B"
+      ]
+    },
+    {
+      "inicio": 91,
+      "fin": 110,
+      "escena": "Segundo estribillo con baile coordinado y saltos alegres en el estudio bien iluminado.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#D2A679",
+        "#3B6998"
+      ]
+    },
+    {
+      "inicio": 110,
+      "fin": 126,
+      "escena": "Jin y Jungkook alternan el protagonismo vocal y coreográfico con pasos rítmicos.",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#E0AC69",
+        "#5072A7"
+      ]
+    },
+    {
+      "inicio": 126,
+      "fin": 138,
+      "escena": "Jimin y Jungkook bailan juntos compartiendo risas y bromas espontáneas al frente.",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#C89666",
+        "#4267B2"
+      ]
+    },
+    {
+      "inicio": 138,
+      "fin": 152,
+      "escena": "Momento cómico en el que Jimin y V interactúan junto a la pared del estudio.",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#C49A6C",
+        "#2B3A4A"
+      ]
+    },
+    {
+      "inicio": 152,
+      "fin": 168,
+      "escena": "Cambio de modulación musical y estallido enérgico con Jungkook al centro liderando el baile.",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#D9A05B",
+        "#3D6299"
+      ]
+    },
+    {
+      "inicio": 168,
+      "fin": 184,
+      "escena": "Coro final explosivo con Jin al centro y todo el grupo ejecutando los pasos con entusiasmo desbordante.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#E8B87C",
+        "#4672A8"
+      ]
+    },
+    {
+      "inicio": 184,
+      "fin": 196,
+      "escena": "Cierre juguetón con V haciendo poses a cámara y los miembros relajándose entre risas.",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#D8A775",
+        "#4B6F96"
+      ]
+    },
+    {
+      "inicio": 196,
+      "fin": 205,
+      "escena": "Corte a negro con el logotipo blanco oficial de Festa 2021 BTS.",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

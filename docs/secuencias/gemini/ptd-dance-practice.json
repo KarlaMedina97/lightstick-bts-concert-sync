@@ -1,0 +1,152 @@
+{
+  "song": "ptd-dance-practice",
+  "yt": "0xSFPome3Tc",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 194,
+  "aura": "energía luminosa, optimismo y baile liberador con vibras veraniegas",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 15.5,
+      "escena": "Inicio con Jungkook en el centro y RM liderando la introducción en la sala de ensayo con suelo de madera.",
+      "ambiente": "alegria",
+      "colores": [
+        "#4A7BC7",
+        "#8B5A2B",
+        "#1A1A1A"
+      ]
+    },
+    {
+      "inicio": 15.5,
+      "fin": 27.5,
+      "escena": "Verso solista de Jimin desplazándose por la sala con vestimenta blanca, acompañado por Jin.",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#8B5A2B",
+        "#1A1A1A"
+      ]
+    },
+    {
+      "inicio": 27.5,
+      "fin": 54,
+      "escena": "Primer estribillo grupal con coreografía rítmica y saltos sincronizados en el centro del estudio.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#4A7BC7",
+        "#FFFFFF",
+        "#8B5A2B"
+      ]
+    },
+    {
+      "inicio": 54,
+      "fin": 60.5,
+      "escena": "Post-estribillo con RM marcando el ritmo mientras el grupo apunta al unísono hacia arriba.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#4A7BC7",
+        "#1A1A1A",
+        "#8B5A2B"
+      ]
+    },
+    {
+      "inicio": 60.5,
+      "fin": 77,
+      "escena": "Verso de j-hope vestido de rosa claro y blanco seguido de un dinámico juego de baile con Suga.",
+      "ambiente": "alegria",
+      "colores": [
+        "#F8E6EB",
+        "#FFFFFF",
+        "#8B5A2B"
+      ]
+    },
+    {
+      "inicio": 77,
+      "fin": 89,
+      "escena": "Pre-estribillo con V en el centro interactuando con los demás miembros con gestos distendidos.",
+      "ambiente": "emocion",
+      "colores": [
+        "#9E8268",
+        "#FFFFFF",
+        "#4A7BC7"
+      ]
+    },
+    {
+      "inicio": 89,
+      "fin": 116,
+      "escena": "Segundo estribillo con todos los integrantes ejecutando la enérgica coreografía al unísono.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#4A7BC7",
+        "#F8E6EB",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 116,
+      "fin": 122.5,
+      "escena": "Transición rítmica guiada por j-hope en el centro y señalización ascendente grupal.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#F8E6EB",
+        "#FFFFFF",
+        "#1A1A1A"
+      ]
+    },
+    {
+      "inicio": 122.5,
+      "fin": 138,
+      "escena": "Puente musical y festivo con palmadas y pasos de baile que incorporan lenguaje de señas.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#4A7BC7",
+        "#8B5A2B"
+      ]
+    },
+    {
+      "inicio": 138,
+      "fin": 150,
+      "escena": "Sección vocal suave con Jimin al frente mientras los demás se organizan de fondo.",
+      "ambiente": "calma",
+      "colores": [
+        "#FFFFFF",
+        "#8B5A2B",
+        "#1A1A1A"
+      ]
+    },
+    {
+      "inicio": 150,
+      "fin": 177,
+      "escena": "Clímax de la canción con estribillo explosivo, giros completos y saltos llenos de emoción.",
+      "ambiente": "climax",
+      "colores": [
+        "#4A7BC7",
+        "#FFFFFF",
+        "#F8E6EB"
+      ]
+    },
+    {
+      "inicio": 177,
+      "fin": 186.5,
+      "escena": "Secuencia final con el baile en lenguaje de señas y pose final fija y sonriente de los siete integrantes.",
+      "ambiente": "alegria",
+      "colores": [
+        "#FFFFFF",
+        "#4A7BC7",
+        "#1A1A1A"
+      ]
+    },
+    {
+      "inicio": 186.5,
+      "fin": 194,
+      "escena": "Desvanecimiento a negro y logotipo de Big Hit Music al centro.",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

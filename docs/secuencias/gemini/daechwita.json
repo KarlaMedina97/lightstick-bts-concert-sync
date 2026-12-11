@@ -1,0 +1,145 @@
+{
+  "song": "daechwita",
+  "yt": "qGjAWJ2zWWI",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "ajustes": [
+    "tiempos escalados ×0.63 (terminaba en 428 s, el video dura 268 s)"
+  ],
+  "duracion": 268,
+  "aura": "poder regio, hip-hop tradicional coreano agresivo y confrontación épica",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 14.7,
+      "escena": "Interior del palacio tradicional en penumbra y vista al gran patio con el título Daechwita",
+      "ambiente": "tension",
+      "colores": [
+        "#0b1d24",
+        "#d4af37",
+        "#4b6b6e"
+      ]
+    },
+    {
+      "inicio": 14.7,
+      "fin": 23.2,
+      "escena": "Agust D plebeyo con sombrero de paja recorriendo el mercado tradicional y carnicería",
+      "ambiente": "calma",
+      "colores": [
+        "#cbb682",
+        "#6e4b33",
+        "#284b3f"
+      ]
+    },
+    {
+      "inicio": 23.2,
+      "fin": 65.1,
+      "escena": "Coreografía enérgica en el callejón de piedra y en el mercado con bailarines",
+      "ambiente": "fuerza",
+      "colores": [
+        "#e0dcd3",
+        "#434b4d",
+        "#7c6a53"
+      ]
+    },
+    {
+      "inicio": 65.1,
+      "fin": 73.3,
+      "escena": "El rey Agust D bailando en el patio imperial con súbditos postrados bajo el sol",
+      "ambiente": "fuerza",
+      "colores": [
+        "#16191f",
+        "#e5b73b",
+        "#7fa99b"
+      ]
+    },
+    {
+      "inicio": 73.3,
+      "fin": 90.2,
+      "escena": "Agust D moderno con su pandilla en la sala imperial y cortes con el rey desafiante",
+      "ambiente": "tension",
+      "colores": [
+        "#36453b",
+        "#b28d28",
+        "#1c2226"
+      ]
+    },
+    {
+      "inicio": 90.2,
+      "fin": 127.4,
+      "escena": "Patio de ejecución adornado con banderas budistas y el rey cantando desde el balcón",
+      "ambiente": "drama",
+      "colores": [
+        "#8e3a2b",
+        "#3d6b88",
+        "#d1a843"
+      ]
+    },
+    {
+      "inicio": 127.4,
+      "fin": 152.2,
+      "escena": "Coche negro derrapando en la arena y Agust D rapeando con su pandilla frente al palacio",
+      "ambiente": "fuerza",
+      "colores": [
+        "#d8c596",
+        "#2d3436",
+        "#cf9d31"
+      ]
+    },
+    {
+      "inicio": 152.2,
+      "fin": 189.7,
+      "escena": "Agust D atado con cuerdas en un patio nocturno circular rodeado de braseros ardientes",
+      "ambiente": "tension",
+      "colores": [
+        "#101c2e",
+        "#e65c00",
+        "#ffbe3b"
+      ]
+    },
+    {
+      "inicio": 189.7,
+      "fin": 203.5,
+      "escena": "El rey de cabello rubio platinado descendiendo por el palacio iluminado con faroles",
+      "ambiente": "drama",
+      "colores": [
+        "#09131d",
+        "#ffaa33",
+        "#223b49"
+      ]
+    },
+    {
+      "inicio": 203.5,
+      "fin": 216,
+      "escena": "Noche en el patio palaciego con el verdugo danzando alrededor de Agust D arrodillado",
+      "ambiente": "climax",
+      "colores": [
+        "#0a1826",
+        "#e05315",
+        "#a6c0cd"
+      ]
+    },
+    {
+      "inicio": 216,
+      "fin": 224.5,
+      "escena": "El rey ejecuta una veloz danza con espada bajo un haz de luz azul y sombras",
+      "ambiente": "fuerza",
+      "colores": [
+        "#1a6888",
+        "#dfb140",
+        "#080b10"
+      ]
+    },
+    {
+      "inicio": 224.5,
+      "fin": 268,
+      "escena": "El prisionero queda libre, recibe un arma de fuego antigua y dispara al rey tirano",
+      "ambiente": "climax",
+      "colores": [
+        "#08121e",
+        "#ff8800",
+        "#d4d8db"
+      ]
+    }
+  ]
+}

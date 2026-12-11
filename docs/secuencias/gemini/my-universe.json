@@ -1,0 +1,175 @@
+{
+  "song": "my-universe",
+  "yt": "3YqPKLZF_WU",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 282,
+  "aura": "Pop rock cósmico y esperanzador, unión intergaláctica y euforia bailable",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 23,
+      "escena": "Prólogo en el espacio interestelar con planetas girando y texto de la historia galáctica.",
+      "ambiente": "calma",
+      "colores": [
+        "#080d1a",
+        "#c8682e",
+        "#a84fa3"
+      ]
+    },
+    {
+      "inicio": 23,
+      "fin": 39,
+      "escena": "DJ Lafrique en la cabina de su nave activando Holoband con hologramas de las bandas.",
+      "ambiente": "emocion",
+      "colores": [
+        "#111a3b",
+        "#d93d7c",
+        "#00d2ff"
+      ]
+    },
+    {
+      "inicio": 39,
+      "fin": 60,
+      "escena": "Chris Martin y Coldplay cantando en el planeta Floris rodeados de ruinas coloridas con grafiti.",
+      "ambiente": "alegria",
+      "colores": [
+        "#4582a8",
+        "#d98845",
+        "#d64d78"
+      ]
+    },
+    {
+      "inicio": 60,
+      "fin": 69,
+      "escena": "Jungkook aparece como proyección holográfica cantando en Floris junto a Coldplay.",
+      "ambiente": "alegria",
+      "colores": [
+        "#e8a87c",
+        "#2b6b8b",
+        "#c93b6e"
+      ]
+    },
+    {
+      "inicio": 69,
+      "fin": 87,
+      "escena": "Primer estribillo enérgico en Floris con Coldplay y el holograma completo de BTS bailando.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#3d88b8",
+        "#e5426d",
+        "#f4c038"
+      ]
+    },
+    {
+      "inicio": 87,
+      "fin": 106,
+      "escena": "Planeta Calypso; V, RM y Jimin cantan en una plataforma industrial oscura y tormentosa.",
+      "ambiente": "emocion",
+      "colores": [
+        "#1f364d",
+        "#627b8c",
+        "#bf4343"
+      ]
+    },
+    {
+      "inicio": 106,
+      "fin": 120,
+      "escena": "Estribillo coreografiado en Calypso con BTS y la silueta holográfica de Chris Martin.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#234568",
+        "#e85d4e",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 120,
+      "fin": 143,
+      "escena": "Planeta Supersolis bajo un cielo anaranjado; robots gigantes y la banda alienígena Supernova 7.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#d97824",
+        "#f4c442",
+        "#473229"
+      ]
+    },
+    {
+      "inicio": 143,
+      "fin": 160,
+      "escena": "J-Hope interactuando con un ser alado y Suga liderando el rap de BTS en Calypso.",
+      "ambiente": "fuerza",
+      "colores": [
+        "#2b3a4a",
+        "#d49a55",
+        "#c94f7c"
+      ]
+    },
+    {
+      "inicio": 160,
+      "fin": 169,
+      "escena": "Jungkook y Chris Martin cantan cara a cara en un puente holográfico al atardecer.",
+      "ambiente": "emocion",
+      "colores": [
+        "#d98236",
+        "#483b32",
+        "#f3be7a"
+      ]
+    },
+    {
+      "inicio": 169,
+      "fin": 189,
+      "escena": "Estribillo explosivo con Chris Martin atravesando un túnel hiperespacial psicodélico.",
+      "ambiente": "fiesta",
+      "colores": [
+        "#00e5ff",
+        "#8a2be2",
+        "#ff007f"
+      ]
+    },
+    {
+      "inicio": 189,
+      "fin": 202,
+      "escena": "Solo instrumental y jam interplanetario con hologramas cruzados en los tres mundos.",
+      "ambiente": "alegria",
+      "colores": [
+        "#3e8eb5",
+        "#d97438",
+        "#a842bd"
+      ]
+    },
+    {
+      "inicio": 202,
+      "fin": 249,
+      "escena": "Alarma roja en la nave de DJ Lafrique ante el ataque inminente de los Silencers en el espacio.",
+      "ambiente": "tension",
+      "colores": [
+        "#cc181e",
+        "#1a0808",
+        "#ff6633"
+      ]
+    },
+    {
+      "inicio": 249,
+      "fin": 276,
+      "escena": "Clímax final deslumbrante con baile desenfrenado de BTS y Coldplay desafiando la censura cósmica.",
+      "ambiente": "climax",
+      "colores": [
+        "#00d2ff",
+        "#ff2a7a",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 276,
+      "fin": 282,
+      "escena": "Cierre en el espacio profundo contemplando los planetas con el mensaje final de unidad.",
+      "ambiente": "calma",
+      "colores": [
+        "#070c17",
+        "#d47b3b",
+        "#7b52ab"
+      ]
+    }
+  ]
+}

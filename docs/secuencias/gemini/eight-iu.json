@@ -1,0 +1,109 @@
+{
+  "song": "eight-iu",
+  "yt": "TgOu00Mf3kI",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 222,
+  "aura": "nostalgia agridulce y liberación juvenil con pop acústico y rap emotivo",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 32,
+      "escena": "Laboratorio futurista estéril con luces frías donde IU entra y se recuesta en la cápsula de memoria",
+      "ambiente": "tension",
+      "colores": [
+        "#0A1118",
+        "#E2EEF4",
+        "#FF5722"
+      ]
+    },
+    {
+      "inicio": 32,
+      "fin": 64,
+      "escena": "Interior hogareño con cortinas doradas y luz suave mientras IU deambula recordando momentos íntimos",
+      "ambiente": "melancolia",
+      "colores": [
+        "#D4A359",
+        "#8C6239",
+        "#2A211D"
+      ]
+    },
+    {
+      "inicio": 64,
+      "fin": 96,
+      "escena": "IU al aire libre bajo un cielo diáfano, cantando y bailando con vitalidad sobre una azotea soleada",
+      "ambiente": "alegria",
+      "colores": [
+        "#4A90E2",
+        "#E8A838",
+        "#50E3C2"
+      ]
+    },
+    {
+      "inicio": 96,
+      "fin": 112,
+      "escena": "Verso rap de SUGA con animación 3D de un avión volando entre nubes resplandecientes al atardecer",
+      "ambiente": "calma",
+      "colores": [
+        "#FF7E47",
+        "#4A3E6D",
+        "#F5A623"
+      ]
+    },
+    {
+      "inicio": 112,
+      "fin": 126,
+      "escena": "IU con pijama estampado amarillo en una habitación en penumbra observando un terrario y la ventana",
+      "ambiente": "melancolia",
+      "colores": [
+        "#F5C518",
+        "#1B2836",
+        "#E0D6C3"
+      ]
+    },
+    {
+      "inicio": 126,
+      "fin": 146,
+      "escena": "Secuencia de animación 2D con una joven vestida de blanco corriendo velozmente por un bosque naranja",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FF6600",
+        "#FFFFFF",
+        "#2C1810"
+      ]
+    },
+    {
+      "inicio": 146,
+      "fin": 177,
+      "escena": "Caída libre hacia el vacío y rescate en pleno vuelo por un dragón alado sobrevolando las nubes doradas",
+      "ambiente": "climax",
+      "colores": [
+        "#FFA500",
+        "#FFFFFF",
+        "#6D7278"
+      ]
+    },
+    {
+      "inicio": 177,
+      "fin": 211,
+      "escena": "IU despierta en la camilla del laboratorio blanco con una lágrima en la mejilla y una expresión de alivio",
+      "ambiente": "emocion",
+      "colores": [
+        "#DCE8EE",
+        "#FFFFFF",
+        "#1C2329"
+      ]
+    },
+    {
+      "inicio": 211,
+      "fin": 222,
+      "escena": "Tarjeta de título y créditos con gradiente crepuscular en tonos naranja, coral y verde oliva",
+      "ambiente": "calma",
+      "colores": [
+        "#E86043",
+        "#7A9B93",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

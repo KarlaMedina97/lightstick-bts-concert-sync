@@ -1,0 +1,120 @@
+{
+  "song": "over-the-horizon",
+  "yt": "0IR2dYcyTCs",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 183,
+  "aura": "sinfonía triunfal y optimista, fusión de orquesta épica y rock funk",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 21,
+      "escena": "Suga cabizbajo con cárdigan llamativo sobre fondo verde azulado y texto introductorio",
+      "ambiente": "calma",
+      "colores": [
+        "#14655B",
+        "#E0482B",
+        "#1C438C"
+      ]
+    },
+    {
+      "inicio": 21,
+      "fin": 40,
+      "escena": "Suga reflexivo en plano medio con locución profunda y fondo turquesa oscuro",
+      "ambiente": "tension",
+      "colores": [
+        "#176B61",
+        "#E67858",
+        "#123C77"
+      ]
+    },
+    {
+      "inicio": 40,
+      "fin": 59,
+      "escena": "Explosión del tema principal con trompetas brillantes y bajo funky sobre la imagen de Suga",
+      "ambiente": "alegria",
+      "colores": [
+        "#1E7D70",
+        "#E84A2A",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 59,
+      "fin": 79,
+      "escena": "Desarrollo orquestal luminoso y esperanzador junto al retrato estático de Suga",
+      "ambiente": "emocion",
+      "colores": [
+        "#1B7569",
+        "#1E4B99",
+        "#E84F2B"
+      ]
+    },
+    {
+      "inicio": 79,
+      "fin": 98,
+      "escena": "Transición rítmica marcada con percusión enérgica y guitarras eléctricas",
+      "ambiente": "fuerza",
+      "colores": [
+        "#14655B",
+        "#E0482B",
+        "#19458D"
+      ]
+    },
+    {
+      "inicio": 98,
+      "fin": 117,
+      "escena": "Crescendo orquestal ascendente con violines épicos y base sintetizada",
+      "ambiente": "tension",
+      "colores": [
+        "#186E63",
+        "#EB5535",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 117,
+      "fin": 136,
+      "escena": "Gran clímax instrumental con fanfarria triunfal y guitarra solista sobre el visualizer",
+      "ambiente": "climax",
+      "colores": [
+        "#208275",
+        "#E84D2C",
+        "#1D4CA3"
+      ]
+    },
+    {
+      "inicio": 136,
+      "fin": 156,
+      "escena": "Plenitud melódica y percusión cinematográfica con Suga en pose introspectiva",
+      "ambiente": "fuerza",
+      "colores": [
+        "#166B60",
+        "#DF4729",
+        "#174086"
+      ]
+    },
+    {
+      "inicio": 156,
+      "fin": 174,
+      "escena": "Descenso instrumental a piano suave y locución de cierre sobre fondo verde azulado",
+      "ambiente": "calma",
+      "colores": [
+        "#176B61",
+        "#E67858",
+        "#123C77"
+      ]
+    },
+    {
+      "inicio": 174,
+      "fin": 183,
+      "escena": "Eco final desvaneciéndose en calma con la imagen serena de Suga",
+      "ambiente": "melancolia",
+      "colores": [
+        "#11544B",
+        "#C84025",
+        "#0F2E5E"
+      ]
+    }
+  ]
+}

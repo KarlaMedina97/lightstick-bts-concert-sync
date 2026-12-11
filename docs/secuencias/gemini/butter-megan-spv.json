@@ -1,0 +1,97 @@
+{
+  "song": "butter-megan-spv",
+  "yt": "IkeZX2hnoOk",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 68,
+  "aura": "coreografía explosiva, precisión urbana y ritmo hip-hop vibrante con estilo fresco",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 17.5,
+      "escena": "Sala oscura con tubo de neón magenta donde un monitor reproduce la práctica de baile original",
+      "ambiente": "alegria",
+      "colores": [
+        "#D03088",
+        "#1B182B",
+        "#5E3D28"
+      ]
+    },
+    {
+      "inicio": 17.5,
+      "fin": 22,
+      "escena": "Entrada de 3J (J-Hope, Jimin y Jungkook) vestidos de blanco en el estudio de madera con franja de neón fucsia",
+      "ambiente": "fuerza",
+      "colores": [
+        "#FFFFFF",
+        "#E02885",
+        "#8A4B29"
+      ]
+    },
+    {
+      "inicio": 22,
+      "fin": 30.5,
+      "escena": "Inicio del verso de rap con baile veloz y sincronizado al frente de la cámara",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#E82988",
+        "#402315"
+      ]
+    },
+    {
+      "inicio": 30.5,
+      "fin": 39,
+      "escena": "Jungkook y los miembros realizan movimientos técnicos de hip-hop y transiciones rítmicas",
+      "ambiente": "climax",
+      "colores": [
+        "#FFFFFF",
+        "#E02885",
+        "#221515"
+      ]
+    },
+    {
+      "inicio": 39,
+      "fin": 48,
+      "escena": "Cierre de la coreografía con gestos de manos coordinados y poses carismáticas",
+      "ambiente": "fiesta",
+      "colores": [
+        "#FFFFFF",
+        "#E82885",
+        "#8D512E"
+      ]
+    },
+    {
+      "inicio": 48,
+      "fin": 52.5,
+      "escena": "Los bailarines salen del plano y la cámara enfoca el estudio iluminado por luces laterales",
+      "ambiente": "calma",
+      "colores": [
+        "#E82885",
+        "#100C14",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 52.5,
+      "fin": 60.5,
+      "escena": "Portada gráfica de Butter con corazones psicodélicos y labios de mantequilla rosa",
+      "ambiente": "alegria",
+      "colores": [
+        "#F3709D",
+        "#E52857",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "inicio": 60.5,
+      "fin": 68,
+      "escena": "Pantalla negra con el logotipo oficial de Big Hit Music",
+      "ambiente": "calma",
+      "colores": [
+        "#000000",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}

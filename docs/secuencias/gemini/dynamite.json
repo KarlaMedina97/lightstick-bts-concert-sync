@@ -1,0 +1,210 @@
+{
+  "song": "dynamite",
+  "yt": "gdZLi9oWNZg",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "ajustes": [
+    "tiempos escalados ×0.65 (terminaba en 343 s, el video dura 223 s)"
+  ],
+  "duracion": 223,
+  "aura": "Pop disco retro brillante, optimismo contagioso y pura energía festiva",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 5.2,
+      "escena": "Logo de Big Hit sobre fondo blanco minimalista",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#e0e0e0"
+      ]
+    },
+    {
+      "inicio": 5.2,
+      "fin": 15,
+      "escena": "BTS en formación con cielo crepuscular de tonos pastel al atardecer",
+      "ambiente": "alegria",
+      "colores": [
+        "#f8b195",
+        "#f67280",
+        "#c06c84"
+      ]
+    },
+    {
+      "inicio": 15,
+      "fin": 31.9,
+      "escena": "Jungkook en su habitación retro bebiendo leche y bailando solo",
+      "ambiente": "alegria",
+      "colores": [
+        "#2b3a4a",
+        "#c89d5c",
+        "#7d5437"
+      ]
+    },
+    {
+      "inicio": 31.9,
+      "fin": 37.1,
+      "escena": "RM bailando entre estanterías de vinilos en una tienda de discos luminosa",
+      "ambiente": "fiesta",
+      "colores": [
+        "#f3a953",
+        "#77c9d4",
+        "#e8e8e8"
+      ]
+    },
+    {
+      "inicio": 37.1,
+      "fin": 68.3,
+      "escena": "J-Hope bailando con gafas de sol en un restaurante retro",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e5a93b",
+        "#2c3e50",
+        "#f5f5dc"
+      ]
+    },
+    {
+      "inicio": 68.3,
+      "fin": 74.1,
+      "escena": "Jungkook comiendo una dona frente a la cafetería mientras los demás lo observan",
+      "ambiente": "alegria",
+      "colores": [
+        "#3b6e8c",
+        "#d19a66",
+        "#e8dfc8"
+      ]
+    },
+    {
+      "inicio": 74.1,
+      "fin": 79.3,
+      "escena": "Jimin bailando animadamente frente al letrero de la dona gigante bajo el cielo azul",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e884a4",
+        "#f4d03f",
+        "#5dade2"
+      ]
+    },
+    {
+      "inicio": 79.3,
+      "fin": 87.8,
+      "escena": "V posando y bailando con chaqueta naranja junto a un camión de helados retro",
+      "ambiente": "alegria",
+      "colores": [
+        "#e67e22",
+        "#f5b7b1",
+        "#ecf0f1"
+      ]
+    },
+    {
+      "inicio": 87.8,
+      "fin": 95.6,
+      "escena": "RM y Suga cantando y bailando en una cancha de básquetbol con mural colorido",
+      "ambiente": "fiesta",
+      "colores": [
+        "#f1948a",
+        "#85c1e9",
+        "#f7dc6f"
+      ]
+    },
+    {
+      "inicio": 95.6,
+      "fin": 101.4,
+      "escena": "Jimin bailando en el exterior de la tienda de discos con iluminación dorada",
+      "ambiente": "alegria",
+      "colores": [
+        "#f39c12",
+        "#e67e22",
+        "#d5d8dc"
+      ]
+    },
+    {
+      "inicio": 101.4,
+      "fin": 137.8,
+      "escena": "Coreografía grupal con trajes retro frente al edificio con el gran letrero DISCO",
+      "ambiente": "fiesta",
+      "colores": [
+        "#f4d03f",
+        "#27ae60",
+        "#c0392b"
+      ]
+    },
+    {
+      "inicio": 137.8,
+      "fin": 144.3,
+      "escena": "BTS bailando juntos y divirtiéndose en la cancha de básquetbol pastel",
+      "ambiente": "alegria",
+      "colores": [
+        "#f8c471",
+        "#aed6f1",
+        "#f5b7b1"
+      ]
+    },
+    {
+      "inicio": 144.3,
+      "fin": 149.5,
+      "escena": "Jin y el grupo bailando en un escenario disco retro con columnas de luces neón",
+      "ambiente": "fiesta",
+      "colores": [
+        "#1b2631",
+        "#e74c3c",
+        "#f39c12"
+      ]
+    },
+    {
+      "inicio": 149.5,
+      "fin": 160.6,
+      "escena": "Montaje dinámico alternando entre la calle DISCO y el club nocturno",
+      "ambiente": "fiesta",
+      "colores": [
+        "#f1c40f",
+        "#8e44ad",
+        "#e74c3c"
+      ]
+    },
+    {
+      "inicio": 160.6,
+      "fin": 197,
+      "escena": "Jimin y Jungkook cantando en una pradera verde bajo un cielo de suaves tonos pastel",
+      "ambiente": "calma",
+      "colores": [
+        "#a9cce3",
+        "#f9e79f",
+        "#a3e4d7"
+      ]
+    },
+    {
+      "inicio": 197,
+      "fin": 208,
+      "escena": "Explosión masiva de polvo de colores arcoíris y coreografía final multitudinaria",
+      "ambiente": "climax",
+      "colores": [
+        "#e91e63",
+        "#ffeb3b",
+        "#00bcd4"
+      ]
+    },
+    {
+      "inicio": 208,
+      "fin": 214.5,
+      "escena": "Ráfaga de tomas individuales de cada miembro bailando en sus escenarios característicos",
+      "ambiente": "fiesta",
+      "colores": [
+        "#f39c12",
+        "#3498db",
+        "#e74c3c"
+      ]
+    },
+    {
+      "inicio": 214.5,
+      "fin": 223,
+      "escena": "Coreografía final en la pradera verde y pose de cierre de V poniéndose las gafas de sol",
+      "ambiente": "alegria",
+      "colores": [
+        "#58d68d",
+        "#ebf5fb",
+        "#85c1e9"
+      ]
+    }
+  ]
+}

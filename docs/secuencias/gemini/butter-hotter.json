@@ -1,0 +1,162 @@
+{
+  "song": "butter-hotter",
+  "yt": "YLXfyHsfFz0",
+  "modelo": "gemini-3.8-flash",
+  "fecha": "2026-12-05",
+  "duracion": 196,
+  "aura": "Pop funky alegre, desenfadado, divertido y carismático con dinámicas cómicas",
+  "tramos": [
+    {
+      "inicio": 0,
+      "fin": 5,
+      "escena": "Logo de BigHit Music sobre fondo blanco minimalista",
+      "ambiente": "calma",
+      "colores": [
+        "#ffffff",
+        "#000000"
+      ]
+    },
+    {
+      "inicio": 5,
+      "fin": 18.5,
+      "escena": "Jungkook aparece al frente en estudio con fondo degradado cálido y piso brillante",
+      "ambiente": "fiesta",
+      "colores": [
+        "#d9534f",
+        "#f0ad4e",
+        "#2c1f3d"
+      ]
+    },
+    {
+      "inicio": 18.5,
+      "fin": 27.5,
+      "escena": "V toma el centro cantando con estilo juguetón y elegante",
+      "ambiente": "alegria",
+      "colores": [
+        "#e88f72",
+        "#f5d061",
+        "#1a1a24"
+      ]
+    },
+    {
+      "inicio": 27.5,
+      "fin": 36.5,
+      "escena": "Pre-coro con Jin y RM haciendo gestos carismáticos a la cámara",
+      "ambiente": "fiesta",
+      "colores": [
+        "#f27280",
+        "#fae3b3",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 36.5,
+      "fin": 54,
+      "escena": "Primer estribillo con coreografía enérgica liderada por Jungkook, Jimin y V",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ff758c",
+        "#ff7eb3",
+        "#ffeaa7"
+      ]
+    },
+    {
+      "inicio": 54,
+      "fin": 71,
+      "escena": "Segunda estrofa con V y Jin interactuando cómicamente con los miembros detrás",
+      "ambiente": "alegria",
+      "colores": [
+        "#f9a826",
+        "#e84393",
+        "#2d3436"
+      ]
+    },
+    {
+      "inicio": 71,
+      "fin": 79.5,
+      "escena": "Segundo pre-coro con Jimin en traje blanco y RM guiñando a cámara",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ffffff",
+        "#e056fd",
+        "#f0932b"
+      ]
+    },
+    {
+      "inicio": 79.5,
+      "fin": 97,
+      "escena": "Segundo estribillo en formación grupal frontal con muecas cómicas e improvisadas",
+      "ambiente": "fiesta",
+      "colores": [
+        "#ff7675",
+        "#fdcb6e",
+        "#2d3436"
+      ]
+    },
+    {
+      "inicio": 97,
+      "fin": 115,
+      "escena": "Ronda de solos donde cada integrante hace bailes divertidos y exagerados",
+      "ambiente": "fiesta",
+      "colores": [
+        "#e17055",
+        "#fab1a0",
+        "#0984e3"
+      ]
+    },
+    {
+      "inicio": 115,
+      "fin": 132,
+      "escena": "Sección de rap con Suga y RM rapeando juntos y haciendo caras cómicas",
+      "ambiente": "fuerza",
+      "colores": [
+        "#e84393",
+        "#f8a5c2",
+        "#2f3542"
+      ]
+    },
+    {
+      "inicio": 132,
+      "fin": 150,
+      "escena": "Tercer estribillo con toda la banda reunida bailando con desparpajo",
+      "ambiente": "fiesta",
+      "colores": [
+        "#fd79a8",
+        "#fbc531",
+        "#1e272e"
+      ]
+    },
+    {
+      "inicio": 150,
+      "fin": 167,
+      "escena": "Clímax final con J-Hope liderando un baile eufórico y caótico",
+      "ambiente": "climax",
+      "colores": [
+        "#ff4757",
+        "#ffa502",
+        "#2ed573"
+      ]
+    },
+    {
+      "inicio": 167,
+      "fin": 185,
+      "escena": "Tomas falsas y risas del grupo tras el corte en el set de rodaje",
+      "ambiente": "alegria",
+      "colores": [
+        "#ff9f43",
+        "#ee5253",
+        "#ffffff"
+      ]
+    },
+    {
+      "inicio": 185,
+      "fin": 196,
+      "escena": "Logo de Butter en amarillo brillante sobre fondo negro",
+      "ambiente": "calma",
+      "colores": [
+        "#f1c40f",
+        "#000000"
+      ]
+    }
+  ]
+}
